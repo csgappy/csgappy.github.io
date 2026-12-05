@@ -12,6 +12,15 @@
  ],
  "artistas": [
   {
+   "id": "pedrem",
+   "nome": "Pedrem",
+   "ilha": "",
+   "generos": [],
+   "foto": "",
+   "demo": false,
+   "adicionado": "2026-12-05"
+  },
+  {
    "id": "artista-exemplo-1",
    "nome": "Artista Exemplo Um",
    "ilha": "São Miguel",

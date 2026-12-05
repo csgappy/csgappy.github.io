@@ -1,16 +1,18 @@
 // Uso: node gerar.js   (lê dados/artistas.json; gera data/, artistas/ e sitemap.xml)
-const fs=require('fs'),path=require('path'),{idade}=require('./js/util.js');
+const fs=require('fs'),path=require('path'),{idade,dataValida}=require('./js/util.js');
 const SITE='https://csgappy.github.io',IN=process.argv[2]||'dados/artistas.json',OUT=process.argv[3]||'.';
 const E=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const PLAT={youtube:'YouTube',spotify:'Spotify',instagram:'Instagram',tiktok:'TikTok',applemusic:'Apple Music',soundcloud:'SoundCloud',facebook:'Facebook',bandcamp:'Bandcamp',website:'Website oficial'};
-const src=JSON.parse(fs.readFileSync(IN,'utf8')),ids=new Set(),erros=[];
+const ICON={"youtube": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"3.5\" fill=\"currentColor\"/><path d=\"M10 9.5v5l4.5-2.5z\" fill=\"#fff\"/>", "spotify": "<circle cx=\"12\" cy=\"12\" r=\"10\" fill=\"currentColor\"/><path d=\"M6.5 9.5c3.5-1 7.5-.7 11 1M7 12.7c3-.8 6.2-.5 9 1M7.7 15.7c2.5-.6 5-.4 7.3.8\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"/>", "instagram": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"17.2\" cy=\"6.8\" r=\"1.2\" fill=\"currentColor\"/>", "tiktok": "<path d=\"M14 3v11.2a3.2 3.2 0 1 1-3.2-3.2M14 3c.4 2.6 2 4.2 5 4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>", "applemusic": "<path d=\"M9 17.5V6.5l10-2v11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"7\" cy=\"17.5\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"17\" cy=\"15.5\" r=\"2.4\" fill=\"currentColor\"/>", "soundcloud": "<path d=\"M3 14v3M5.6 12v5M8.2 10v7\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M10.8 17V9.5a5 5 0 0 1 9.2 1.6 3 3 0 0 1-.6 5.9z\" fill=\"currentColor\"/>", "facebook": "<path d=\"M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.6 1.7-1.6h1.6V3.4a17 17 0 0 0-2.4-.2c-2.5 0-4.1 1.5-4.1 4.2v2.4H7.6V13h2.7v8z\" fill=\"currentColor\"/>", "bandcamp": "<path d=\"M3 17.5 9 6.5h12l-6 11z\" fill=\"currentColor\"/>", "website": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M3 12h18\" stroke=\"currentColor\" stroke-width=\"1.8\"/>"};
+const ROOT=path.resolve(path.dirname(IN),'..'),src=JSON.parse(fs.readFileSync(IN,'utf8')),ids=new Set(),erros=[];
 for(const a of src.artistas){
   if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(a.id||''))erros.push('id inválido (usa minúsculas, números e hífens): '+a.id);
   if(ids.has(a.id))erros.push('id repetido: '+a.id);ids.add(a.id);
   if(!a.nome)erros.push('falta o nome: '+a.id);
   for(const[k,v]of Object.entries(a.links||{}))if(v&&(!PLAT[k]||!/^https:\/\//.test(v)))erros.push(`link inválido em ${a.id}: ${k} (tem de começar por https://)`);
-  if(a.nascimento&&!/^\d{4}(-\d{2}-\d{2})?$/.test(a.nascimento))erros.push('nascimento inválido em '+a.id+' (usa AAAA-MM-DD ou AAAA)');
+  if(a.nascimento&&!dataValida(a.nascimento))erros.push('nascimento inválido em '+a.id+' (usa uma data real: AAAA-MM-DD, ou só AAAA)');
+  if(a.foto&&!/^https?:/.test(a.foto)&&!fs.existsSync(path.join(ROOT,a.foto)))erros.push(`foto não encontrada em ${a.id}: ${a.foto}`);
 }
 if(erros.length){console.error('ERROS:\n'+erros.join('\n'));process.exit(1)}
 const w=(p,c)=>{p=path.join(OUT,p);fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,c)};
@@ -21,11 +23,10 @@ function pagina(a){
   const ld={'@context':'https://schema.org','@type':'MusicGroup',name:a.nome,url,description:d};
   if(a.foto)ld.image=fotoAbs(a.foto);if(gen.length)ld.genre=gen;if(L.length)ld.sameAs=L.map(([k,v])=>v);
   const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(a.nascimento||''),ida=idade(a.nascimento);
-  const rows=[['Nome artístico',E(a.nome)]];
-  if(a.nomeVerdadeiro)rows.push(['Nome verdadeiro',E(a.nomeVerdadeiro)]);
+  const rows=[];
+  if(a.nomeRegisto)rows.push(['Nome de registo',E(a.nomeRegisto)]);
   if(m)rows.push(['Nascimento',`${+m[3]} de ${MES[+m[2]-1]} de ${m[1]}`],['Idade',`<span data-nasc="${a.nascimento}">${ida} anos</span>`]);
   else if(a.nascimento)rows.push(['Ano de nascimento',a.nascimento]);
-  if(a.naturalidade)rows.push(['Naturalidade',E(a.naturalidade)]);
   if(a.ilha)rows.push(['Ilha',E(a.ilha)]);
   if(gen.length)rows.push(['Géneros',gen.map(E).join(', ')]);
   const bio=(a.biografia||'').split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean).map(s=>`<p>${E(s).replace(/\n/g,'<br>')}</p>`).join('');
@@ -37,9 +38,9 @@ function pagina(a){
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script></head><body>
 <header><div class="wrap nav"><a class="logo" href="../../"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>CS <b>GAPPY</b></span></a><a class="btn s" href="../../#diretorio" style="padding:8px 18px">← Diretório</a></div></header>
 <main id="perfil" class="wrap"><div><div class="ph">${a.foto?`<img src="${E(foto(a.foto))}" alt="Fotografia de ${E(a.nome)}">`:`<b>${E([...a.nome][0])}</b>`}</div>
-<aside class="ficha"><h2>Ficha do artista</h2><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></aside></div>
+${rows.length?`<aside class="ficha"><h2>Ficha do artista</h2><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></aside>`:''}</div>
 <div><p class="kicker">${E(a.ilha||'Açores')}</p><h1>${E(a.nome)}</h1>${a.demo?'<span class="tag demo">PERFIL DE DEMONSTRAÇÃO</span>':''}${a.apresentacao?`<p class="lead2">${E(a.apresentacao)}</p>`:''}
-${L.length?`<h2>Encontra o artista</h2><div class="links">${L.map(([k,v])=>`<a class="btn s plat" href="${E(v)}" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">${PLAT[k][0]}</span>${PLAT[k]}</a>`).join('')}</div>`:''}
+${L.length?`<h2>Encontra o artista</h2><div class="links">${L.map(([k,v])=>`<a class="btn s plat" href="${E(v)}" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">${ICON[k]}</svg></span>${PLAT[k]}</a>`).join('')}</div>`:''}
 <h2>Biografia</h2><div class="bio">${bio||'<p class="meta">Biografia ainda não disponível.</p>'}</div></div></main>
 <footer><div class="wrap"><span>© CS GAPPY. Todos os direitos reservados.</span><a href="../../#diretorio">Voltar ao diretório</a></div></footer>
 <script src="../../js/util.js"></script><script>document.querySelectorAll('[data-nasc]').forEach(function(e){var i=CSG.idade(e.dataset.nasc);if(i!==null)e.textContent=i+' anos'})</script></body></html>`;

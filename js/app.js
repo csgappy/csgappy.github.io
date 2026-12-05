@@ -13,8 +13,8 @@ function render(){
   document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.g===gen));
 }
 function ordem(){const m=$('#ordem').value;base=ordenar(D.artistas,m);$('#baralhar').hidden=m!=='aleatorios';render()}
-fetch('data/artistas.json').then(r=>r.json()).then(d=>{
-  D=d;$('#n1').textContent=d.artistas.length;$('#n2').textContent=d.generos.length;
+fetch('data/artistas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  d.artistas=d.artistas.filter(x=>x&&x.id&&x.nome);D=d;$('#n1').textContent=d.artistas.length;$('#n2').textContent=d.generos.length;
   $('#destaque').innerHTML=baralhar(d.artistas).slice(0,5).map(card).join('');
   const ilhas=ILHAS.filter(i=>d.artistas.some(a=>a.ilha===i));
   $('#ilha').innerHTML='<option value="">Todas as ilhas</option>'+ilhas.map(i=>`<option>${esc(i)}</option>`).join('');
