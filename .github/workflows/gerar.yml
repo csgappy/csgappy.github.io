@@ -1,0 +1,24 @@
+name: Gerar perfis e sitemap
+on:
+  push:
+    paths: ['dados/**','img/**','gerar.js','js/util.js','testes.js']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gerar
+  cancel-in-progress: false
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node gerar.js
+      - run: node testes.js
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Gerar perfis e sitemap [skip ci]" && git push)
