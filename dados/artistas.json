@@ -1,0 +1,9 @@
+{
+  "generos": ["Rap / Hip-Hop","Trap","Pop","R&B","Funk","Rock","Eletrónica","Música tradicional","Outros"],
+  "artistas": [
+    {"id":"artista-exemplo-1","demo":true,"adicionado":"2026-12-01","nome":"Artista Exemplo Um","nomeVerdadeiro":"","nascimento":"1996-08-08","naturalidade":"Localidade Exemplo","ilha":"São Miguel","generos":["Rap / Hip-Hop","Trap"],"foto":"","apresentacao":"Perfil de demonstração (fictício).","biografia":"Primeiro parágrafo da biografia de demonstração. Texto livre, escrito pelo artista ou autorizado por ele.\n\nSegundo parágrafo, separado por uma linha em branco. Cada artista escreve como quiser.","links":{"youtube":"","spotify":"","instagram":"","tiktok":"","applemusic":"","soundcloud":"","facebook":"","bandcamp":"","website":""},"interno":{"origem":"demonstração","fonte":"","estado":"fictício"}},
+    {"id":"banda-exemplo","demo":true,"adicionado":"2026-11-20","nome":"Banda Exemplo","nascimento":"1990","ilha":"Terceira","generos":["Rock","Música tradicional"],"apresentacao":"Perfil de demonstração (fictício).","links":{}},
+    {"id":"dj-exemplo","demo":true,"adicionado":"2026-11-10","nome":"DJ Exemplo","ilha":"Faial","generos":["Eletrónica"],"apresentacao":"Perfil de demonstração (fictício).","links":{}},
+    {"id":"cantora-exemplo","demo":true,"adicionado":"2026-11-01","nome":"Cantora Exemplo","ilha":"Pico","generos":["Pop","R&B"],"apresentacao":"Perfil de demonstração (fictício).","links":{}}
+  ]
+}

@@ -1,9 +1,62 @@
 {
-  "generos": ["Rap / Hip-Hop","Trap","Pop","R&B","Funk","Rock","Eletrónica","Música tradicional","Outros"],
-  "artistas": [
-    {"id":"artista-exemplo-1","nome":"Artista Exemplo Um","demo":true,"foto":"","ilha":"São Miguel","generos":["Rap / Hip-Hop","Trap"],"bio":"Perfil de demonstração (fictício). Substitui esta biografia pela do artista real.","links":{"spotify":"","youtube":"","instagram":"","tiktok":"","soundcloud":""},"destaques":[]},
-    {"id":"artista-exemplo-2","nome":"Banda Exemplo","demo":true,"foto":"","ilha":"Terceira","generos":["Rock","Música tradicional"],"bio":"Perfil de demonstração (fictício).","links":{"spotify":"","youtube":"","instagram":"","tiktok":"","soundcloud":""},"destaques":[]},
-    {"id":"artista-exemplo-3","nome":"DJ Exemplo","demo":true,"foto":"","ilha":"Faial","generos":["Eletrónica"],"bio":"Perfil de demonstração (fictício).","links":{"spotify":"","youtube":"","instagram":"","tiktok":"","soundcloud":""},"destaques":[]},
-    {"id":"artista-exemplo-4","nome":"Cantora Exemplo","demo":true,"foto":"","ilha":"Pico","generos":["Pop","R&B"],"bio":"Perfil de demonstração (fictício).","links":{"spotify":"","youtube":"","instagram":"","tiktok":"","soundcloud":""},"destaques":[]}
-  ]
+ "generos": [
+  "Rap / Hip-Hop",
+  "Trap",
+  "Pop",
+  "R&B",
+  "Funk",
+  "Rock",
+  "Eletrónica",
+  "Música tradicional",
+  "Outros"
+ ],
+ "artistas": [
+  {
+   "id": "artista-exemplo-1",
+   "nome": "Artista Exemplo Um",
+   "ilha": "São Miguel",
+   "generos": [
+    "Rap / Hip-Hop",
+    "Trap"
+   ],
+   "foto": "",
+   "demo": true,
+   "adicionado": "2026-12-01"
+  },
+  {
+   "id": "banda-exemplo",
+   "nome": "Banda Exemplo",
+   "ilha": "Terceira",
+   "generos": [
+    "Rock",
+    "Música tradicional"
+   ],
+   "foto": "",
+   "demo": true,
+   "adicionado": "2026-11-20"
+  },
+  {
+   "id": "dj-exemplo",
+   "nome": "DJ Exemplo",
+   "ilha": "Faial",
+   "generos": [
+    "Eletrónica"
+   ],
+   "foto": "",
+   "demo": true,
+   "adicionado": "2026-11-10"
+  },
+  {
+   "id": "cantora-exemplo",
+   "nome": "Cantora Exemplo",
+   "ilha": "Pico",
+   "generos": [
+    "Pop",
+    "R&B"
+   ],
+   "foto": "",
+   "demo": true,
+   "adicionado": "2026-11-01"
+  }
+ ]
 }
