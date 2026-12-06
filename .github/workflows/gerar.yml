@@ -3,7 +3,7 @@ name: Gerar e publicar o site
 on:
   push:
     branches: [main]
-    paths: ['dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','montar.js','testes.js','.github/workflows/gerar.yml']
+    paths: ['adicionar-artista/**','privacidade/**','adicionar-artista/**','dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','montar.js','testes.js','.github/workflows/gerar.yml']
   workflow_dispatch:
 
 permissions:
