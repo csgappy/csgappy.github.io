@@ -3,8 +3,10 @@ name: Gerar e publicar o site
 on:
   push:
     branches: [main]
-    paths: ['adicionar-artista/**','privacidade/**','adicionar-artista/**','dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','montar.js','testes.js','.github/workflows/gerar.yml']
+    paths: ['adicionar-artista/**','privacidade/**','adicionar-artista/**','dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','youtube.js','montar.js','testes.js','.github/workflows/gerar.yml']
   workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
 
 permissions:
   contents: read
@@ -28,6 +30,8 @@ jobs:
         run: node gerar.js
       - name: Testes (se falharem, nada é publicado)
         run: node testes.js
+      - name: Atualizar novidades do YouTube
+        run: node youtube.js
       - name: Montar a pasta pública
         run: node montar.js _site
       - uses: actions/configure-pages@v5
