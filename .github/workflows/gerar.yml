@@ -3,7 +3,7 @@ name: Gerar e publicar o site
 on:
   push:
     branches: [main]
-    paths: ['adicionar-artista/**','privacidade/**','adicionar-artista/**','dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','youtube.js','montar.js','testes.js','.github/workflows/gerar.yml']
+    paths: ['aniversarios/**','adicionar-artista/**','privacidade/**','adicionar-artista/**','dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','youtube.js','montar.js','testes.js','.github/workflows/gerar.yml']
   workflow_dispatch:
   schedule:
     - cron: "17 * * * *"

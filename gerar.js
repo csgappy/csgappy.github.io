@@ -371,13 +371,15 @@ w('data/artistas.json',JSON.stringify({
     generos:a.generos||[],
     foto:a.foto||'',
     demo:!!a.demo,
-    adicionado:a.adicionado||''
+    adicionado:a.adicionado||'',
+    ...(!a.demo && !/duo|banda|grupo/i.test(a.tipo||'') && !a.falecimento && a.situacao!=='Falecido' && a.aniversarioPublico!==false && /^\d{4}-\d{2}-\d{2}$/.test(a.nascimento||'') ? {aniversario:a.nascimento.slice(5)} : {})
   }))
 
 },null,1));
 
 const urls=[
   SITE+'/',
+  SITE+'/aniversarios/',
   ...src.artistas
     .filter(a=>!a.demo)
     .map(a=>`${SITE}/artistas/${a.id}/`)
