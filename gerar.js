@@ -171,7 +171,7 @@ ${a.demo?'<meta name="robots" content="noindex">':''}
 ${a.foto?`<meta property="og:image" content="${E(fotoAbs(a.foto))}">`:''}
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#071B3B">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="../../img/marca/favicon.png">
 <link rel="stylesheet" href="../../css/style.css">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 </head>
@@ -179,12 +179,7 @@ ${a.foto?`<meta property="og:image" content="${E(fotoAbs(a.foto))}">`:''}
 
 <header>
 <div class="wrap nav">
-<a class="logo" href="../../">
-<span class="mark" aria-hidden="true">
-<i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-</span>
-<span>CS <b>GAPPY</b></span>
-</a>
+<a class="logo" href="../../" aria-label="CS GAPPY, início"><img src="../../img/marca/logo-menu.webp" alt="CS GAPPY" width="190" height="42"></a>
 <a class="btn s" href="../../#diretorio" style="padding:8px 18px">← Diretório</a>
 </div>
 </header>
