@@ -1,5 +1,6 @@
 'use strict';
 const fs = require('node:fs');
+const {selo}=require('./js/util.js');
 const path = require('node:path');
 const {createHash}=require('node:crypto');
 const SITE = 'https://csgappy.github.io';
@@ -73,7 +74,7 @@ function artistCards(artists){
   return '<div class="grid">'+artists.map((a,i)=>{
     const image=a.foto?'<img src="'+esc(new URL(a.foto,SITE+'/').href.replace(SITE+'/','/'))+'" alt="Foto de '+esc(a.nome)+'" loading="lazy">':'<b>'+esc([...a.nome][0])+'</b>';
     return '<a class="card" style="--h:'+(190+i*37)+'" href="'+profile(a)+'"><div class="ph"><span class="num">'+String(i+1).padStart(2,'0')+'</span>'+
-      (a.ilha?'<span class="isl">'+esc(a.ilha)+'</span>':'')+image+'</div><div class="info"><h3>'+esc(a.nome)+'</h3>'+
+      (a.ilha?'<span class="isl">'+esc(a.ilha)+'</span>':'')+image+'</div><div class="info"><h3>'+esc(a.nome)+selo(a)+'</h3>'+
       (a.generos||[]).map(g=>'<span class="tag">'+esc(g)+'</span>').join('')+'<span class="go" aria-hidden="true">→</span></div></a>';
   }).join('')+'</div>';
 }
@@ -139,7 +140,7 @@ function render(c, write, out) {
 
 function home(template,c) {
   const body='<div class="links">'+anchor('/ilhas/','Artistas por ilha','btn s')+anchor('/generos/','Artistas por género','btn s')+'</div>'+
-    (c.real.length?'<details><summary>Lista de perfis</summary><div class="chips">'+c.real.map(a=>anchor(profile(a),a.nome,'chip')).join('')+'</div></details>':'');
+    (c.real.length?'<details><summary>Lista de perfis</summary><div class="chips">'+c.real.map(a=>'<a class="chip" href="'+esc(profile(a))+'">'+esc(a.nome)+selo(a)+'</a>').join('')+'</div></details>':'');
   const start='<!-- SEO-DIRETORIO:inicio -->',end='<!-- SEO-DIRETORIO:fim -->';
   const i=template.indexOf(start),j=template.indexOf(end);
   if(i<0||j<i)throw new Error('Marcadores de ligações HTML ausentes no index.html');

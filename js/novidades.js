@@ -79,7 +79,9 @@ Promise.all([
 
     const profile = document.createElement('a');
     profile.href = 'artistas/' + encodeURIComponent(a.id) + '/';
-    profile.textContent = a.nome + ' · Conhecer artista →';
+    profile.textContent = a.nome;
+    profile.insertAdjacentHTML('beforeend', CSG.selo(a));
+    profile.append(' · Conhecer artista →');
 
     const link = document.createElement('a');
     link.href = 'https://www.youtube.com/watch?v=' + v.video;

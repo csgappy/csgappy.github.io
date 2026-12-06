@@ -6,6 +6,7 @@ function filtrar(l,o){var q=norm(o.q||'');return l.filter(function(a){return(!q|
 function ordenar(l,m){if(m==='aleatorios')return baralhar(l);if(m==='recentes')return l.slice().sort(function(a,b){return(b.adicionado||'').localeCompare(a.adicionado||'')||a.nome.localeCompare(b.nome,'pt')});return l.slice().sort(function(a,b){return a.nome.localeCompare(b.nome,'pt')})}
 function outro(l,u){var c=l.length>1?l.filter(function(a){return a.id!==u}):l;return c[Math.floor(Math.random()*c.length)]}
 function dataValida(s,h){var m=/^(\d{4})(?:-(\d{2})-(\d{2}))?$/.exec(s||'');if(!m)return false;h=h||new Date();var y=+m[1];if(y<1900||y>h.getFullYear())return false;if(!m[2])return true;var d=new Date(Date.UTC(y,+m[2]-1,+m[3]));if(d.getUTCFullYear()!==y||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3])return false;return d<=new Date(Date.UTC(h.getFullYear(),h.getMonth(),h.getDate()))}
-var api={dataValida:dataValida,idade:idade,norm:norm,baralhar:baralhar,filtrar:filtrar,ordenar:ordenar,outro:outro};
+function selo(a){return a&&a.verificado===true&&!a.demo?'<span class="verified-badge" role="img" aria-label="Perfil reclamado pelo artista" title="Perfil reclamado pelo artista"></span>':''}
+var api={selo:selo,dataValida:dataValida,idade:idade,norm:norm,baralhar:baralhar,filtrar:filtrar,ordenar:ordenar,outro:outro};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else r.CSG=api;
 })(this);

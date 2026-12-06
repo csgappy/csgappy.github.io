@@ -61,6 +61,7 @@
    ],
    "foto": "img/artistas/cs-gappy.jpg",
    "demo": false,
+   "verificado": false,
    "adicionado": "2026-12-06"
   },
   {
@@ -80,6 +81,7 @@
    ],
    "foto": "img/artistas/pedrem.jpg",
    "demo": false,
+   "verificado": false,
    "adicionado": "2026-12-06",
    "aniversario": "08-08"
   }

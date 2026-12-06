@@ -1,6 +1,6 @@
 
 // Uso: node gerar.js
-const fs=require('fs'),path=require('path'),{idade,dataValida}=require('./js/util.js');
+const fs=require('fs'),path=require('path'),{idade,dataValida,selo}=require('./js/util.js');
 const SEO=require('./seo.js');
 const {SITE}=SEO,IN=process.argv[2]||'dados/artistas.json',OUT=process.argv[3]||'.';
 const E=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,6 +33,7 @@ for(const a of src.artistas){
 
   ids.add(a.id);
 
+  if(a.verificado!==undefined&&typeof a.verificado!=='boolean') erros.push('verificado inválido: '+a.id);
   if(!a.nome)
     erros.push('falta o nome: '+a.id);
 
@@ -206,7 +207,8 @@ ${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}
 
 <p class="kicker">${E(a.ilha||'Açores')}</p>
 
-<h1>${E(a.nome)}</h1>
+<h1>${E(a.nome)}${selo(a)}</h1>
+${a.demo||a.situacao==='Falecido'||a.falecimento?'':a.verificado===true?'<p class="claim-status">Perfil reclamado pelo artista</p>':`<a class="btn s claim-link" href="../../reclamar-perfil/?id=${encodeURIComponent(a.id)}">Reclamar este perfil</a>`}
 
 ${a.situacao==='Falecido'?'<span class="tag">Em memória</span>':''}
 
@@ -372,6 +374,7 @@ w('data/artistas.json',JSON.stringify({
     generos:a.generos||[],
     foto:a.foto||'',
     demo:!!a.demo,
+    verificado:!a.demo&&a.verificado===true,
     adicionado:a.adicionado||'',
     ...(!a.demo && !/duo|banda|grupo/i.test(a.tipo||'') && !a.falecimento && a.situacao!=='Falecido' && a.aniversarioPublico!==false && /^\d{4}-\d{2}-\d{2}$/.test(a.nascimento||'') ? {aniversario:a.nascimento.slice(5)} : {})
   }))
