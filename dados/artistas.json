@@ -1,97 +1,121 @@
 {
- "generos": [
-  "Rap / Hip-Hop",
-  "Trap",
-  "Pop",
-  "R&B",
-  "Funk",
-  "Rock",
-  "Eletrónica",
-  "Música tradicional",
-  "Outros"
- ],
- "artistas": [
-  {
-   "id": "pedrem",
-   "adicionado": "2026-12-05",
-   "nome": "Pedrem",
-   "links": {},
-   "interno": {
-    "origem": "por receber do artista",
-    "fonte": "",
-    "estado": "dados pessoais, fotografia, biografia e links por confirmar antes de publicar"
-   }
-  },
-  {
-   "id": "artista-exemplo-1",
-   "demo": true,
-   "adicionado": "2026-12-01",
-   "nome": "Artista Exemplo Um",
-   "nascimento": "1995-06-15",
-   "ilha": "São Miguel",
-   "generos": [
+  "generos": [
     "Rap / Hip-Hop",
-    "Trap"
-   ],
-   "foto": "",
-   "apresentacao": "Perfil de demonstração (fictício).",
-   "biografia": "Primeiro parágrafo da biografia de demonstração. Texto livre, escrito pelo artista ou autorizado por ele.\n\nSegundo parágrafo, separado por uma linha em branco. Cada artista escreve como quiser.",
-   "links": {
-    "youtube": "",
-    "spotify": "",
-    "instagram": "",
-    "tiktok": "",
-    "applemusic": "",
-    "soundcloud": "",
-    "facebook": "",
-    "bandcamp": "",
-    "website": ""
-   },
-   "interno": {
-    "origem": "demonstração",
-    "fonte": "",
-    "estado": "fictício"
-   },
-   "nomeRegisto": ""
-  },
-  {
-   "id": "banda-exemplo",
-   "demo": true,
-   "adicionado": "2026-11-20",
-   "nome": "Banda Exemplo",
-   "nascimento": "1990",
-   "ilha": "Terceira",
-   "generos": [
-    "Rock",
-    "Música tradicional"
-   ],
-   "apresentacao": "Perfil de demonstração (fictício).",
-   "links": {}
-  },
-  {
-   "id": "dj-exemplo",
-   "demo": true,
-   "adicionado": "2026-11-10",
-   "nome": "DJ Exemplo",
-   "ilha": "Faial",
-   "generos": [
-    "Eletrónica"
-   ],
-   "apresentacao": "Perfil de demonstração (fictício).",
-   "links": {}
-  },
-  {
-   "id": "cantora-exemplo",
-   "demo": true,
-   "adicionado": "2026-11-01",
-   "nome": "Cantora Exemplo",
-   "ilha": "Pico",
-   "generos": [
+    "Trap",
     "Pop",
-    "R&B"
-   ],
-   "apresentacao": "Perfil de demonstração (fictício).",
-   "links": {}
-  }
- ]
+    "R&B",
+    "Funk",
+    "Rock",
+    "Eletrónica",
+    "Música tradicional",
+    "Outros"
+  ],
+  "artistas": [
+    {
+      "id": "pedrem",
+      "adicionado": "2026-12-05",
+      "nome": "Pedrem",
+      "links": {},
+      "interno": {
+        "origem": "por receber do artista",
+        "fonte": "",
+        "estado": "dados pessoais, fotografia, biografia e links por confirmar antes de publicar"
+      }
+    },
+    {
+      "id": "artista-exemplo-1",
+      "demo": true,
+      "adicionado": "2026-12-01",
+      "nome": "Artista Exemplo Um",
+      "nascimento": "1995-06-15",
+      "ilha": "São Miguel",
+      "generos": [
+        "Rap / Hip-Hop",
+        "Trap"
+      ],
+      "foto": "",
+      "apresentacao": "Perfil de demonstração (fictício).",
+      "biografia": "Primeiro parágrafo da biografia de demonstração. Texto livre, escrito pelo artista ou autorizado por ele.\n\nSegundo parágrafo, separado por uma linha em branco. Cada artista escreve como quiser.",
+      "links": {
+        "youtube": "",
+        "spotify": "",
+        "instagram": "",
+        "tiktok": "",
+        "applemusic": "",
+        "soundcloud": "",
+        "facebook": "",
+        "bandcamp": "",
+        "website": ""
+      },
+      "interno": {
+        "origem": "demonstração",
+        "fonte": "",
+        "estado": "fictício"
+      },
+      "nomeRegisto": ""
+    },
+    {
+      "id": "banda-exemplo",
+      "demo": true,
+      "adicionado": "2026-11-20",
+      "nome": "Banda Exemplo",
+      "nascimento": "1990",
+      "ilha": "Terceira",
+      "generos": [
+        "Rock",
+        "Música tradicional"
+      ],
+      "apresentacao": "Perfil de demonstração (fictício).",
+      "links": {}
+    },
+    {
+      "id": "dj-exemplo",
+      "demo": true,
+      "adicionado": "2026-11-10",
+      "nome": "DJ Exemplo",
+      "ilha": "Faial",
+      "generos": [
+        "Eletrónica"
+      ],
+      "apresentacao": "Perfil de demonstração (fictício).",
+      "links": {}
+    },
+    {
+      "id": "cantora-exemplo",
+      "demo": true,
+      "adicionado": "2026-11-01",
+      "nome": "Cantora Exemplo",
+      "ilha": "Pico",
+      "generos": [
+        "Pop",
+        "R&B"
+      ],
+      "apresentacao": "Perfil de demonstração (fictício).",
+      "links": {}
+    },
+    {
+      "id": "joaquim",
+      "nome": "joaquim",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [
+        "Afrobeat / Afrobeats",
+        "Alternativo",
+        "Blues",
+        "Clássica",
+        "Country",
+        "Dance"
+      ],
+      "adicionado": "2026-12-06",
+      "apresentacao": "",
+      "biografia": "ola esta é a minha biografia",
+      "links": {},
+      "anoFormacao": "1996",
+      "nomeRegisto": "Pedro pavão",
+      "nascimento": "1992-05-31",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/joaquim.jpg"
+    }
+  ]
 }
