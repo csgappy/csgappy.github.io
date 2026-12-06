@@ -1,0 +1,5 @@
+Atualização para a versão do site enviada em csgappy.github.io-main (9).zip.
+Extrai na raiz dessa versão e substitui apenas os ficheiros com o mesmo nome.
+Este ZIP substitui a correção visual anterior. Não é preciso aplicar essa correção.
+As páginas já vêm geradas. Opcionalmente: node gerar.js; node testes.js.
+Não publicar sem aprovação: Push origin para main pode acionar a publicação do GitHub Pages.

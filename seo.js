@@ -61,9 +61,29 @@ function catalog(artists, configuredGenres=[]) {
   return {real,islands:[...islands.values()],genres:genreList,links};
 }
 
-const list = (items)=>'<ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
-const artistList = artists=>list(artists.map(a=>anchor(profile(a),a.nome)));
-const categoryLinks = groups=>list(groups.map(g=>anchor(g.route,g.label)));
+function categoryLinks(groups){
+  return [true,false].map(active=>{
+    const current=groups.filter(g=>Boolean(g.artists.length)===active);
+    if(!current.length)return '';
+    return '<p class="eyebrow">'+(active?'Com artistas publicados':'Ainda sem perfis')+'</p><div class="chips">'+
+      current.map(g=>anchor(g.route,g.label,'chip')).join('')+'</div>';
+  }).join('<br>');
+}
+function artistCards(artists){
+  return '<div class="grid">'+artists.map((a,i)=>{
+    const image=a.foto?'<img src="'+esc(new URL(a.foto,SITE+'/').href.replace(SITE+'/','/'))+'" alt="Foto de '+esc(a.nome)+'" loading="lazy">':'<b>'+esc([...a.nome][0])+'</b>';
+    return '<a class="card" style="--h:'+(190+i*37)+'" href="'+profile(a)+'"><div class="ph"><span class="num">'+String(i+1).padStart(2,'0')+'</span>'+
+      (a.ilha?'<span class="isl">'+esc(a.ilha)+'</span>':'')+image+'</div><div class="info"><h3>'+esc(a.nome)+'</h3>'+
+      (a.generos||[]).map(g=>'<span class="tag">'+esc(g)+'</span>').join('')+'<span class="go" aria-hidden="true">→</span></div></a>';
+  }).join('')+'</div>';
+}
+const homeTemplate=()=>fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
+function sharedMarkup(tag){
+  const html=homeTemplate();
+  const start=html.indexOf('<'+tag+'>'),end=html.indexOf('</'+tag+'>',start);
+  if(start<0||end<0)throw Error('Falta '+tag+' na página inicial');
+  return html.slice(start,end+tag.length+3).replace(/(href|src)="(?![a-z][a-z0-9+.-]*:|\/)([^"]+)"/gi,'$1="/$2"');
+}
 
 function render(c, write, out) {
   const urls=[];
@@ -79,7 +99,7 @@ function render(c, write, out) {
       const title=island?'Música dos Açores: '+label:'Artistas dos Açores: '+label;
       const desc=island?'Descobre os artistas da ilha '+label+' no diretório de música dos Açores CS GAPPY.':'Descobre os perfis de artistas dos Açores com o género '+label+' no CS GAPPY.';
       page(route,title,desc,artists.length>0,artists.map(a=>({name:a.nome,url:profile(a)})),
-        artists.length?artistList(artists):'<p>Ainda não existem perfis publicados para esta '+(island?'ilha':'categoria')+'.</p>',{label,hub});
+        artists.length?artistCards(artists):'<p class="empty">Ainda não existem perfis publicados para esta '+(island?'ilha':'categoria')+'.</p><div class="links">'+anchor(hub,'Ver '+(island?'todas as ilhas':'todos os géneros'),'btn s')+'</div>',{label,hub});
     }
     // Only retire marked pages from this generator, inside these two dedicated trees.
     const dir=path.join(out,kind);
@@ -101,13 +121,17 @@ function render(c, write, out) {
          ...(items.length?{mainEntity:{'@type':'ItemList',itemListElement:items.map((item,i)=>({'@type':'ListItem',position:i+1,name:item.name,url:SITE+item.url}))}}:{})},
         {'@type':'BreadcrumbList',itemListElement:crumbs.map((g,i)=>({'@type':'ListItem',position:i+1,name:g.name,item:SITE+g.url}))}
       ]};
-      const nav=crumbs.slice(0,-1).map(g=>anchor(g.url,g.name)).join(' / ');
+      const nav=crumbs.slice(0,-1).map(g=>anchor(g.url,g.name,'chip')).join('');
+      const heading=back?back.label:h1;
+      const eyebrow=back?(island?'Música por ilha':'Género musical'):'Diretório';
+      const other=island?anchor('/generos/','Explorar por género','chip'):anchor('/ilhas/','Explorar por ilha','chip');
       write(route.slice(1)+'index.html','<!doctype html>\n<!-- CS GAPPY: página de catálogo gerada -->\n<html lang="pt-PT"><head>\n<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'+
         meta({title:h1+' | CS GAPPY',description:desc,route,noindex:!index})+'\n'+json(schema)+
-        '\n<link rel="icon" href="/img/marca/favicon.png"><link rel="stylesheet" href="/css/style.css"></head><body>'+
-        '<header><div class="wrap nav"><a class="logo" href="/"><img src="/img/marca/logo-menu.webp" alt="CS GAPPY" width="190" height="42"></a><a class="btn s" href="/#diretorio">Diretório</a></div></header>'+
-        '<main><section><div class="wrap"><nav aria-label="Localização">'+nav+'</nav><h1>'+esc(h1)+'</h1><p class="sub">'+esc(desc)+'</p><div class="bio">'+html+'</div></div></section></main>'+
-        '<footer><div class="wrap"><a href="/ilhas/">Ilhas</a><a href="/generos/">Géneros</a><a href="/aniversarios/">Aniversários</a><a href="/privacidade/">Privacidade</a></div></footer></body></html>\n');
+        '\n<meta name="theme-color" content="#071B3B"><link rel="icon" href="/img/marca/favicon.png"><link rel="stylesheet" href="/css/style.css?v=catalogo"></head><body>'+
+        '<a class="skip" href="#main">Saltar para o conteúdo</a>'+sharedMarkup('header')+
+        '<main id="main"><section class="dir"><div class="wrap"><p class="eyebrow">'+eyebrow+'</p><h1 class="catalog-heading">'+esc(heading)+'</h1><p class="sub">'+esc(desc)+'</p>'+
+        '<nav class="chips" aria-label="Explorar o diretório">'+nav+(!back?other:'')+'</nav><br>'+html+'</div></section></main>'+
+        sharedMarkup('footer')+'<script>document.querySelector(".burger").onclick=function(){const open=document.querySelector("#menu").classList.toggle("open");this.setAttribute("aria-expanded",open)}</script></body></html>\n');
     }
   }
   return urls;
@@ -115,7 +139,7 @@ function render(c, write, out) {
 
 function home(template,c) {
   const body='<div class="links">'+anchor('/ilhas/','Artistas por ilha','btn s')+anchor('/generos/','Artistas por género','btn s')+'</div>'+
-    (c.real.length?'<details><summary>Lista de perfis</summary>'+artistList(c.real)+'</details>':'');
+    (c.real.length?'<details><summary>Lista de perfis</summary><div class="chips">'+c.real.map(a=>anchor(profile(a),a.nome,'chip')).join('')+'</div></details>':'');
   const start='<!-- SEO-DIRETORIO:inicio -->',end='<!-- SEO-DIRETORIO:fim -->';
   const i=template.indexOf(start),j=template.indexOf(end);
   if(i<0||j<i)throw new Error('Marcadores de ligações HTML ausentes no index.html');
