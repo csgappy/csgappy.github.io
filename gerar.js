@@ -1,63 +1,31 @@
 
 // Uso: node gerar.js
-// Lê dados/artistas.json; gera data/, artistas/ e sitemap.xml
-
 const fs=require('fs'),path=require('path'),{idade,dataValida}=require('./js/util.js');
-
-const SITE='https://csgappy.github.io',
-IN=process.argv[2]||'dados/artistas.json',
-OUT=process.argv[3]||'.';
-
-const E=t=>String(t).replace(/[&<>"']/g,c=>({
-  '&':'&amp;',
-  '<':'&lt;',
-  '>':'&gt;',
-  '"':'&quot;',
-  "'":'&#39;'
-}[c]));
-
-const MES=[
-  'janeiro','fevereiro','março','abril',
-  'maio','junho','julho','agosto',
-  'setembro','outubro','novembro','dezembro'
-];
-
-const PLAT={
-  youtube:'YouTube',
-  spotify:'Spotify',
-  instagram:'Instagram',
-  tiktok:'TikTok',
-  applemusic:'Apple Music',
-  soundcloud:'SoundCloud',
-  facebook:'Facebook',
-  bandcamp:'Bandcamp',
-  website:'Website oficial',
-  x:'X (Twitter)'
-};
+const SITE='https://csgappy.github.io',IN=process.argv[2]||'dados/artistas.json',OUT=process.argv[3]||'.';
+const E=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const PLAT={youtube:'YouTube',spotify:'Spotify',instagram:'Instagram',tiktok:'TikTok',applemusic:'Apple Music',soundcloud:'SoundCloud',facebook:'Facebook',bandcamp:'Bandcamp',website:'Website oficial',x:'X (Twitter)'};
 
 const ICON={
-  "youtube": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"3.5\" fill=\"currentColor\"/><path d=\"M10 9.5v5l4.5-2.5z\" fill=\"#fff\"/>",
-  "spotify": "<circle cx=\"12\" cy=\"12\" r=\"10\" fill=\"currentColor\"/><path d=\"M6.5 9.5c3.5-1 7.5-.7 11 1M7 12.7c3-.8 6.2-.5 9 1M7.7 15.7c2.5-.6 5-.4 7.3.8\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"/>",
-  "instagram": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"17.2\" cy=\"6.8\" r=\"1.2\" fill=\"currentColor\"/>",
-  "tiktok": "<path d=\"M14 3v11.2a3.2 3.2 0 1 1-3.2-3.2M14 3c.4 2.6 2 4.2 5 4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>",
-  "applemusic": "<path d=\"M9 17.5V6.5l10-2v11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"7\" cy=\"17.5\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"17\" cy=\"15.5\" r=\"2.4\" fill=\"currentColor\"/>",
-  "soundcloud": "<path d=\"M3 14v3M5.6 12v5M8.2 10v7\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M10.8 17V9.5a5 5 0 0 1 9.2 1.6 3 3 0 0 1-.6 5.9z\" fill=\"currentColor\"/>",
-  "facebook": "<path d=\"M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.6 1.7-1.6h1.6V3.4a17 17 0 0 0-2.4-.2c-2.5 0-4.1 1.5-4.1 4.2v2.4H7.6V13h2.7v8z\" fill=\"currentColor\"/>",
-  "bandcamp": "<path d=\"M3 17.5 9 6.5h12l-6 11z\" fill=\"currentColor\"/>",
-  "website": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M3 12h18\" stroke=\"currentColor\" stroke-width=\"1.8\"/>"
+youtube:'<rect x="2.5" y="6" width="19" height="12" rx="3.5" fill="currentColor"/><path d="M10 9.5v5l4.5-2.5z" fill="#fff"/>',
+spotify:'<circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M6.5 9.5c3.5-1 7.5-.7 11 1M7 12.7c3-.8 6.2-.5 9 1M7.7 15.7c2.5-.6 5-.4 7.3.8" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>',
+instagram:'<rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/>',
+tiktok:'<path d="M14 3v11.2a3.2 3.2 0 1 1-3.2-3.2M14 3c.4 2.6 2 4.2 5 4.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>',
+applemusic:'<path d="M9 17.5V6.5l10-2v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="2.4" fill="currentColor"/><circle cx="17" cy="15.5" r="2.4" fill="currentColor"/>',
+soundcloud:'<path d="M3 14v3M5.6 12v5M8.2 10v7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M10.8 17V9.5a5 5 0 0 1 9.2 1.6 3 3 0 0 1-.6 5.9z" fill="currentColor"/>',
+facebook:'<path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.6 1.7-1.6h1.6V3.4a17 17 0 0 0-2.4-.2c-2.5 0-4.1 1.5-4.1 4.2v2.4H7.6V13h2.7v8z" fill="currentColor"/>',
+bandcamp:'<path d="M3 17.5 9 6.5h12l-6 11z" fill="currentColor"/>',
+website:'<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18" stroke="currentColor" stroke-width="1.8"/>',
+x:'<path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2"/>'
 };
 
-ICON.x='<path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2"/>';
-
-const ROOT=path.resolve(path.dirname(IN),'..'),
-src=JSON.parse(fs.readFileSync(IN,'utf8')),
-ids=new Set(),
-erros=[];
+const ROOT=path.resolve(path.dirname(IN),'..');
+const src=JSON.parse(fs.readFileSync(IN,'utf8'));
+const ids=new Set(),erros=[];
 
 for(const a of src.artistas){
-
   if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(a.id||''))
-    erros.push('id inválido (usa minúsculas, números e hífens): '+a.id);
+    erros.push('id inválido: '+a.id);
 
   if(ids.has(a.id))
     erros.push('id repetido: '+a.id);
@@ -69,25 +37,25 @@ for(const a of src.artistas){
 
   for(const[k,v]of Object.entries(a.links||{}))
     if(v&&(!PLAT[k]||!/^https:\/\//.test(v)))
-      erros.push(`link inválido em ${a.id}: ${k} (tem de começar por https://)`);
+      erros.push('link inválido em '+a.id+': '+k);
 
-  if(a.nascimento && /^\d{4}-/.test(a.nascimento) && idade(a.nascimento)<18)
+  if(a.nascimento&&/^\d{4}-/.test(a.nascimento)&&idade(a.nascimento)<18)
     erros.push('Data de nascimento de menor: '+a.id);
 
-  if(a.anoFormacao && (!/^\d{4}$/.test(String(a.anoFormacao)) || !dataValida(String(a.anoFormacao))))
+  if(a.anoFormacao&&(!/^\d{4}$/.test(String(a.anoFormacao))||!dataValida(String(a.anoFormacao))))
     erros.push('Ano de formação inválido: '+a.id);
 
-  if(a.outrasLigacoes && (!Array.isArray(a.outrasLigacoes)||a.outrasLigacoes.some(v=>typeof v!=='string'||!/^https:\/\//.test(v))))
+  if(a.outrasLigacoes&&(!Array.isArray(a.outrasLigacoes)||a.outrasLigacoes.some(v=>typeof v!=='string'||!/^https:\/\//.test(v))))
     erros.push('Outras ligações inválidas: '+a.id);
 
-  if(a.membros && (!Array.isArray(a.membros)||a.membros.some(m=>!m||typeof m.nome!=='string'||!m.nome.trim())))
+  if(a.membros&&(!Array.isArray(a.membros)||a.membros.some(m=>!m||typeof m.nome!=='string'||!m.nome.trim())))
     erros.push('Membros inválidos: '+a.id);
 
   if(a.nascimento&&!dataValida(a.nascimento))
-    erros.push('nascimento inválido em '+a.id+' (usa uma data real: AAAA-MM-DD, ou só AAAA)');
+    erros.push('nascimento inválido em '+a.id);
 
   if(a.foto&&!/^https?:/.test(a.foto)&&!fs.existsSync(path.join(ROOT,a.foto)))
-    erros.push(`foto não encontrada em ${a.id}: ${a.foto}`);
+    erros.push('foto não encontrada em '+a.id+': '+a.foto);
 }
 
 if(erros.length){
@@ -101,8 +69,8 @@ const w=(p,c)=>{
   fs.writeFileSync(p,c);
 };
 
-const foto=f=>/^https?:/.test(f)?f:'../../'+f,
-fotoAbs=f=>/^https?:/.test(f)?f:SITE+'/'+f;
+const foto=f=>/^https?:/.test(f)?f:'../../'+f;
+const fotoAbs=f=>/^https?:/.test(f)?f:SITE+'/'+f;
 
 function rotulo(v){
   try{
@@ -119,9 +87,11 @@ function rotulo(v){
 
 function pagina(a){
 
-  const url=`${SITE}/artistas/${a.id}/`,
-  gen=a.generos||[],
-  L=Object.entries(a.links||{}).filter(([k,v])=>v&&PLAT[k]);
+  const url=`${SITE}/artistas/${a.id}/`;
+  const gen=a.generos||[];
+  const L=Object.entries(a.links||{}).filter(([k,v])=>v&&PLAT[k]);
+
+  const grupo=/duo|banda|grupo/i.test(a.tipo||'');
 
   const d=(a.apresentacao||`${a.nome}, artista ${a.ilha?'da ilha de '+a.ilha:'dos Açores'}${gen.length?' ('+gen.join(', ')+')':''}. Perfil no CS GAPPY.`).slice(0,160);
 
@@ -137,18 +107,20 @@ function pagina(a){
   if(gen.length)ld.genre=gen;
   if(L.length)ld.sameAs=L.map(([k,v])=>v);
 
-  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(a.nascimento||''),
-  ida=idade(a.nascimento);
-
+  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(a.nascimento||'');
+  const ida=idade(a.nascimento);
   const rows=[];
-  const grupo=['Duo','Banda/Grupo'].includes(a.tipo);
 
   if(a.tipo)
     rows.push(['Tipo de projeto',E(a.tipo)]);
 
   if(a.anoFormacao)
     rows.push([
-      a.anoFim?'Período de atividade':grupo?'Ano de formação':'Em atividade desde',
+      a.anoFim
+        ?'Período de atividade'
+        :grupo
+          ?'Ano de formação'
+          :'Em atividade desde',
       E(a.anoFormacao)+(a.anoFim?'–'+E(a.anoFim):'')
     ]);
 
@@ -158,19 +130,23 @@ function pagina(a){
   if(!grupo&&a.falecimento)
     rows.push(['Falecimento',E(a.falecimento)]);
 
-  if(!grupo&&m&&!a.falecimento&&a.situacao!=='Falecido')
+  if(!grupo&&m&&!a.falecimento&&a.situacao!=='Falecido'){
     rows.push(
       ['Nascimento',`${+m[3]} de ${MES[+m[2]-1]} de ${m[1]}`],
       ['Idade',`<span data-nasc="${a.nascimento}">${ida} anos</span>`]
     );
-  else if(!grupo&&a.nascimento)
-    rows.push(['Ano de nascimento',a.nascimento]);
+  }else if(!grupo&&a.nascimento){
+    rows.push(['Ano de nascimento',E(a.nascimento)]);
+  }
 
   if(a.ilha)
     rows.push(['Ilha',E(a.ilha)]);
 
   if(gen.length)
     rows.push(['Géneros',gen.map(E).join(', ')]);
+
+  if(a.situacao)
+    rows.push(['Estado de atividade',E(a.situacao)]);
 
   const bio=(a.biografia||'')
     .split(/\n\s*\n/)
@@ -261,7 +237,7 @@ ${PLAT[k]}
 ${a.outrasLigacoes?.length?`
 <h2>Outras ligações</h2>
 <div class="links">
-${a.outrasLigacoes.map((v,i)=>`
+${a.outrasLigacoes.map(v=>`
 <a class="btn s" href="${E(v)}" target="_blank" rel="noopener">${E(rotulo(v))}</a>
 `).join('')}
 </div>
@@ -328,13 +304,16 @@ document.querySelectorAll('[data-nasc]').forEach(function(e){
 
 const ad=path.join(OUT,'artistas');
 
-if(fs.existsSync(ad))
-  for(const d of fs.readdirSync(ad))
-    if(!ids.has(d))
+if(fs.existsSync(ad)){
+  for(const d of fs.readdirSync(ad)){
+    if(!ids.has(d)){
       fs.rmSync(path.join(ad,d),{
         recursive:true,
         force:true
       });
+    }
+  }
+}
 
 src.artistas.forEach(a=>
   w(`artistas/${a.id}/index.html`,pagina(a))
