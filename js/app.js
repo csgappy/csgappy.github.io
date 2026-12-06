@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),{filtrar,ordenar,baralhar,outro}=CSG;
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ILHAS=['Santa Maria','São Miguel','Terceira','Graciosa','São Jorge','Pico','Faial','Flores','Corvo'];
+const ILHAS=['Santa Maria','São Miguel','Terceira','Graciosa','São Jorge','Pico','Faial','Flores','Corvo','Várias ilhas'];
 let D={generos:[],artistas:[]},base=[],gen='';
 function card(a,i){
   const img=a.foto?`<img src="${esc(a.foto)}" alt="Foto de ${esc(a.nome)}" loading="lazy">`:`<b>${esc([...a.nome][0])}</b>`;
