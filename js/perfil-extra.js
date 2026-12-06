@@ -54,7 +54,7 @@ if (b) b.onclick = async () => {
     const section = document.createElement('div');
     section.className = 'perfil-video';
     section.style.cssText =
-      'min-width:0;width:100%;max-width:680px;order:4;margin-bottom:12px';
+      'min-width:0;width:100%;margin-top:18px;order:7';
 
     const heading = document.createElement('h2');
     heading.textContent = 'Última publicação no YouTube';
@@ -129,15 +129,14 @@ if (b) b.onclick = async () => {
     card.append(media, title, date, link);
     section.append(heading, card);
 
-    const bio = Array.from(content.children).find(
-      el => el.tagName === 'H2' && el.textContent === 'Biografia'
-    );
-
-    if (bio) {
-      bio.before(section);
-    } else {
-      content.append(section);
+    const lateral = document.querySelector('#perfil .perfil-lateral');
+    const mobile = window.matchMedia('(max-width: 760px)');
+    function posicionar() {
+      const target = mobile.matches ? content : (lateral || content);
+      if (section.parentElement !== target) target.append(section);
     }
+    posicionar();
+    mobile.addEventListener('change', posicionar);
 
   } catch (e) {
     // O perfil permanece disponível se o feed falhar.
