@@ -92,30 +92,6 @@
       ],
       "apresentacao": "Perfil de demonstração (fictício).",
       "links": {}
-    },
-    {
-      "id": "joaquim",
-      "nome": "joaquim",
-      "tipo": "Artista a solo",
-      "ilha": "São Miguel",
-      "generos": [
-        "Afrobeat / Afrobeats",
-        "Alternativo",
-        "Blues",
-        "Clássica",
-        "Country",
-        "Dance"
-      ],
-      "adicionado": "2026-12-06",
-      "apresentacao": "",
-      "biografia": "ewwwwwwwwwwwwwwwwwww",
-      "links": {},
-      "anoFormacao": "1996",
-      "nomeRegisto": "Pedro pavão",
-      "nascimento": "1992-05-31",
-      "outrasLigacoes": [],
-      "membros": [],
-      "foto": "img/artistas/joaquim.jpg"
     }
   ]
 }
