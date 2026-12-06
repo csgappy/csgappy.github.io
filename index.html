@@ -1,10 +1,28 @@
 <!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CS GAPPY | Diretório de artistas dos Açores</title>
-<meta name="description" content="CS GAPPY: plataforma para descobrir a música e os artistas dos Açores.">
+
+
 <meta name="theme-color" content="#071B3B"><link rel="icon" href="img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="img/marca/favicon.png">
+
+
+<link rel="stylesheet" href="css/style.css?v=4"><script>document.documentElement.className='js'</script>
+<title>CS GAPPY | Diretório de artistas dos Açores</title>
+<meta name="description" content="Descobre artistas, bandas e géneros musicais dos Açores. Explora perfis e encontra música das nove ilhas no CS GAPPY.">
 <link rel="canonical" href="https://csgappy.github.io/">
-<meta property="og:title" content="CS GAPPY | Música dos Açores"><meta property="og:description" content="A música dos Açores merece ser descoberta."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta property="og:url" content="https://csgappy.github.io/">
-<link rel="stylesheet" href="css/style.css?v=4"><script>document.documentElement.className='js'</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CS GAPPY","url":"https://csgappy.github.io/","description":"Diretório de artistas dos Açores"}</script></head><body>
+<meta property="og:type" content="website">
+<meta property="og:title" content="CS GAPPY | Diretório de artistas dos Açores">
+<meta property="og:description" content="Descobre artistas, bandas e géneros musicais dos Açores. Explora perfis e encontra música das nove ilhas no CS GAPPY.">
+<meta property="og:url" content="https://csgappy.github.io/">
+<meta property="og:image" content="https://csgappy.github.io/img/marca/partilha.jpg">
+<meta property="og:image:alt" content="CS GAPPY — música dos Açores">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="CS GAPPY">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CS GAPPY | Diretório de artistas dos Açores">
+<meta name="twitter:description" content="Descobre artistas, bandas e géneros musicais dos Açores. Explora perfis e encontra música das nove ilhas no CS GAPPY.">
+<meta name="twitter:image" content="https://csgappy.github.io/img/marca/partilha.jpg">
+<meta name="twitter:image:alt" content="CS GAPPY — música dos Açores">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://csgappy.github.io/","name":"CS GAPPY | Diretório de artistas dos Açores","url":"https://csgappy.github.io/","description":"Descobre artistas, bandas e géneros musicais dos Açores. Explora perfis e encontra música das nove ilhas no CS GAPPY.","inLanguage":"pt-PT","publisher":{"@type":"Organization","@id":"https://csgappy.github.io/#organizacao","name":"CS GAPPY","url":"https://csgappy.github.io/","logo":"https://csgappy.github.io/img/marca/logo-menu.webp"}}</script>
+</head><body>
 <a class="skip" href="#main">Saltar para o conteúdo</a>
 <header><div class="wrap nav"><a class="logo" href="#inicio" aria-label="CS GAPPY, início"><img src="img/marca/logo-menu.webp" alt="CS GAPPY" width="190" height="42"></a>
 <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -20,7 +38,10 @@
 <section id="aniversarios-hoje" hidden><div class="wrap"><p class="eyebrow">Aniversários</p><h2>Parabéns aos artistas!</h2><div class="birthday-grid" id="birthday-list"></div><a class="btn s birthday-link" href="aniversarios/">Ver todos os aniversários</a></div></section><section><div class="wrap reveal"><p class="eyebrow">Em destaque</p><h2>Descobre artistas</h2><p class="sub">Descobre artistas diferentes de cada vez que visitas o CS GAPPY.</p><div class="grid" id="destaque"></div></div></section>
 <section id="novidades" hidden><div class="wrap"><p class="eyebrow">YouTube</p><h2>Novidades dos artistas</h2><p class="sub">A última publicação de cada artista.</p><div id="novidades-lista" class="novidades-grid"></div></div></section><section id="diretorio" class="dir"><div class="wrap reveal"><p class="eyebrow">Diretório</p><h2>Todos os artistas</h2><p class="sub">Pesquisa por nome e filtra por género ou ilha.</p>
 <div class="tools"><input id="q" type="search" placeholder="Pesquisar artista…" aria-label="Pesquisar por nome"><select id="ilha" aria-label="Filtrar por ilha"></select><select id="ordem" aria-label="Ordenar"><option value="todos">Todos (A–Z)</option><option value="recentes">Recentes</option><option value="aleatorios">Aleatórios</option></select><button class="btn s" id="baralhar" hidden style="padding:11px 20px;font-family:inherit">Baralhar</button><span id="cont" class="meta" role="status"></span></div>
-<div class="grid" id="lista"></div><p class="empty" id="vazio" hidden>Nenhum artista encontrado.</p></div></section>
+<div class="grid" id="lista"></div><p class="empty" id="vazio" hidden>Nenhum artista encontrado.</p>
+<!-- SEO-DIRETORIO:inicio -->
+<div class="links"><a class="btn s" href="/ilhas/">Artistas por ilha</a><a class="btn s" href="/generos/">Artistas por género</a></div><details><summary>Lista de perfis</summary><ul><li><a href="/artistas/cs-gappy/">CS GAPPY</a></li><li><a href="/artistas/pedrem/">Pedrem</a></li></ul></details>
+<!-- SEO-DIRETORIO:fim --></div></section>
 <section id="generos"><div class="wrap reveal"><p class="eyebrow">Géneros</p><h2>Explora por estilo</h2><p class="sub">Escolhe um género e vê os artistas no diretório.</p><div class="chips" id="chips"></div></div></section>
 <section id="sobre" class="dir"><div class="wrap reveal about"><div><p class="eyebrow">Sobre</p><h2>Um palco para os Açores</h2><p>O CS GAPPY existe para valorizar, divulgar e facilitar a descoberta de artistas açorianos, qualquer que seja a sua dimensão ou estilo. Os artistas são os protagonistas; a plataforma é o palco.</p></div>
 <div class="pill"><div><b>Descobrir</b><br>Artistas de todas as ilhas e géneros.</div><div><b>Ligar</b><br>Spotify, YouTube, Instagram e mais, num só perfil.</div><div><b>Crescer</b><br>Um diretório aberto a novos artistas.</div></div></div></section>
@@ -28,5 +49,5 @@
 <a class="btn p" href="https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec">Candidatura de artista</a></div></section>
 </main>
 <footer><div class="wrap"><div><strong>CS <span style="color:var(--sky)">GAPPY</span></strong><p>Nove ilhas, uma só banda sonora.</p><p>© CS GAPPY. Todos os direitos reservados.</p></div>
-<ul><li><a href="#inicio">Início</a></li><li><a href="#diretorio">Artistas</a></li><li><a href="#generos">Géneros</a></li><li><a href="aniversarios/">Aniversários</a></li><li><a href="#sobre">Sobre</a></li><li><a href="https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec">Candidatura de artista</a></li><li><a href="privacidade/">Privacidade</a></li></ul></div></footer>
+<ul><li><a href="#inicio">Início</a></li><li><a href="#diretorio">Artistas</a></li><li><a href="#generos">Géneros</a></li><li><a href="aniversarios/">Aniversários</a></li><li><a href="#sobre">Sobre</a></li><li><a href="https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec">Candidatura de artista</a></li><li><a href="adicionar-artista/">Informações sobre candidaturas</a></li><li><a href="privacidade/">Privacidade</a></li></ul></div></footer>
 <script src="js/util.js"></script><script src="js/aniversarios.js?v=1"></script><script src="js/app.js?v=4"></script><script src="js/novidades.js"></script></body></html>

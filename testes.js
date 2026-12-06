@@ -16,10 +16,10 @@ t('ficheiros commitados batem certo com o gerador (nada desatualizado)',()=>{A.s
 t('data/artistas.json só tem ids que existem em dados/ e têm página',()=>{for(const a of JSON.parse(rd(R+'/data/artistas.json')).artistas){A.ok(ids.includes(a.id),a.id);A.ok(fs.existsSync(`${R}/artistas/${a.id}/index.html`))}});
 t('cartões e botão aleatório usam o id real (nunca a posição)',()=>{const s=rd(R+'/js/app.js');A.ok(s.includes('artistas/${encodeURIComponent(a.id)}/'));A.ok(s.includes("'artistas/'+encodeURIComponent(a.id)"));A.ok(!/artistas\/[^`']*\$\{i[^a-z]/.test(s))});
 t('Artistas reais têm página própria e estão no sitemap',()=>{const sm=rd(R+'/sitemap.xml');for(const i of reais)A.ok(sm.includes('/artistas/'+i+'/'),i);for(const d of demos)A.ok(!sm.includes('/artistas/'+d+'/'),d);A.ok(rd(R+'/robots.txt').includes('Sitemap: https://csgappy.github.io/sitemap.xml'))});
-t('SEO: título, descrição, canónico, OG, JSON-LD; demos com noindex, reais sem',()=>{for(const a of dados.artistas){const h=rd(`${R}/artistas/${a.id}/index.html`);A.ok(h.includes(`<title>${a.nome} | CS GAPPY</title>`));A.ok(/<meta name="description" content="[^"]+">/.test(h));A.ok(h.includes(`<link rel="canonical" href="https://csgappy.github.io/artistas/${a.id}/">`));A.ok(h.includes('og:title')&&h.includes('og:url'));JSON.parse(/application\/ld\+json">(.*?)<\/script>/s.exec(h)[1]);A.strictEqual(h.includes('noindex'),!!a.demo,a.id)}});
+t('SEO: título, descrição, canónico, OG, JSON-LD; demos com noindex, reais sem',()=>{for(const a of dados.artistas){const h=rd(`${R}/artistas/${a.id}/index.html`);A.ok(h.includes(`<title>${a.nome}${a.ilha?` — ${a.ilha}`:a.generos?.[0]?` — ${a.generos[0]}`:""} | CS GAPPY</title>`));A.ok(/<meta name="description" content="[^"]+">/.test(h));A.ok(h.includes(`<link rel="canonical" href="https://csgappy.github.io/artistas/${a.id}/">`));A.ok(h.includes('og:title')&&h.includes('og:url'));JSON.parse(/application\/ld\+json">(.*?)<\/script>/s.exec(h)[1]);A.strictEqual(h.includes('noindex'),!!a.demo,a.id)}});
 t('candidaturas: endereço válido e alternativa quando indisponível',()=>{const h=rd(R+'/index.html'),c=rd(R+'/adicionar-artista/config.js'),f=rd(R+'/adicionar-artista/index.html');A.ok(h.includes('https://script.google.com/macros/s/'));A.ok(f.includes('location.replace(a.href)'));A.ok(/^window\.CSG_FORM_URL\s*=\s*'(?:https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec)?';\s*$/.test(c));A.ok(!/<form[^>]*action=/.test(h));A.ok(f.includes('O formulário ainda não está disponível')&&f.includes('id="apply"')&&f.includes('hidden'));});
-t('workflow: publica pelas ações oficiais, testes bloqueiam a publicação, sem ciclos',()=>{const w=rd(R+'/.github/workflows/gerar.yml');for(const a of['actions/checkout@','actions/setup-node@','actions/configure-pages@','actions/upload-pages-artifact@','actions/deploy-pages@'])A.ok(w.includes(a),a);A.ok(w.includes('workflow_dispatch')&&/pages: write/.test(w)&&/id-token: write/.test(w));A.ok(!/git (push|commit|add)|contents: write|continue-on-error/.test(w));const x=s=>w.indexOf(s);A.ok(x('node gerar.js')>0&&x('node gerar.js')<x('node testes.js')&&x('node testes.js')<x('node montar.js')&&x('node montar.js')<x('upload-pages-artifact'));A.ok(/needs: build/.test(w)&&w.includes('name: github-pages')&&x('upload-pages-artifact')<x('deploy-pages'));const p=/paths:\s*\[(.*)\]/.exec(w)[1];for(const k of['dados/','img/','css/','js/','gerar.js','testes.js'])A.ok(p.includes(k),k);for(const k of['data/','artistas/','sitemap'])A.ok(!p.includes(k),k)});
-t('pasta pública: inclui o site completo e exclui dados internos, scripts e testes',()=>{const o=path.join(tmp,'site');cp.execFileSync('node',[R+'/montar.js',o],{stdio:'pipe'});const ex=p=>fs.existsSync(path.join(o,p));for(const p of['index.html','artista.html','favicon.svg','robots.txt','sitemap.xml','css/style.css','js/app.js','js/util.js','data/artistas.json'])A.ok(ex(p),p);for(const i of ids)A.ok(ex(`artistas/${i}/index.html`),i);for(const p of['dados','gerar.js','testes.js','montar.js','.github','.git','node_modules'])A.ok(!ex(p),p);const todos=[];(function w(d){for(const f of fs.readdirSync(d,{withFileTypes:true}))f.isDirectory()?w(path.join(d,f.name)):todos.push(path.join(d,f.name))})(o);A.ok(!todos.some(f=>rd(f).includes('SEGREDO-INTERNO')||(f.endsWith('.json')&&rd(f).includes('"interno"'))))});
+t('workflow: publica pelas ações oficiais, testes bloqueiam a publicação, sem ciclos',()=>{const w=rd(R+'/.github/workflows/gerar.yml');for(const a of['actions/checkout@','actions/setup-node@','actions/configure-pages@','actions/upload-pages-artifact@','actions/deploy-pages@'])A.ok(w.includes(a),a);A.ok(w.includes('workflow_dispatch')&&/pages: write/.test(w)&&/id-token: write/.test(w));A.ok(!/git (push|commit|add)|contents: write|continue-on-error/.test(w));const x=s=>w.indexOf(s);A.ok(x('node gerar.js')>0&&x('node gerar.js')<x('node testes.js')&&x('node testes.js')<x('node montar.js')&&x('node montar.js')<x('upload-pages-artifact'));A.ok(/needs: build/.test(w)&&w.includes('name: github-pages')&&x('upload-pages-artifact')<x('deploy-pages'));const p=/paths:\s*\[(.*)\]/.exec(w)[1];for(const k of['dados/','img/','css/','js/','gerar.js','seo.js','testes.js'])A.ok(p.includes(k),k);for(const k of['data/','artistas/','sitemap'])A.ok(!p.includes(k),k)});
+t('pasta pública: inclui o site completo e exclui dados internos, scripts e testes',()=>{const o=path.join(tmp,'site');cp.execFileSync('node',[R+'/montar.js',o],{stdio:'pipe'});const ex=p=>fs.existsSync(path.join(o,p));for(const p of['index.html','artista.html','favicon.svg','robots.txt','sitemap.xml','css/style.css','js/app.js','js/util.js','data/artistas.json','ilhas/index.html','generos/index.html','img/marca/partilha.jpg','google881f308692600ead.html','aniversarios/index.html','privacidade/index.html','adicionar-artista/config.js'])A.ok(ex(p),p);for(const i of ids)A.ok(ex(`artistas/${i}/index.html`),i);for(const p of['dados','gerar.js','seo.js','testes.js','montar.js','.github','.git','node_modules'])A.ok(!ex(p),p);const todos=[];(function w(d){for(const f of fs.readdirSync(d,{withFileTypes:true}))f.isDirectory()?w(path.join(d,f.name)):todos.push(path.join(d,f.name))})(o);A.ok(!todos.some(f=>rd(f).includes('SEGREDO-INTERNO')||(f.endsWith('.json')&&rd(f).includes('"interno"'))))});
 // fixture com todos os campos
 const F=path.join(tmp,'f');fs.mkdirSync(F+'/dados',{recursive:true});fs.mkdirSync(F+'/img');fs.writeFileSync(F+'/img/x.jpg','');
 const base={id:'completo',nome:'Teste <b>',nomeRegisto:'N R',nascimento:'1996-08-08',ilha:'Pico',generos:['Pop'],foto:'img/x.jpg',apresentacao:'Olá',biografia:'P1\n\nP2 <script>x</script>',interno:{origem:'SEGREDO-INTERNO'},links:{youtube:'https://youtube.com/@x',spotify:'https://open.spotify.com/artist/x',instagram:'https://instagram.com/x',tiktok:'https://tiktok.com/@x',applemusic:'https://music.apple.com/x',soundcloud:'https://soundcloud.com/x',facebook:'https://facebook.com/x',bandcamp:'https://x.bandcamp.com',website:'https://x.pt',}};
@@ -32,4 +32,63 @@ for(const [nome,a] of[['data impossível',{...base,nascimento:'1996-15-40'}],['l
 t('remover um artista apaga a sua pasta',()=>{const o=path.join(tmp,'o4');gerar(fx([base,{id:'outro',nome:'Outro'}]),o);A.ok(fs.existsSync(o+'/artistas/completo'));gerar(fx([{id:'outro',nome:'Outro'}]),o);A.ok(!fs.existsSync(o+'/artistas/completo'))});
 t('44 géneros e classificação coerente',()=>{A.strictEqual(dados.generos.length,44);A.strictEqual(new Set(dados.generos).size,44);for(const a of dados.artistas)for(const g of a.generos||[])A.ok(dados.generos.includes(g),g)});
 t('grupo com membros, formação, X e ligações adicionais',()=>{const o=path.join(tmp,'grupo');gerar(fx([{id:'grupo',nome:'Grupo',tipo:'Banda/Grupo',anoFormacao:'2020',membros:[{nome:'Membro',funcao:'Guitarra'}],links:{x:'https://x.com/grupo'},outrasLigacoes:['https://example.org']}]),o);const h=rd(o+'/artistas/grupo/index.html');for(const v of ['Ano de forma\u00e7\u00e3o','2020','Membros','Guitarra','X (Twitter)','Outras ligações'])A.ok(h.includes(v),v)});
+t('SEO: catálogo com nove ilhas, ligações HTML, sitemap e metadados consistentes',()=>{
+  const SEO=require('./seo');
+  const c=SEO.catalog(dados.artistas,dados.generos);
+  A.strictEqual(c.islands.length,9);
+  A.strictEqual(c.genres.length,44);
+  A.strictEqual(c.genres.filter(g=>g.artists.length===0).length,34);
+  const routes=['/','/aniversarios/','/privacidade/','/adicionar-artista/','/ilhas/','/generos/',
+    ...c.islands.map(g=>g.route),...c.genres.map(g=>g.route),...dados.artistas.map(a=>'/artistas/'+a.id+'/')];
+  const sm=rd(R+'/sitemap.xml');
+  const locs=[...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+  A.strictEqual(locs.length,new Set(locs).size);
+  for(const u of locs)A.ok(routes.includes(new URL(u).pathname),u);
+  const local=(u,base)=>{let p=new URL(u,base);if(p.origin!==SEO.SITE)return;
+    const target=R+decodeURIComponent(p.pathname)+(p.pathname.endsWith('/')?'index.html':'');
+    A.ok(fs.existsSync(target),p.pathname);
+  };
+  for(const route of routes){
+    const file=route+'index.html',h=rd(R+file),url=SEO.SITE+route;
+    for(const pattern of [/<title>/g,/<meta name="description"/g,/<link rel="canonical"/g])
+      A.strictEqual([...h.matchAll(pattern)].length,1,route);
+    A.ok(h.includes('href="'+url+'"')&&h.includes('og:image')&&h.includes('twitter:card'),route);
+    A.strictEqual(locs.includes(url),!h.includes('content="noindex, follow"'),route);
+    const ld=JSON.parse(/application\/ld\+json">(.*?)<\/script>/s.exec(h)[1]);
+    A.strictEqual(ld['@context'],'https://schema.org');
+    A.ok(!/birthDate|email|SEGREDO-INTERNO/.test(JSON.stringify(ld)),route);
+    for(const m of h.matchAll(/<(?:a|link|img|script)\b[^>]*?\b(?:href|src)="([^"]+)"/g))local(m[1],url);
+    for(const m of h.matchAll(/property="og:image" content="([^"]+)"/g))local(m[1],url);
+    if(route.startsWith('/ilhas/')||route.startsWith('/generos/'))A.strictEqual(h,rd(out+file),route);
+  }
+  const home=rd(R+'/index.html');
+  for(const i of reais)A.ok(home.includes('href="/artistas/'+i+'/"'),i);
+  for(const i of demos)A.ok(!home.includes('href="/artistas/'+i+'/"'),i);
+  for(const g of [...c.islands,...c.genres])for(const a of g.artists){
+    A.ok(rd(R+g.route+'index.html').includes('href="/artistas/'+a.id+'/"'),g.route);
+    A.ok(rd(R+'/artistas/'+a.id+'/index.html').includes('href="'+g.route+'"'),a.id);
+  }
+});
+t('SEO: novos géneros, acentos e colisões, banda, demonstrações e remoção',()=>{
+  const o=path.join(tmp,'seo');
+  const input=[{id:'novo',nome:'Novo',tipo:'Banda',ilha:'Corvo',generos:['Pós Rock','Pos-Rock']},
+    {id:'demo',nome:'Demo',demo:true,ilha:'Pico',generos:['Inexistente']}];
+  gerar(fx(input),o);
+  const SEO=require('./seo'), c=SEO.catalog(input);
+  A.strictEqual(c.genres.length,2);
+  A.notStrictEqual(c.genres[0].route,c.genres[1].route);
+  A.ok(rd(o+'/artistas/novo/index.html').includes('"@type":"MusicGroup"'));
+  A.ok(rd(o+'/artistas/demo/index.html').includes('noindex, follow'));
+  A.ok(!rd(o+'/sitemap.xml').includes('/ilhas/pico/'));
+  A.ok(!fs.existsSync(o+'/generos/inexistente/index.html'));
+  A.ok(rd(o+'/generos/pop/index.html').includes('noindex, follow'));
+  A.ok(!rd(o+'/sitemap.xml').includes('/generos/pop/'));
+  const current=rd(o+'/sitemap.xml');
+  A.ok(current.includes('/ilhas/corvo/'));
+  for(const g of c.genres)A.ok(current.includes(g.route));
+  gerar(fx([]),o);
+  for(const g of c.genres)A.ok(!fs.existsSync(o+g.route+'index.html'));
+  A.ok(rd(o+'/ilhas/corvo/index.html').includes('noindex, follow'));
+});
+
 console.log(`\n${n} testes passaram`+(process.exitCode?' (HÁ FALHAS)':''));

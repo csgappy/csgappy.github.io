@@ -1,7 +1,8 @@
 
 // Uso: node gerar.js
 const fs=require('fs'),path=require('path'),{idade,dataValida}=require('./js/util.js');
-const SITE='https://csgappy.github.io',IN=process.argv[2]||'dados/artistas.json',OUT=process.argv[3]||'.';
+const SEO=require('./seo.js');
+const {SITE}=SEO,IN=process.argv[2]||'dados/artistas.json',OUT=process.argv[3]||'.';
 const E=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const PLAT={youtube:'YouTube',spotify:'Spotify',instagram:'Instagram',tiktok:'TikTok',applemusic:'Apple Music',soundcloud:'SoundCloud',facebook:'Facebook',bandcamp:'Bandcamp',website:'Website oficial',x:'X (Twitter)'};
@@ -85,6 +86,8 @@ function rotulo(v){
   }
 }
 
+const catalogo=SEO.catalog(src.artistas,src.generos);
+
 function pagina(a){
 
   const url=`${SITE}/artistas/${a.id}/`;
@@ -92,20 +95,25 @@ function pagina(a){
   const L=Object.entries(a.links||{}).filter(([k,v])=>v&&PLAT[k]);
 
   const grupo=/duo|banda|grupo/i.test(a.tipo||'');
-
-  const d=(a.apresentacao||`${a.nome}, artista ${a.ilha?'da ilha de '+a.ilha:'dos Açores'}${gen.length?' ('+gen.join(', ')+')':''}. Perfil no CS GAPPY.`).slice(0,160);
-
+  const title=a.nome+(a.ilha?' — '+a.ilha:(gen[0]?' — '+gen[0]:''))+' | CS GAPPY';
+  const base=(a.apresentacao||'').trim().replace(/\s+/g,' ');
+  const fallback=a.nome+(a.ilha?' · '+a.ilha:'')+(gen.length?' · '+gen.join(', '):'')+'. Perfil no CS GAPPY.';
+  const summary=base || fallback;
+  const d=summary.length>160 ? summary.slice(0,157).replace(/\s+\S*$/,'')+'…' : summary;
   const ld={
-    '@context':'https://schema.org',
-    '@type':'MusicGroup',
+    '@type':grupo?'MusicGroup':'Person',
+    '@id':url+'#artista',
     name:a.nome,
     url,
     description:d
   };
-
   if(a.foto)ld.image=fotoAbs(a.foto);
-  if(gen.length)ld.genre=gen;
+  if(gen.length&&grupo)ld.genre=gen;
   if(L.length)ld.sameAs=L.map(([k,v])=>v);
+  const schema={'@graph':[
+    {'@type':'ProfilePage','@id':url,url,name:title,description:d,inLanguage:'pt-PT',mainEntity:{'@id':ld['@id']}},
+    ld
+  ]};
 
   const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(a.nascimento||'');
   const ida=idade(a.nascimento);
@@ -160,20 +168,11 @@ function pagina(a){
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${E(a.nome)} | CS GAPPY</title>
-<meta name="description" content="${E(d)}">
-<link rel="canonical" href="${url}">
-${a.demo?'<meta name="robots" content="noindex">':''}
-<meta property="og:type" content="profile">
-<meta property="og:title" content="${E(a.nome)} | CS GAPPY">
-<meta property="og:description" content="${E(d)}">
-<meta property="og:url" content="${url}">
-${a.foto?`<meta property="og:image" content="${E(fotoAbs(a.foto))}">`:''}
-<meta name="twitter:card" content="summary">
+${SEO.meta({title,description:d,route:`/artistas/${a.id}/`,image:a.foto?fotoAbs(a.foto):SEO.IMAGE,imageAlt:a.foto?`Fotografia de ${a.nome}`:undefined,noindex:a.demo,type:grupo?"website":"profile"})}
 <meta name="theme-color" content="#071B3B">
 <link rel="icon" href="../../img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="../../img/marca/favicon.png">
 <link rel="stylesheet" href="../../css/style.css">
-<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
+${SEO.json(schema)}
 </head>
 <body>
 
@@ -265,6 +264,8 @@ ${a.destaques.slice(0,4)
 <div class="bio">
 ${bio||'<p class="meta">Biografia ainda não disponível.</p>'}
 </div>
+
+${catalogo.links(a)}
 
 <div class="perfil-acoes">
 <button class="btn s" id="partilhar">Partilhar perfil</button>
@@ -377,9 +378,14 @@ w('data/artistas.json',JSON.stringify({
 
 },null,1));
 
+w('index.html', SEO.home(fs.readFileSync(path.join(__dirname,'index.html'),'utf8'),catalogo));
+const categorias=SEO.render(catalogo,w,OUT);
+
 const urls=[
   SITE+'/',
   SITE+'/aniversarios/',
+  SITE+'/privacidade/',
+  ...categorias,
   ...src.artistas
     .filter(a=>!a.demo)
     .map(a=>`${SITE}/artistas/${a.id}/`)

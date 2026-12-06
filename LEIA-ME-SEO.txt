@@ -1,0 +1,12 @@
+CS GAPPY — atualização SEO (não publicada)
+Base: https://github.com/csgappy/csgappy.github.io, revisão d7195be.
+
+O ZIP contém alterações, incluindo a pasta .github, e não é uma cópia integral do site.
+Aplicar primeiro numa cópia local da revisão indicada. Na raiz: node gerar.js; node testes.js; node montar.js _site.
+A geração também retira quatro pastas antigas de demonstração que já não constavam dos dados atuais. O ZIP não apaga ficheiros por si.
+O envio de alterações ao ramo main pode acionar a publicação automática existente. Não enviar a main antes de autorizar a publicação.
+
+O sitemap tem 19 URLs. As nove páginas de ilhas são geradas; as sete sem artistas ficam com noindex e fora do sitemap. Os 44 géneros do catálogo têm páginas. Os dez com artistas entram no sitemap; os 34 sem perfis ficam com noindex e fora do sitemap. Se um género ganhar o primeiro perfil, torna-se indexável na geração seguinte. Géneros novos também são gerados automaticamente. A rota de candidaturas mantém o redirecionamento para o formulário e fica fora do sitemap por ser uma página de passagem.
+O robots.txt, o ficheiro de validação Google, a configuração do formulário, os dados-fonte e os estilos existentes não são substituídos.
+Os anexos originais do chat não estavam recuperáveis. Foram usadas as contrapartes da revisão pública e comparadas com o ZIP local mais recente encontrado, anterior à atualização de aniversários.
+Testes automáticos locais: 26 passaram. Não foram submetidas candidaturas nem alterado o Search Console. Indexação e pré-visualizações nas redes não foram verificadas em produção.
