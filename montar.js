@@ -28,4 +28,21 @@ for (const f of [...OBRIGATORIOS, ...OPCIONAIS]) {
 
 fs.writeFileSync(path.join(OUT, INDEXNOW + '.txt'), INDEXNOW);
 
+// Integrar apenas na versão pública, sem alterar os ficheiros gerados.
+function integrarAnalytics(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const file = path.join(dir, entry.name);
+        if (entry.isDirectory()) integrarAnalytics(file);
+        else if (entry.name.endsWith('.html')) {
+            const rel = path.relative(OUT, file).split(path.sep).join('/');
+            // Excluir redirecionamentos, validações e perfis não indexáveis.
+            if (rel === 'artista.html' || rel === 'adicionar-artista/index.html' || rel === '404.html') continue;
+            const html = fs.readFileSync(file, 'utf8');
+            if (!/<\/head>/i.test(html) || /<meta[^>]+name="robots"[^>]+content="[^" ]*noindex/i.test(html)) continue;
+            fs.writeFileSync(file, html.replace(/<\/head>/i, '<link rel="stylesheet" href="/css/analytics.css"><script defer src="/js/analytics.js"></script></head>'));
+        }
+    }
+}
+integrarAnalytics(OUT);
+
 console.log('OK: site público montado em ' + OUT);
