@@ -160,35 +160,6 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/cs-gappy.jpg"
-    },
-    {
-      "id": "banda-teste-cs-gappy",
-      "nome": "Banda Teste CS GAPPY",
-      "tipo": "Banda/Grupo",
-      "ilha": "Faial",
-      "generos": [
-        "Disco",
-        "Drill",
-        "Eletrónica",
-        "Fado"
-      ],
-      "adicionado": "2026-12-06",
-      "apresentacao": "Banda fictícia para testar o sistema de candidaturas.",
-      "biografia": "Banda fictícia para testar o sistema de candidaturas.",
-      "links": {},
-      "anoFormacao": "2020",
-      "outrasLigacoes": [],
-      "membros": [
-        {
-          "nome": "joão",
-          "funcao": "guitarrista"
-        },
-        {
-          "nome": "diogo",
-          "funcao": "baixista"
-        }
-      ],
-      "foto": "img/artistas/banda-teste-cs-gappy.jpg"
     }
   ]
 }
