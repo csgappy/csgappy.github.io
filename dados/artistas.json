@@ -114,7 +114,8 @@
       "nascimento": "1996-08-08",
       "outrasLigacoes": [],
       "membros": [],
-      "foto": "img/artistas/pedrem.jpg"
+      "foto": "img/artistas/pedrem.jpg",
+      "verificado": true
     }
   ]
 }
