@@ -152,13 +152,12 @@
         "instagram": "https://www.instagram.com/csgappy",
         "tiktok": "https://www.tiktok.com/@csgappy",
         "facebook": "https://www.facebook.com/csgappy",
-        "website": "https://csgappy.github.io/"
+        "website": "https://csgappy.github.io/",
+        "x": "https://x.com/csgappy"
       },
       "anoFormacao": "2023",
       "nomeRegisto": "Anónimo",
-      "outrasLigacoes": [
-        "https://x.com/csgappy"
-      ],
+      "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/cs-gappy.jpg"
     }

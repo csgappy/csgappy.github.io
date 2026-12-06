@@ -1,0 +1,1 @@
+const b=document.getElementById('partilhar');if(b)b.onclick=async()=>{try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else{await navigator.clipboard.writeText(location.href);b.textContent='Ligação copiada';}}catch(e){if(e.name!=='AbortError')b.textContent='Copia o endereço do navegador';}};

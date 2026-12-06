@@ -22,6 +22,7 @@ for(const a of src.artistas){
 if(erros.length){console.error('ERROS:\n'+erros.join('\n'));process.exit(1)}
 const w=(p,c)=>{p=path.join(OUT,p);fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,c)};
 const foto=f=>/^https?:/.test(f)?f:'../../'+f, fotoAbs=f=>/^https?:/.test(f)?f:SITE+'/'+f;
+function rotulo(v){try{const h=new URL(v).hostname.replace(/^www\./,'');return ({'genius.com':'Genius','imdb.com':'IMDb','musicbrainz.org':'MusicBrainz'})[h]||h}catch{return 'Ligação externa'}}
 function pagina(a){
   const url=`${SITE}/artistas/${a.id}/`,gen=a.generos||[],L=Object.entries(a.links||{}).filter(([k,v])=>v&&PLAT[k]);
   const d=(a.apresentacao||`${a.nome}, artista ${a.ilha?'da ilha de '+a.ilha:'dos Açores'}${gen.length?' ('+gen.join(', ')+')':''}. Perfil no CS GAPPY.`).slice(0,160);
@@ -30,9 +31,10 @@ function pagina(a){
   const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(a.nascimento||''),ida=idade(a.nascimento);
   const rows=[];
   if(a.tipo)rows.push(['Tipo de projeto',E(a.tipo)]);
-  if(a.anoFormacao)rows.push(['Ano de formação',E(a.anoFormacao)]);
+  if(a.anoFormacao)rows.push([a.anoFim?'Período de atividade':'Em atividade desde',E(a.anoFormacao)+(a.anoFim?'–'+E(a.anoFim):'')]);
   if(a.nomeRegisto)rows.push(['Nome de registo',E(a.nomeRegisto)]);
-  if(m)rows.push(['Nascimento',`${+m[3]} de ${MES[+m[2]-1]} de ${m[1]}`],['Idade',`<span data-nasc="${a.nascimento}">${ida} anos</span>`]);
+  if(a.falecimento)rows.push(['Falecimento',E(a.falecimento)]);
+  if(m&&!a.falecimento&&a.situacao!=='Falecido')rows.push(['Nascimento',`${+m[3]} de ${MES[+m[2]-1]} de ${m[1]}`],['Idade',`<span data-nasc="${a.nascimento}">${ida} anos</span>`]);
   else if(a.nascimento)rows.push(['Ano de nascimento',a.nascimento]);
   if(a.ilha)rows.push(['Ilha',E(a.ilha)]);
   if(gen.length)rows.push(['Géneros',gen.map(E).join(', ')]);
@@ -44,15 +46,15 @@ function pagina(a){
 <meta name="theme-color" content="#071B3B"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../css/style.css">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script></head><body>
 <header><div class="wrap nav"><a class="logo" href="../../"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>CS <b>GAPPY</b></span></a><a class="btn s" href="../../#diretorio" style="padding:8px 18px">← Diretório</a></div></header>
-<main id="perfil" class="wrap"><div><div class="ph">${a.foto?`<img src="${E(foto(a.foto))}" alt="Fotografia de ${E(a.nome)}">`:`<b>${E([...a.nome][0])}</b>`}</div>
+<main id="perfil" class="wrap"><div class="perfil-lateral"><div class="ph">${a.foto?`<img src="${E(foto(a.foto))}" alt="Fotografia de ${E(a.nome)}">`:`<b>${E([...a.nome][0])}</b>`}</div>
 ${rows.length?`<aside class="ficha"><h2>Ficha do artista</h2><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></aside>`:''}</div>
-<div><p class="kicker">${E(a.ilha||'Açores')}</p><h1>${E(a.nome)}</h1>${a.demo?'<span class="tag demo">PERFIL DE DEMONSTRAÇÃO</span>':''}${a.apresentacao?`<p class="lead2">${E(a.apresentacao)}</p>`:''}
+<div class="perfil-conteudo"><p class="kicker">${E(a.ilha||'Açores')}</p><h1>${E(a.nome)}</h1>${a.situacao==='Falecido'?'<span class="tag">Em memória</span>':''}${a.demo?'<span class="tag demo">PERFIL DE DEMONSTRAÇÃO</span>':''}${a.apresentacao?`<p class="lead2">${E(a.apresentacao)}</p>`:''}
 ${L.length?`<h2>Encontra o artista</h2><div class="links">${L.map(([k,v])=>`<a class="btn s plat" href="${E(v)}" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">${ICON[k]}</svg></span>${PLAT[k]}</a>`).join('')}</div>`:''}
-${a.outrasLigacoes?.length?`<h2>Outras ligações</h2><div class="links">${a.outrasLigacoes.map((v,i)=>`<a class="btn s" href="${E(v)}" target="_blank" rel="noopener">Ligação ${i+1}</a>`).join('')}</div>`:''}
+${a.outrasLigacoes?.length?`<h2>Outras ligações</h2><div class="links">${a.outrasLigacoes.map((v,i)=>`<a class="btn s" href="${E(v)}" target="_blank" rel="noopener">${E(rotulo(v))}</a>`).join('')}</div>`:''}
 ${a.membros?.length?`<h2>Membros</h2><div class="bio"><ul>${a.membros.map(m=>`<li><strong>${E(m.nome)}</strong>${m.funcao?' — '+E(m.funcao):''}</li>`).join('')}</ul></div>`:''}
-<h2>Biografia</h2><div class="bio">${bio||'<p class="meta">Biografia ainda não disponível.</p>'}</div></div></main>
+${a.destaques?.length?`<h2>Músicas em destaque</h2><div class="links">${a.destaques.slice(0,4).filter(v=>typeof v==='string'&&/^https:\/\/(?:www\.youtube\.com\/watch\?|youtu\.be\/|open\.spotify\.com\/track\/)/.test(v)).map((v,i)=>`<a class="btn s" href="${E(v)}" target="_blank" rel="noopener">Ouvir música ${i+1}</a>`).join('')}</div>`:''}<h2>Biografia</h2><div class="bio">${bio||'<p class="meta">Biografia ainda não disponível.</p>'}</div><div class="perfil-acoes"><button class="btn s" id="partilhar">Partilhar perfil</button><a class="btn s" href="../../#diretorio">Descobrir outros artistas</a></div></div></main>
 <footer><div class="wrap"><span>© CS GAPPY. Todos os direitos reservados.</span><a href="../../adicionar-artista/">Candidatura de artista</a><a href="../../#diretorio">Voltar ao diretório</a></div></footer>
-<script src="../../js/util.js"></script><script>document.querySelectorAll('[data-nasc]').forEach(function(e){var i=CSG.idade(e.dataset.nasc);if(i!==null)e.textContent=i+' anos'})</script></body></html>`;
+<script src="../../js/util.js"></script><script src="../../js/perfil-extra.js"></script><script>document.querySelectorAll('[data-nasc]').forEach(function(e){var i=CSG.idade(e.dataset.nasc);if(i!==null)e.textContent=i+' anos'})</script></body></html>`;
 }
 const ad=path.join(OUT,'artistas');
 if(fs.existsSync(ad))for(const d of fs.readdirSync(ad))if(!ids.has(d))fs.rmSync(path.join(ad,d),{recursive:true,force:true});
