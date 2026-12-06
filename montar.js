@@ -5,6 +5,8 @@ const OBRIGATORIOS = ['index.html', 'sitemap.xml', 'robots.txt', 'css', 'js', 'd
 
 const OPCIONAIS = ['artista.html', '404.html', 'favicon.svg', 'img', 'adicionar-artista', 'privacidade', 'aniversarios', 'google881f308692600ead.html'];
 
+const INDEXNOW = '34ed40b0f4724123ad803ff56ada9143';
+
 for (const f of OBRIGATORIOS) {
     if (!fs.existsSync(path.join(R, f))) {
         console.error('Falta ficheiro/pasta necessário: ' + f);
@@ -23,5 +25,7 @@ for (const f of [...OBRIGATORIOS, ...OPCIONAIS]) {
         });
     }
 }
+
+fs.writeFileSync(path.join(OUT, INDEXNOW + '.txt'), INDEXNOW);
 
 console.log('OK: site público montado em ' + OUT);
