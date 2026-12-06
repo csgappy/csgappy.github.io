@@ -101,3 +101,19 @@ body{background-image:url(../img/paisley.svg);background-repeat:repeat}.perfil-a
 @media(max-width:900px){.hero{padding:28px 0 38px;min-height:0;align-items:start}.hero .hero-layout{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;gap:0;max-width:600px;text-align:center}.hero h1{grid-column:1;grid-row:1;margin:0 auto;width:min(100%,480px)}.hero-personagem{grid-column:1;grid-row:2;width:min(78%,340px);max-height:none;justify-self:center;margin:0 auto;mask-image:linear-gradient(#000 86%,transparent 100%)}.hero-copy{grid-column:1;grid-row:3;padding:0}.hero .lead,.hero p.d{margin-left:auto;margin-right:auto}.hero .lead{margin-top:8px}.hero p.d{margin-bottom:20px}.hero-actions{flex-direction:column;align-items:stretch;max-width:340px;margin:auto}.hero .stats{justify-content:center;gap:clamp(15px,7vw,34px)}.hero .eq{height:40%;opacity:.35}}
 @media(max-width:400px){.logo img{width:150px}.nav{gap:10px}.nav>.btn{padding:8px 12px!important;font-size:.85rem}.hero .stats span{font-size:.7rem}.hero .hero-layout{padding-inline:16px}}
 @media(min-width:901px){.hero .hero-layout{max-width:1160px;align-self:center;align-items:center}.hero h1{margin-top:0}.hero-copy{padding-bottom:40px}.hero-personagem{max-height:calc(100svh - 120px);align-self:end}.hero{padding-top:30px}.hero h1 img{max-width:550px}}
+/* Personagem integral: sem recortes, com composição independente do conteúdo. */
+.hero .hero-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px)}
+.hero-personagem{width:100%;height:auto;max-height:min(740px,calc(100svh - 110px));align-self:center;justify-self:center;object-fit:contain;mask-image:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.32)) drop-shadow(0 0 25px rgba(23,105,210,.25))}
+@media(min-width:901px){.hero .hero-layout{max-width:1280px;grid-template-rows:auto auto;align-content:center;padding-block:24px}.hero h1{align-self:end}.hero-copy{align-self:start;padding-bottom:0}.hero{padding:0;align-items:center}}
+@media(max-width:900px){.hero .hero-layout{grid-template-columns:minmax(0,1fr);gap:0;max-width:600px}.hero-personagem{width:min(86%,340px);max-height:clamp(250px,43svh,420px);margin:4px auto 16px;mask-image:none}.hero h1{width:min(100%,400px)}.hero-copy{padding:0}.hero .lead{margin-top:0}}
+/* Enquadramento editorial: a figura prolonga-se naturalmente até à secção seguinte. */
+@media(min-width:901px){
+.hero{min-height:max(660px,calc(100svh - 66px));padding:0;align-items:stretch}
+.hero .hero-layout{position:relative;max-width:1320px;min-height:inherit;grid-template-columns:minmax(0,47%) minmax(0,53%);column-gap:0;align-content:center;padding-block:48px}
+.hero h1,.hero-copy{position:relative;z-index:2;grid-column:1}
+.hero-personagem{position:absolute;grid-column:auto;grid-row:auto;right:0;top:clamp(20px,5vh,60px);width:55%;height:auto;max-height:none;max-width:none;object-fit:initial;margin:0;filter:drop-shadow(0 0 24px rgba(23,105,210,.25));pointer-events:none}
+}
+@media(max-width:900px){
+.hero .hero-layout{max-width:600px;grid-template-rows:auto auto auto}
+.hero-personagem{width:100%;max-width:540px;max-height:none;height:auto;aspect-ratio:1.04;object-fit:cover;object-position:center top;margin:0 auto 12px;mask-image:linear-gradient(#000 75%,transparent 100%);filter:none}
+}
