@@ -51,7 +51,7 @@ ${L.length?`<h2>Encontra o artista</h2><div class="links">${L.map(([k,v])=>`<a c
 ${a.outrasLigacoes?.length?`<h2>Outras ligações</h2><div class="links">${a.outrasLigacoes.map((v,i)=>`<a class="btn s" href="${E(v)}" target="_blank" rel="noopener">Ligação ${i+1}</a>`).join('')}</div>`:''}
 ${a.membros?.length?`<h2>Membros</h2><div class="bio"><ul>${a.membros.map(m=>`<li><strong>${E(m.nome)}</strong>${m.funcao?' — '+E(m.funcao):''}</li>`).join('')}</ul></div>`:''}
 <h2>Biografia</h2><div class="bio">${bio||'<p class="meta">Biografia ainda não disponível.</p>'}</div></div></main>
-<footer><div class="wrap"><span>© CS GAPPY. Todos os direitos reservados.</span><a href="../../#diretorio">Voltar ao diretório</a></div></footer>
+<footer><div class="wrap"><span>© CS GAPPY. Todos os direitos reservados.</span><a href="../../adicionar-artista/">Candidatura de artista</a><a href="../../#diretorio">Voltar ao diretório</a></div></footer>
 <script src="../../js/util.js"></script><script>document.querySelectorAll('[data-nasc]').forEach(function(e){var i=CSG.idade(e.dataset.nasc);if(i!==null)e.textContent=i+' anos'})</script></body></html>`;
 }
 const ad=path.join(OUT,'artistas');
