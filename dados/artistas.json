@@ -47,10 +47,16 @@
   ],
   "artistas": [
     {
-      "id": "cs-gappy",
+      "areaPrincipal": "musica",
+      "adicionado": "2026-12-06",
       "nome": "CS GAPPY",
-      "tipo": "Artista a solo",
+      "anoFormacao": "2023",
+      "camposArea": {},
       "ilha": "Faial",
+      "apresentacao": "Artista e criador de conteúdos açoriano, dedicado à música, ao entretenimento e à divulgação da cultura regional.",
+      "biografia": "CS GAPPY é um projeto artístico açoriano criado em 2023, que combina música, entretenimento e identidade regional.\n\nReconhecido pela sua identidade visual e personalidade irreverente, desenvolve conteúdos digitais e projetos musicais, promovendo também artistas açorianos e a cultura do arquipélago.\n\nO projeto procura contribuir para a valorização da música dos Açores, dando visibilidade ao talento regional e aproximando artistas e público.",
+      "tipo": "Artista a solo",
+      "membros": [],
       "generos": [
         "Afrobeat / Afrobeats",
         "Dance",
@@ -59,24 +65,20 @@
         "R&B",
         "Rap / Hip-Hop"
       ],
-      "adicionado": "2026-12-06",
-      "apresentacao": "Artista e criador de conteúdos açoriano, dedicado à música, ao entretenimento e à divulgação da cultura regional.",
-      "biografia": "CS GAPPY é um projeto artístico açoriano criado em 2023, que combina música, entretenimento e identidade regional.\n\nReconhecido pela sua identidade visual e personalidade irreverente, desenvolve conteúdos digitais e projetos musicais, promovendo também artistas açorianos e a cultura do arquipélago.\n\nO projeto procura contribuir para a valorização da música dos Açores, dando visibilidade ao talento regional e aproximando artistas e público.",
-      "links": {
-        "youtube": "https://www.youtube.com/@csgappy",
-        "spotify": "https://open.spotify.com/artist/7KLm1cYEUZu0LCAaeEf5bR",
-        "soundcloud": "https://soundcloud.com/csgappy",
-        "bandcamp": "https://csgappy.bandcamp.com",
-        "instagram": "https://www.instagram.com/csgappy",
-        "tiktok": "https://www.tiktok.com/@csgappy",
-        "facebook": "https://www.facebook.com/csgappy",
-        "website": "https://csgappy.github.io/",
-        "x": "https://x.com/csgappy"
-      },
-      "anoFormacao": "2023",
       "nomeRegisto": "Anónimo",
+      "links": {
+        "facebook": "https://www.facebook.com/csgappy",
+        "youtube": "https://www.youtube.com/@csgappy",
+        "website": "https://csgappy.github.io/",
+        "tiktok": "https://www.tiktok.com/@csgappy",
+        "bandcamp": "https://csgappy.bandcamp.com",
+        "x": "https://x.com/csgappy",
+        "soundcloud": "https://soundcloud.com/csgappy",
+        "spotify": "https://open.spotify.com/artist/7KLm1cYEUZu0LCAaeEf5bR",
+        "instagram": "https://www.instagram.com/csgappy"
+      },
       "outrasLigacoes": [],
-      "membros": [],
+      "id": "cs-gappy",
       "foto": "img/artistas/cs-gappy.jpg"
     },
     {
