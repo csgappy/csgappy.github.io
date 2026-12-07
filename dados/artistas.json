@@ -149,39 +149,40 @@
       "foto": "img/artistas/sandro-g.jpg"
     },
     {
-      "areaPrincipal": "comedia-e-humor",
+      "nome": "Helfimed",
+      "foto": "img/artistas/helfimed.png",
+      "especialidades": [],
+      "nomeRegisto": "Hélder Medeiros",
+      "id": "helfimed",
+      "outrasLigacoes": [
+        "https://www.imdb.com/name/nm11570244/",
+        "https://www.wook.pt/autor/helder-medeiros/1176785"
+      ],
+      "biografia": "Helfimed é o nome artístico de Hélder Medeiros, comediante, ator, escritor e criador de conteúdo digital português, nascido e criado na ilha de São Miguel, nos Açores.\n\nIniciou o seu percurso na comédia em 1998, desenvolvendo atividade nas áreas do teatro, stand-up comedy e produção de sketches humorísticos. Em 2007, começou a publicar conteúdos no YouTube, tornando-se um dos pioneiros da comédia digital em Portugal.\n\nAlcançou notoriedade através de produções como «Helfimed foi à América» e da série «E se fosse feito nos Açores». O seu trabalho distingue-se pela utilização da pronúncia micaelense, pela valorização da identidade açoriana e pela abordagem humorística aos costumes e particularidades do arquipélago.\n\nAo longo da sua carreira, realizou espetáculos em Portugal e no estrangeiro, participou no grupo de teatro Os Tunalhos e desenvolveu projetos televisivos para a RTP Açores, entre os quais «Helfimed – Compacto» e «9 Coisas que Não Sabes Sobre…».\n\nParalelamente à comédia, desenvolveu uma carreira literária, tendo publicado os romances policiais «Solução Primária» (2009), «Elemento Alpha – A Origem» (2013) e «A Balada do Ouro Nazi» (2016). Recebeu o Prémio Dinis da Luz em 2002 e venceu o prémio literário Letras em Movimento em 2016.\n\nCom presença em diversas plataformas digitais, Helfimed tem contribuído para a divulgação da cultura e da identidade açoriana junto de públicos nacionais e internacionais.",
+      "anoFormacao": "1998",
+      "tipo": "Artista a solo",
+      "links": {
+        "instagram": "https://www.instagram.com/helfimed/",
+        "tiktok": "https://www.tiktok.com/@helfimed",
+        "website": "https://helfimed.com",
+        "youtube": "https://www.youtube.com/@helfimed",
+        "facebook": "https://www.facebook.com/HelfimedHFM/"
+      },
+      "nascimento": "1979-02-04",
       "areasSecundarias": [
         "teatro",
         "literatura",
         "comunicacao-e-media",
         "criacao-de-conteudo-digital"
       ],
-      "especialidades": [],
       "camposArea": {},
-      "id": "helfimed",
-      "nome": "Helfimed",
-      "tipo": "Artista a solo",
-      "ilha": "São Miguel",
-      "generos": [],
-      "adicionado": "2026-12-07",
       "apresentacao": "Pioneiro da comédia digital em Portugal, comediante, ator e escritor açoriano, reconhecido pelo humor centrado na identidade e cultura micaelense.",
-      "biografia": "Helfimed é o nome artístico de Hélder Medeiros, comediante, ator, escritor e criador de conteúdo digital português, nascido e criado na ilha de São Miguel, nos Açores.\n\nIniciou o seu percurso na comédia em 1998, desenvolvendo atividade nas áreas do teatro, stand-up comedy e produção de sketches humorísticos. Em 2007, começou a publicar conteúdos no YouTube, tornando-se um dos pioneiros da comédia digital em Portugal.\n\nAlcançou notoriedade através de produções como «Helfimed foi à América» e da série «E se fosse feito nos Açores». O seu trabalho distingue-se pela utilização da pronúncia micaelense, pela valorização da identidade açoriana e pela abordagem humorística aos costumes e particularidades do arquipélago.\n\nAo longo da sua carreira, realizou espetáculos em Portugal e no estrangeiro, participou no grupo de teatro Os Tunalhos e desenvolveu projetos televisivos para a RTP Açores, entre os quais «Helfimed – Compacto» e «9 Coisas que Não Sabes Sobre…».\n\nParalelamente à comédia, desenvolveu uma carreira literária, tendo publicado os romances policiais «Solução Primária» (2009), «Elemento Alpha – A Origem» (2013) e «A Balada do Ouro Nazi» (2016). Recebeu o Prémio Dinis da Luz em 2002 e venceu o prémio literário Letras em Movimento em 2016.\n\nCom presença em diversas plataformas digitais, Helfimed tem contribuído para a divulgação da cultura e da identidade açoriana junto de públicos nacionais e internacionais.",
-      "links": {
-        "youtube": "https://www.youtube.com/@helfimed",
-        "instagram": "https://www.instagram.com/helfimed/",
-        "tiktok": "https://www.tiktok.com/@helfimed",
-        "facebook": "https://www.facebook.com/HelfimedHFM/",
-        "website": "https://helfimed.com"
-      },
-      "anoFormacao": "1998",
-      "nomeRegisto": "Hélder Medeiros",
-      "nascimento": "1979-02-04",
-      "outrasLigacoes": [
-        "https://www.imdb.com/name/nm11570244/",
-        "https://www.wook.pt/autor/helder-medeiros/1176785"
-      ],
+      "generos": [],
+      "situacao": "Em atividade",
+      "areaPrincipal": "comedia-e-humor",
+      "ilha": "São Miguel",
       "membros": [],
-      "foto": "img/artistas/helfimed.png"
+      "adicionado": "2026-12-07"
     },
     {
       "areaPrincipal": "musica",
@@ -228,30 +229,34 @@
       "foto": "img/artistas/ryo-mindel.jpg"
     },
     {
-      "areaPrincipal": "desporto",
-      "areasSecundarias": [],
-      "especialidades": [],
-      "camposArea": {},
-      "id": "pauleta",
-      "nome": "Pauleta",
-      "tipo": "Artista a solo",
-      "ilha": "São Miguel",
-      "generos": [],
-      "adicionado": "2026-12-07",
       "apresentacao": "Antigo futebolista internacional português, natural de São Miguel, Açores, reconhecido como um dos maiores goleadores da seleção portuguesa e uma figura histórica do Paris Saint-Germain.",
-      "biografia": "Pedro Miguel Carreiro Resendes, conhecido internacionalmente como Pauleta, é um antigo futebolista português, nascido a 28 de abril de 1973, em Ponta Delgada, na ilha de São Miguel, Açores.\n\nConhecido como a «Águia dos Açores», destacou-se pela sua capacidade goleadora, inteligência dentro de campo e eficácia na finalização.\n\nAo longo da sua carreira profissional, representou clubes como o Estoril Praia, Salamanca, Deportivo da Corunha, Bordéus e Paris Saint-Germain, conquistando títulos e distinções individuais em Espanha e França.\n\nNo Paris Saint-Germain, tornou-se uma das figuras mais emblemáticas da história do clube, conquistando o reconhecimento e a admiração dos adeptos.\n\nRepresentou a seleção nacional portuguesa em 88 jogos, marcando 47 golos. Participou nos Campeonatos da Europa de 2000 e 2004 e nos Campeonatos do Mundo de 2002 e 2006.\n\nPauleta é considerado uma das maiores referências do futebol açoriano e um dos mais importantes embaixadores desportivos dos Açores.",
       "links": {
         "instagram": "https://www.instagram.com/pedro.pauleta.9/"
       },
-      "anoFormacao": "1994",
+      "id": "pauleta",
+      "situacao": "Retirado / Reformado",
+      "ilha": "São Miguel",
+      "anoFim": "2008",
+      "adicionado": "2026-12-07",
       "nomeRegisto": "Pedro Miguel Carreiro Resendes",
+      "camposArea": {
+        "Modalidade": "Futebol de 11"
+      },
+      "anoFormacao": "1990",
+      "tipo": "Artista a solo",
+      "areaPrincipal": "desporto",
+      "especialidades": [],
+      "areasSecundarias": [],
+      "biografia": "Pedro Miguel Carreiro Resendes, conhecido internacionalmente como Pauleta, é um antigo futebolista português, nascido a 28 de abril de 1973, em Ponta Delgada, na ilha de São Miguel, Açores.\n\nConhecido como a «Águia dos Açores», destacou-se pela sua capacidade goleadora, inteligência dentro de campo e eficácia na finalização.\n\nAo longo da sua carreira profissional, representou clubes como o Estoril Praia, Salamanca, Deportivo da Corunha, Bordéus e Paris Saint-Germain, conquistando títulos e distinções individuais em Espanha e França.\n\nNo Paris Saint-Germain, tornou-se uma das figuras mais emblemáticas da história do clube, conquistando o reconhecimento e a admiração dos adeptos.\n\nRepresentou a seleção nacional portuguesa em 88 jogos, marcando 47 golos. Participou nos Campeonatos da Europa de 2000 e 2004 e nos Campeonatos do Mundo de 2002 e 2006.\n\nPauleta é considerado uma das maiores referências do futebol açoriano e um dos mais importantes embaixadores desportivos dos Açores.",
+      "foto": "img/artistas/pauleta.jpg",
       "nascimento": "1973-04-28",
       "outrasLigacoes": [
         "https://www.fundacaopauleta.com/",
         "https://www.zerozero.pt/person.php?id=417614"
       ],
+      "nome": "Pauleta",
       "membros": [],
-      "foto": "img/artistas/pauleta.jpg"
+      "generos": []
     }
   ]
 }
