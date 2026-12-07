@@ -390,6 +390,32 @@
         "tiktok": "https://www.tiktok.com/@soumanuelpt"
       },
       "areaPrincipal": "criacao-de-conteudo-digital"
+    },
+    {
+      "areaPrincipal": "criacao-de-conteudo-digital",
+      "areasSecundarias": [
+        "comedia-e-humor"
+      ],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "marrafa-ao-lado",
+      "nome": "Marrafa ao Lado",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Criador de conteúdo digital açoriano, dedicado à produção de conteúdos humorísticos e de entretenimento em diversas plataformas digitais.",
+      "biografia": "",
+      "links": {
+        "youtube": "https://www.youtube.com/@MarrafaaoLadoofissial",
+        "tiktok": "https://www.tiktok.com/@marrafaaoladoofissial",
+        "facebook": "https://www.facebook.com/p/Marrafa-ao-Lado-ofissial-100086787471408/"
+      },
+      "nomeRegisto": "Anónimo",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/marrafa-ao-lado.jpg"
     }
   ]
 }
