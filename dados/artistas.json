@@ -116,6 +116,37 @@
       "membros": [],
       "foto": "img/artistas/pedrem.jpg",
       "verificado": true
+    },
+    {
+      "id": "sandro-g",
+      "nome": "Sandro G",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [
+        "Rap / Hip-Hop"
+      ],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Pioneiro do rap açoriano, conhecido como o Padrinho do Hip-Hop Açoriano.",
+      "biografia": "Sandro G é um rapper português natural da ilha de São Miguel, nos Açores, reconhecido como um dos pioneiros do hip-hop açoriano.\n\nEmigrou ainda jovem para os Estados Unidos da América, onde cresceu na região de Boston, Massachusetts. Influenciado pela cultura hip-hop norte-americana, desenvolveu uma identidade musical própria, marcada pela fusão entre o rap, a cultura açoriana e as suas experiências enquanto emigrante.\n\nComeçou a gravar música em 1998 e lançou, em 2002, o álbum independente «Portugal». Alcançou notoriedade nacional em 2003 com o álbum «Galinha» e temas como «Tu És Uma Galinha» e «Eu Não Vou Chorar», tornando-se uma figura de referência na música açoriana.\n\nAo longo da sua carreira, realizou atuações em Portugal, nos Estados Unidos e no Canadá, mantendo uma forte ligação às suas raízes açorianas.\n\nEm 2023, a sua figura ganhou uma nova dimensão mediática através da série portuguesa «Rabo de Peixe», da Netflix, na qual foi interpretado pelo músico e ator Romeu Bairos.\n\nConhecido como o Padrinho do Hip-Hop Açoriano, Sandro G ocupa um lugar importante na história do rap produzido nos Açores e na divulgação da identidade açoriana junto das comunidades emigrantes.",
+      "links": {
+        "youtube": "https://www.youtube.com/@sandrog-official1523",
+        "spotify": "https://open.spotify.com/intl-pt/artist/3Abv223wbAWqd2cyfldp7B",
+        "applemusic": "https://music.apple.com/pt/artist/sandro-g/1565024607",
+        "soundcloud": "https://soundcloud.com/sandro-g",
+        "instagram": "https://www.instagram.com/sandrog_official/",
+        "tiktok": "https://www.tiktok.com/@sandrog_official",
+        "facebook": "https://www.facebook.com/SandroGAcorianoRapArtist/",
+        "website": "https://sgmegary.wixsite.com/sgmemusic"
+      },
+      "anoFormacao": "1998",
+      "nomeRegisto": "Sandro Dinis Raposo Gomes",
+      "nascimento": "1974-03-27",
+      "outrasLigacoes": [
+        "https://www.reverbnation.com/sandrog",
+        "https://www.imdb.com/name/nm5218909/"
+      ],
+      "membros": [],
+      "foto": "img/artistas/sandro-g.jpg"
     }
   ]
 }
