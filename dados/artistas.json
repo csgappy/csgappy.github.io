@@ -182,6 +182,50 @@
       ],
       "membros": [],
       "foto": "img/artistas/helfimed.png"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [
+        "criacao-de-conteudo-digital"
+      ],
+      "especialidades": [],
+      "camposArea": {},
+      "id": "ryo-mindel",
+      "nome": "Ryo Mindel",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [
+        "Fado",
+        "Música Popular Portuguesa",
+        "Música Tradicional",
+        "Pop"
+      ],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Ryo Mindel é uma artista musical portuguesa, natural de Lagoa, São Miguel, Açores, com uma identidade artística ligada às suas raízes açorianas e à música portuguesa e latina.",
+      "biografia": "Ryo Mindel é o nome artístico de Maria do Rosário Cordeiro de Oliveira Metade, artista musical portuguesa nascida a 27 de maio de 1977, em Lagoa, na ilha de São Miguel, Açores.\n\nA sua identidade artística está profundamente ligada às suas raízes açorianas e à sua apreciação pela música portuguesa e latina, com especial interesse pelo fado e pelas sonoridades de carácter emotivo e melódico.\n\nAtravés da música, Ryo Mindel procura expressar sentimentos, experiências e emoções, valorizando a sensibilidade artística e a autenticidade da interpretação musical.\n\nÉ também mãe do artista e produtor musical açoriano Pedrem, partilhando com o filho a ligação à música e à expressão artística.",
+      "links": {
+        "youtube": "https://www.youtube.com/@ryomindel",
+        "soundcloud": "https://soundcloud.com/ryomindel",
+        "instagram": "https://www.instagram.com/ryomindel",
+        "tiktok": "https://www.tiktok.com/@ryomindel",
+        "facebook": "https://www.facebook.com/ryomindel",
+        "website": "https://sites.google.com/view/ryomindel",
+        "x": "https://x.com/ryomindel"
+      },
+      "anoFormacao": "2014",
+      "nomeRegisto": "Maria do Rosário Cordeiro de Oliveira Metade",
+      "nascimento": "1977-05-27",
+      "outrasLigacoes": [
+        "https://www.imdb.com/name/nm18862495",
+        "https://www.behance.net/ryomindel",
+        "https://www.deviantart.com/ryomindel",
+        "https://vsco.co/ryomindel",
+        "https://unsplash.com/@ryomindel",
+        "https://medium.com/@ryomindel",
+        "https://www.threads.net/@ryomindel"
+      ],
+      "membros": [],
+      "foto": "img/artistas/ryo-mindel.jpg"
     }
   ]
 }
