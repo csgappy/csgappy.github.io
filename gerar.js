@@ -4,6 +4,7 @@ const fs=require('fs'),path=require('path'),{idade,dataValida,selo}=require('./j
 const SEO=require('./seo.js');
 const {SITE}=SEO,IN=process.argv[2]||'dados/artistas.json',OUT=process.argv[3]||'.';
 const E=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const FORM_URL='https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec';
 const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const PLAT={youtube:'YouTube',spotify:'Spotify',instagram:'Instagram',tiktok:'TikTok',applemusic:'Apple Music',soundcloud:'SoundCloud',facebook:'Facebook',bandcamp:'Bandcamp',website:'Website oficial',x:'X (Twitter)'};
 
@@ -208,7 +209,7 @@ ${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}
 <p class="kicker">${E(a.ilha||'Açores')}</p>
 
 <h1>${E(a.nome)}${selo(a)}</h1>
-${a.demo||a.situacao==='Falecido'||a.falecimento?'':a.verificado===true?'<p class="claim-status">Perfil reclamado pelo artista</p>':`<a class="btn s claim-link" href="../../reclamar-perfil/?id=${encodeURIComponent(a.id)}">Reclamar este perfil</a>`}
+${a.demo||a.situacao==='Falecido'||a.falecimento?'':a.verificado===true?'<p class="claim-status">Perfil reclamado pelo artista</p>':`<a class="btn s claim-link" href="${FORM_URL}?pagina=reclamar&amp;id=${encodeURIComponent(a.id)}">Reclamar este perfil</a>`}
 
 ${a.situacao==='Falecido'?'<span class="tag">Em memória</span>':''}
 

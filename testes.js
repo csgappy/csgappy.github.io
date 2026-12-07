@@ -106,4 +106,15 @@ t('Verificação: selo global, catálogo e substituição do botão',()=>{
  for(const f of ['app','aniversarios','novidades']) A.ok(rd(R+'/js/'+f+'.js').includes('CSG.selo(a)'));
 });
 
+t('Acessos diretos e redirecionamentos antigos',()=>{
+ const o=path.join(tmp,'direct');
+ gerar(fx([{...base,verificado:false},{id:'verificado',nome:'Verificado',verificado:true},{id:'demo',nome:'Demo',demo:true},{id:'falecido',nome:'Falecido',situacao:'Falecido'}]),o);
+ const h=rd(o+'/artistas/completo/index.html');
+ A.ok(h.includes('https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec?pagina=reclamar&amp;id=completo'));
+ for(const id of ['verificado','demo','falecido']) A.ok(!rd(o+'/artistas/'+id+'/index.html').includes('class="btn s claim-link"'));
+ A.ok(rd(R+'/index.html').includes('https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec?pagina=gestao'));
+ A.ok(rd(R+'/gestao/index.html').includes('location.replace('));
+ A.ok(rd(R+'/reclamar-perfil/index.html').includes('location.replace(u.href)'));
+});
+
 console.log(`\n${n} testes passaram`+(process.exitCode?' (HÁ FALHAS)':''));
