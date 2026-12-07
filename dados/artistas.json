@@ -147,6 +147,85 @@
       ],
       "membros": [],
       "foto": "img/artistas/sandro-g.jpg"
+    },
+    {
+      "areaPrincipal": "comedia-e-humor",
+      "areasSecundarias": [
+        "teatro",
+        "literatura",
+        "comunicacao-e-media",
+        "criacao-de-conteudo-digital"
+      ],
+      "especialidades": [],
+      "camposArea": {},
+      "id": "helfimed",
+      "nome": "Helfimed",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Pioneiro da comédia digital em Portugal, comediante, ator e escritor açoriano, reconhecido pelo humor centrado na identidade e cultura micaelense.",
+      "biografia": "Helfimed é o nome artístico de Hélder Medeiros, comediante, ator, escritor e criador de conteúdo digital português, nascido e criado na ilha de São Miguel, nos Açores.\n\nIniciou o seu percurso na comédia em 1998, desenvolvendo atividade nas áreas do teatro, stand-up comedy e produção de sketches humorísticos. Em 2007, começou a publicar conteúdos no YouTube, tornando-se um dos pioneiros da comédia digital em Portugal.\n\nAlcançou notoriedade através de produções como «Helfimed foi à América» e da série «E se fosse feito nos Açores». O seu trabalho distingue-se pela utilização da pronúncia micaelense, pela valorização da identidade açoriana e pela abordagem humorística aos costumes e particularidades do arquipélago.\n\nAo longo da sua carreira, realizou espetáculos em Portugal e no estrangeiro, participou no grupo de teatro Os Tunalhos e desenvolveu projetos televisivos para a RTP Açores, entre os quais «Helfimed – Compacto» e «9 Coisas que Não Sabes Sobre…».\n\nParalelamente à comédia, desenvolveu uma carreira literária, tendo publicado os romances policiais «Solução Primária» (2009), «Elemento Alpha – A Origem» (2013) e «A Balada do Ouro Nazi» (2016). Recebeu o Prémio Dinis da Luz em 2002 e venceu o prémio literário Letras em Movimento em 2016.\n\nCom presença em diversas plataformas digitais, Helfimed tem contribuído para a divulgação da cultura e da identidade açoriana junto de públicos nacionais e internacionais.",
+      "links": {
+        "youtube": "https://www.youtube.com/@helfimed",
+        "instagram": "https://www.instagram.com/helfimed/",
+        "tiktok": "https://www.tiktok.com/@helfimed",
+        "facebook": "https://www.facebook.com/HelfimedHFM/",
+        "website": "https://helfimed.com"
+      },
+      "anoFormacao": "1998",
+      "nomeRegisto": "Hélder Medeiros",
+      "nascimento": "1979-02-04",
+      "outrasLigacoes": [
+        "https://www.imdb.com/name/nm11570244/",
+        "https://www.wook.pt/autor/helder-medeiros/1176785"
+      ],
+      "membros": [],
+      "foto": "img/artistas/helfimed.png"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [
+        "criacao-de-conteudo-digital"
+      ],
+      "especialidades": [],
+      "camposArea": {},
+      "id": "ryo-mindel",
+      "nome": "Ryo Mindel",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [
+        "Fado",
+        "Música Popular Portuguesa",
+        "Música Tradicional",
+        "Pop"
+      ],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Ryo Mindel é uma artista musical portuguesa, natural de Lagoa, São Miguel, Açores, com uma identidade artística ligada às suas raízes açorianas e à música portuguesa e latina.",
+      "biografia": "Ryo Mindel é o nome artístico de Maria do Rosário Cordeiro de Oliveira Metade, artista musical portuguesa nascida a 27 de maio de 1977, em Lagoa, na ilha de São Miguel, Açores.\n\nA sua identidade artística está profundamente ligada às suas raízes açorianas e à sua apreciação pela música portuguesa e latina, com especial interesse pelo fado e pelas sonoridades de carácter emotivo e melódico.\n\nAtravés da música, Ryo Mindel procura expressar sentimentos, experiências e emoções, valorizando a sensibilidade artística e a autenticidade da interpretação musical.\n\nÉ também mãe do artista e produtor musical açoriano Pedrem, partilhando com o filho a ligação à música e à expressão artística.",
+      "links": {
+        "youtube": "https://www.youtube.com/@ryomindel",
+        "soundcloud": "https://soundcloud.com/ryomindel",
+        "instagram": "https://www.instagram.com/ryomindel",
+        "tiktok": "https://www.tiktok.com/@ryomindel",
+        "facebook": "https://www.facebook.com/ryomindel",
+        "website": "https://sites.google.com/view/ryomindel",
+        "x": "https://x.com/ryomindel"
+      },
+      "anoFormacao": "2014",
+      "nomeRegisto": "Maria do Rosário Cordeiro de Oliveira Metade",
+      "nascimento": "1977-05-27",
+      "outrasLigacoes": [
+        "https://www.imdb.com/name/nm18862495",
+        "https://www.behance.net/ryomindel",
+        "https://www.deviantart.com/ryomindel",
+        "https://vsco.co/ryomindel",
+        "https://unsplash.com/@ryomindel",
+        "https://medium.com/@ryomindel",
+        "https://www.threads.net/@ryomindel"
+      ],
+      "membros": [],
+      "foto": "img/artistas/ryo-mindel.jpg"
     }
   ]
 }
