@@ -392,30 +392,30 @@
       "areaPrincipal": "criacao-de-conteudo-digital"
     },
     {
+      "outrasLigacoes": [],
+      "biografia": "Marrafa ao Lado é um projeto açoriano de criação de conteúdo digital, dedicado ao humor e ao entretenimento nas redes sociais.\n\nCom uma identidade marcada pela linguagem regional e por referências à cultura açoriana, o projeto partilha conteúdos humorísticos em plataformas como TikTok, YouTube e Facebook.\n\nMantendo a identidade do seu criador anónima, Marrafa ao Lado tem vindo a conquistar uma comunidade de seguidores através da sua presença nas redes sociais.",
+      "ilha": "São Miguel",
+      "foto": "img/artistas/marrafa-ao-lado.jpg",
       "areaPrincipal": "criacao-de-conteudo-digital",
+      "especialidades": [],
+      "id": "marrafa-ao-lado",
       "areasSecundarias": [
         "comedia-e-humor"
       ],
-      "especialidades": [],
-      "camposArea": {},
-      "camposSecundarios": {},
-      "id": "marrafa-ao-lado",
-      "nome": "Marrafa ao Lado",
-      "tipo": "Artista a solo",
-      "ilha": "São Miguel",
       "generos": [],
-      "adicionado": "2026-12-07",
+      "nome": "Marrafa ao Lado",
       "apresentacao": "Criador de conteúdo digital açoriano, dedicado à produção de conteúdos humorísticos e de entretenimento em diversas plataformas digitais.",
-      "biografia": "",
+      "camposArea": {},
+      "adicionado": "2026-12-07",
+      "nomeRegisto": "Anónimo",
+      "tipo": "Artista a solo",
+      "membros": [],
+      "camposSecundarios": {},
       "links": {
         "youtube": "https://www.youtube.com/@MarrafaaoLadoofissial",
-        "tiktok": "https://www.tiktok.com/@marrafaaoladoofissial",
-        "facebook": "https://www.facebook.com/p/Marrafa-ao-Lado-ofissial-100086787471408/"
-      },
-      "nomeRegisto": "Anónimo",
-      "outrasLigacoes": [],
-      "membros": [],
-      "foto": "img/artistas/marrafa-ao-lado.jpg"
+        "facebook": "https://www.facebook.com/p/Marrafa-ao-Lado-ofissial-100086787471408/",
+        "tiktok": "https://www.tiktok.com/@marrafaaoladoofissial"
+      }
     }
   ]
 }
