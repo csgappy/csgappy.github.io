@@ -80,10 +80,40 @@
       "foto": "img/artistas/cs-gappy.jpg"
     },
     {
+      "areaPrincipal": "musica",
       "id": "pedrem",
-      "nome": "Pedrem",
+      "links": {
+        "facebook": "https://www.facebook.com/djpedrem",
+        "instagram": "https://www.instagram.com/pedremmusic",
+        "tiktok": "https://www.tiktok.com/@pedrem",
+        "soundcloud": "https://soundcloud.com/pedremmusic",
+        "youtube": "https://www.youtube.com/@pedremmusic",
+        "bandcamp": "https://pedrem.bandcamp.com/",
+        "website": "https://pedrem.carrd.co/",
+        "applemusic": "https://music.apple.com/pt/artist/pedrem/1500315628",
+        "x": "https://x.com/pedremmusic",
+        "spotify": "https://open.spotify.com/intl-pt/artist/7iHL44rn4M9576JKqSBldB"
+      },
+      "foto": "img/artistas/pedrem.jpg",
+      "biografia": "Pedrem, cujo nome verdadeiro é Pedro Henrique Cordeiro Pavão, é um músico, produtor musical e compositor português, natural da ilha de São Miguel, nos Açores. Nasceu a 8 de agosto de 1996 e cresceu na Lagoa, tendo vivido posteriormente em Ponta Delgada.\n\nComeçou a produzir música aos 17 anos, em 2014, partilhando inicialmente os seus trabalhos online. Em 2018, começou a lançar oficialmente a sua música nas principais plataformas de streaming. O seu trabalho abrange diferentes géneros musicais, incluindo pop, funk, trap, rap e R&B.\n\nPara além da música, Pedrem também desenvolve projetos no YouTube, onde partilha conteúdos relacionados com produção musical e procura ajudar outros artistas e produtores.",
+      "anoFormacao": "2014",
+      "nascimento": "1996-08-08",
       "tipo": "Artista a solo",
+      "camposArea": {
+        "Editora": "Lyric Major Records"
+      },
+      "verificado": true,
+      "membros": [],
+      "nomeRegisto": "Pedro Henrique Cordeiro Pavão",
       "ilha": "São Miguel",
+      "apresentacao": "Pedrem, cujo nome verdadeiro é Pedro Henrique Cordeiro Pavão, é um músico, produtor musical e compositor português",
+      "situacao": "Em atividade",
+      "adicionado": "2026-12-06",
+      "outrasLigacoes": [
+        "https://www.imdb.com/name/nm14289853/",
+        "https://genius.com/artists/Pedrem"
+      ],
+      "nome": "Pedrem",
       "generos": [
         "Afrobeat / Afrobeats",
         "Dancehall",
@@ -93,29 +123,7 @@
         "R&B",
         "Rap / Hip-Hop",
         "Trap"
-      ],
-      "adicionado": "2026-12-06",
-      "apresentacao": "Pedrem, cujo nome verdadeiro é Pedro Henrique Cordeiro Pavão, é um músico, produtor musical e compositor português",
-      "biografia": "Pedrem, cujo nome verdadeiro é Pedro Henrique Cordeiro Pavão, é um músico, produtor musical e compositor português, natural da ilha de São Miguel, nos Açores. Nasceu a 8 de agosto de 1996 e cresceu na Lagoa, tendo vivido posteriormente em Ponta Delgada.\n\nComeçou a produzir música aos 17 anos, em 2014, partilhando inicialmente os seus trabalhos online. Em 2018, começou a lançar oficialmente a sua música nas principais plataformas de streaming. O seu trabalho abrange diferentes géneros musicais, incluindo pop, funk, trap, rap e R&B.\n\nPara além da música, Pedrem também desenvolve projetos no YouTube, onde partilha conteúdos relacionados com produção musical e procura ajudar outros artistas e produtores.",
-      "links": {
-        "youtube": "https://www.youtube.com/@pedremmusic",
-        "spotify": "https://open.spotify.com/intl-pt/artist/7iHL44rn4M9576JKqSBldB",
-        "applemusic": "https://music.apple.com/pt/artist/pedrem/1500315628",
-        "soundcloud": "https://soundcloud.com/pedremmusic",
-        "bandcamp": "https://pedrem.bandcamp.com/",
-        "instagram": "https://www.instagram.com/pedremmusic",
-        "tiktok": "https://www.tiktok.com/@pedrem",
-        "facebook": "https://www.facebook.com/djpedrem",
-        "website": "https://pedrem.carrd.co/",
-        "x": "https://x.com/pedremmusic"
-      },
-      "anoFormacao": "2014",
-      "nomeRegisto": "Pedro Henrique Cordeiro Pavão",
-      "nascimento": "1996-08-08",
-      "outrasLigacoes": [],
-      "membros": [],
-      "foto": "img/artistas/pedrem.jpg",
-      "verificado": true
+      ]
     },
     {
       "id": "sandro-g",
