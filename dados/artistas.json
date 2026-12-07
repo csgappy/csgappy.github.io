@@ -416,6 +416,32 @@
         "facebook": "https://www.facebook.com/p/Marrafa-ao-Lado-ofissial-100086787471408/",
         "tiktok": "https://www.tiktok.com/@marrafaaoladoofissial"
       }
+    },
+    {
+      "areaPrincipal": "criacao-de-conteudo-digital",
+      "areasSecundarias": [
+        "desporto"
+      ],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "botaaco",
+      "nome": "Botaaço",
+      "tipo": "Artista a solo",
+      "ilha": "Faial",
+      "generos": [],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Criador de conteúdo digital açoriano e praticante de culturismo, dedicado à produção de vlogs sobre o quotidiano, treino, alimentação e estilo de vida.",
+      "biografia": "Botaaço é um projeto de criação de conteúdo digital açoriano desenvolvido por Bruno, que iniciou o seu percurso no YouTube em 2015.\n\nAo longo dos anos, tem produzido conteúdos sobre diversas temáticas, incluindo motas, automóveis, videojogos e experiências pessoais.\n\nAtualmente, dedica-se sobretudo à produção de vlogs, nos quais partilha o seu quotidiano, rotinas de treino, alimentação, compras e outras atividades do dia a dia.\n\nParalelamente à criação de conteúdo digital, dedica-se à prática de culturismo, partilhando nas redes sociais a sua evolução física e a preparação para a sua primeira competição.\n\nAtravés de uma abordagem informal e espontânea, Botaaço combina a criação de conteúdos de entretenimento com a documentação do seu percurso desportivo e pessoal.",
+      "links": {
+        "youtube": "https://www.youtube.com/@canalbotaaco3121",
+        "instagram": "https://www.instagram.com/brunoalexandre6390/"
+      },
+      "anoFormacao": "2015",
+      "nomeRegisto": "Bruno Picanço",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/botaaco.jpg"
     }
   ]
 }
