@@ -37,7 +37,12 @@ t('SEO: catálogo com nove ilhas, ligações HTML, sitemap e metadados consisten
   const c=SEO.catalog(dados.artistas,dados.generos);
   A.strictEqual(c.islands.length,9);
   A.strictEqual(c.genres.length,44);
-  A.strictEqual(c.genres.filter(g=>g.artists.length===0).length,34);
+  // O catálogo cresce: validar a ocupação de cada género a partir dos dados reais.
+  const normalizarGenero=g=>g.trim().normalize('NFC').toLocaleLowerCase('pt-PT');
+  for(const g of c.genres){
+    const esperados=dados.artistas.filter(a=>!a.demo&&(a.generos||[]).some(v=>normalizarGenero(v)===normalizarGenero(g.label))).map(a=>a.id).sort();
+    A.deepStrictEqual(g.artists.map(a=>a.id).sort(),esperados,g.label);
+  }
   const routes=['/','/aniversarios/','/privacidade/','/adicionar-artista/','/ilhas/','/generos/',
     ...c.islands.map(g=>g.route),...c.genres.map(g=>g.route),...dados.artistas.map(a=>'/artistas/'+a.id+'/')];
   const sm=rd(R+'/sitemap.xml');
