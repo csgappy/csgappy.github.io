@@ -149,40 +149,42 @@
       "foto": "img/artistas/sandro-g.jpg"
     },
     {
-      "nome": "Helfimed",
-      "foto": "img/artistas/helfimed.png",
-      "especialidades": [],
-      "nomeRegisto": "Hélder Medeiros",
-      "id": "helfimed",
-      "outrasLigacoes": [
-        "https://www.imdb.com/name/nm11570244/",
-        "https://www.wook.pt/autor/helder-medeiros/1176785"
-      ],
-      "biografia": "Helfimed é o nome artístico de Hélder Medeiros, comediante, ator, escritor e criador de conteúdo digital português, nascido e criado na ilha de São Miguel, nos Açores.\n\nIniciou o seu percurso na comédia em 1998, desenvolvendo atividade nas áreas do teatro, stand-up comedy e produção de sketches humorísticos. Em 2007, começou a publicar conteúdos no YouTube, tornando-se um dos pioneiros da comédia digital em Portugal.\n\nAlcançou notoriedade através de produções como «Helfimed foi à América» e da série «E se fosse feito nos Açores». O seu trabalho distingue-se pela utilização da pronúncia micaelense, pela valorização da identidade açoriana e pela abordagem humorística aos costumes e particularidades do arquipélago.\n\nAo longo da sua carreira, realizou espetáculos em Portugal e no estrangeiro, participou no grupo de teatro Os Tunalhos e desenvolveu projetos televisivos para a RTP Açores, entre os quais «Helfimed – Compacto» e «9 Coisas que Não Sabes Sobre…».\n\nParalelamente à comédia, desenvolveu uma carreira literária, tendo publicado os romances policiais «Solução Primária» (2009), «Elemento Alpha – A Origem» (2013) e «A Balada do Ouro Nazi» (2016). Recebeu o Prémio Dinis da Luz em 2002 e venceu o prémio literário Letras em Movimento em 2016.\n\nCom presença em diversas plataformas digitais, Helfimed tem contribuído para a divulgação da cultura e da identidade açoriana junto de públicos nacionais e internacionais.",
-      "anoFormacao": "1998",
-      "tipo": "Artista a solo",
+      "generos": [],
       "links": {
-        "instagram": "https://www.instagram.com/helfimed/",
-        "tiktok": "https://www.tiktok.com/@helfimed",
-        "website": "https://helfimed.com",
         "youtube": "https://www.youtube.com/@helfimed",
-        "facebook": "https://www.facebook.com/HelfimedHFM/"
+        "instagram": "https://www.instagram.com/helfimed/",
+        "website": "https://helfimed.com",
+        "x": "https://x.com/helfimed",
+        "tiktok": "https://www.tiktok.com/@helfimed",
+        "facebook": "https://www.facebook.com/HelfimedHFM/",
+        "spotify": "https://open.spotify.com/show/797cThSazvhlH2527nN3nH"
       },
+      "especialidades": [],
+      "anoFormacao": "1998",
+      "foto": "img/artistas/helfimed.png",
       "nascimento": "1979-02-04",
+      "apresentacao": "Pioneiro da comédia digital em Portugal, comediante, ator e escritor açoriano, reconhecido pelo humor centrado na identidade e cultura micaelense.",
       "areasSecundarias": [
         "teatro",
         "literatura",
         "comunicacao-e-media",
         "criacao-de-conteudo-digital"
       ],
-      "camposArea": {},
-      "apresentacao": "Pioneiro da comédia digital em Portugal, comediante, ator e escritor açoriano, reconhecido pelo humor centrado na identidade e cultura micaelense.",
-      "generos": [],
-      "situacao": "Em atividade",
       "areaPrincipal": "comedia-e-humor",
-      "ilha": "São Miguel",
+      "situacao": "Em atividade",
       "membros": [],
-      "adicionado": "2026-12-07"
+      "adicionado": "2026-12-07",
+      "nomeRegisto": "Hélder Medeiros",
+      "ilha": "São Miguel",
+      "nome": "Helfimed",
+      "outrasLigacoes": [
+        "https://www.imdb.com/name/nm11570244/",
+        "https://www.wook.pt/autor/helder-medeiros/1176785"
+      ],
+      "camposArea": {},
+      "tipo": "Artista a solo",
+      "biografia": "Helfimed é o nome artístico de Hélder Medeiros, comediante, ator, escritor e criador de conteúdo digital português, nascido e criado na ilha de São Miguel, nos Açores.\n\nIniciou o seu percurso na comédia em 1998, desenvolvendo atividade nas áreas do teatro, stand-up comedy e produção de sketches humorísticos. Em 2007, começou a publicar conteúdos no YouTube, tornando-se um dos pioneiros da comédia digital em Portugal.\n\nAlcançou notoriedade através de produções como «Helfimed foi à América» e da série «E se fosse feito nos Açores». O seu trabalho distingue-se pela utilização da pronúncia micaelense, pela valorização da identidade açoriana e pela abordagem humorística aos costumes e particularidades do arquipélago.\n\nAo longo da sua carreira, realizou espetáculos em Portugal e no estrangeiro, participou no grupo de teatro Os Tunalhos e desenvolveu projetos televisivos para a RTP Açores, entre os quais «Helfimed – Compacto» e «9 Coisas que Não Sabes Sobre…».\n\nParalelamente à comédia, desenvolveu uma carreira literária, tendo publicado os romances policiais «Solução Primária» (2009), «Elemento Alpha – A Origem» (2013) e «A Balada do Ouro Nazi» (2016). Recebeu o Prémio Dinis da Luz em 2002 e venceu o prémio literário Letras em Movimento em 2016.\n\nCom presença em diversas plataformas digitais, Helfimed tem contribuído para a divulgação da cultura e da identidade açoriana junto de públicos nacionais e internacionais.",
+      "id": "helfimed"
     },
     {
       "areaPrincipal": "musica",
