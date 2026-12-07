@@ -442,6 +442,36 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/botaaco.jpg"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "sandro-g2",
+      "nome": "Sandro G2",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [
+        "Dancehall",
+        "Rap / Hip-Hop",
+        "Trap"
+      ],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Rapper açoriano, filho de Sandro G, que combina influências do hip-hop português e norte-americano, mantendo uma forte ligação às suas raízes em Rabo de Peixe, São Miguel.",
+      "biografia": "Sandro G2 é o nome artístico de Sandro Gomes, rapper açoriano e filho de Sandro G, uma das figuras mais emblemáticas do rap açoriano do início dos anos 2000.\n\nNascido nos Estados Unidos da América, mudou-se aos três anos para Rabo de Peixe, na ilha de São Miguel, onde viveu até aos 12 anos. Por volta dos 15 anos, durante o início da pandemia, regressou aos Estados Unidos, onde se reaproximou do pai. O seu nome artístico homenageia o pai e Bobby 2G, amigo de Sandro G que faleceu em 2002.\n\nA sua identidade musical é marcada pela ligação entre as culturas açoriana e norte-americana, privilegiando letras em português, embora também incorpore elementos em inglês. Entre as suas principais influências encontram-se Lil Wayne, Nas, Eminem, Sam The Kid, Regula e Plutonio.\n\nAo longo do seu percurso musical, lançou singles como «Uptown», «Incentivo», «Viver Bem», «Another One», «Mudar o Clima», em colaboração com Mk Nocivo, e «Topo do Game», cujo videoclipe foi gravado em Boston.\n\nEm 2025, numa entrevista à Rimas e Batidas, revelou planos para desenvolver os projetos «Nova Escola» e «9 Islands», sendo este último uma homenagem aos Açores, com a intenção de gravar um videoclipe em cada uma das nove ilhas. Manifestou também o desejo de colaborar musicalmente e atuar ao lado do pai.\n\nAtravés da sua música, Sandro G2 procura representar a identidade açoriana, valorizar as suas origens e contribuir para uma maior projeção dos Açores no panorama musical nacional e internacional.",
+      "links": {
+        "youtube": "https://www.youtube.com/@sandrogtwo",
+        "spotify": "https://open.spotify.com/artist/3RBFMp2oogXEaaYLnvvqcL?si=2ab630NiTx-3-oq7JUailQ&utm_source=copy-link&nd=1&dlsi=56bdd5d2449849e7",
+        "applemusic": "https://music.apple.com/pt/artist/sandro-g2/1685851467",
+        "instagram": "https://www.instagram.com/sandrogtwo/",
+        "tiktok": "https://www.tiktok.com/@sandrogtwo",
+        "facebook": "https://www.facebook.com/sandro.gomes.630602?mibextid=wwXIfr&rdid=ZYEqlNhJ5BaXQ2uh&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1H6DheD6at%2F%3Fmibextid%3DwwXIfr#"
+      },
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/sandro-g2.jpg"
     }
   ]
 }
