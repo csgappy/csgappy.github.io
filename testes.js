@@ -91,30 +91,13 @@ t('SEO: novos géneros, acentos e colisões, banda, demonstrações e remoção'
   A.ok(rd(o+'/ilhas/corvo/index.html').includes('noindex, follow'));
 });
 
-t('Verificação: selo global, catálogo e substituição do botão',()=>{
- const o=path.join(tmp,'verified');
+t('Selos profissionais sem reclamações',()=>{
+ const o=path.join(tmp,'areas-publicas');
  gerar(fx([{...base,verificado:true},{id:'outro',nome:'Outro',ilha:'Pico',generos:['Pop']}]),o);
- const h=rd(o+'/artistas/completo/index.html');
- A.ok(h.includes('verified-badge')&&h.includes('class="claim-status"')&&!h.includes('class="btn s claim-link"'));
- A.ok(rd(o+'/artistas/outro/index.html').includes('Reclamar este perfil'));
- A.ok(rd(o+'/ilhas/pico/index.html').includes('verified-badge'));
- A.ok(rd(o+'/generos/pop/index.html').includes('verified-badge'));
- A.ok(rd(o+'/index.html').includes('verified-badge'));
- const cat=JSON.parse(rd(o+'/data/artistas.json')).artistas;
- A.strictEqual(cat[0].verificado,true); A.strictEqual(cat[1].verificado,false);
- A.strictEqual(U.selo({verificado:'true'}),''); A.strictEqual(U.selo({verificado:true,demo:true}),'');
- for(const f of ['app','aniversarios','novidades']) A.ok(rd(R+'/js/'+f+'.js').includes('CSG.selo(a)'));
+ for(const id of ['completo','outro']){const h=rd(o+'/artistas/'+id+'/index.html'); A.ok(h.includes('area-badge')); A.ok(!h.includes('Reclamar este perfil')&&!h.includes('Perfil reclamado pelo titular'));}
+ A.ok(rd(o+'/ilhas/pico/index.html').includes('area-badge'));
+ A.ok(rd(o+'/generos/pop/index.html').includes('area-badge'));
+ A.ok(rd(o+'/index.html').includes('area-badge'));
+ A.ok(!rd(R+'/index.html').includes('pagina=gestao'));
 });
-
-t('Acessos diretos e redirecionamentos antigos',()=>{
- const o=path.join(tmp,'direct');
- gerar(fx([{...base,verificado:false},{id:'verificado',nome:'Verificado',verificado:true},{id:'demo',nome:'Demo',demo:true},{id:'falecido',nome:'Falecido',situacao:'Falecido'}]),o);
- const h=rd(o+'/artistas/completo/index.html');
- A.ok(h.includes('https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec?pagina=reclamar&amp;id=completo'));
- for(const id of ['verificado','demo','falecido']) A.ok(!rd(o+'/artistas/'+id+'/index.html').includes('class="btn s claim-link"'));
- A.ok(rd(R+'/index.html').includes('https://script.google.com/macros/s/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw/exec?pagina=gestao'));
- A.ok(rd(R+'/gestao/index.html').includes('location.replace('));
- A.ok(rd(R+'/reclamar-perfil/index.html').includes('location.replace(u.href)'));
-});
-
 console.log(`\n${n} testes passaram`+(process.exitCode?' (HÁ FALHAS)':''));

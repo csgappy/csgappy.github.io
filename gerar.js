@@ -214,7 +214,6 @@ ${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}
 <p class="kicker">${E(a.ilha||'Açores')}</p>
 
 <h1>${E(a.nome)}${selo(a)}</h1>
-${a.demo||a.situacao==='Falecido'||a.falecimento?'':a.verificado===true?'<p class="claim-status">Perfil reclamado pelo titular</p>':`<a class="btn s claim-link" href="${FORM_URL}?pagina=reclamar&amp;id=${encodeURIComponent(a.id)}">Reclamar este perfil</a>`}
 
 ${a.situacao==='Falecido'?'<span class="tag">Em memória</span>':''}
 
@@ -385,7 +384,6 @@ w('data/artistas.json',JSON.stringify({
     generos:a.generos||[],
     foto:a.foto||'',
     demo:!!a.demo,
-    verificado:!a.demo&&a.verificado===true,
     adicionado:a.adicionado||'',
     ...(!a.demo && !/duo|banda|grupo/i.test(a.tipo||'') && !a.falecimento && a.situacao!=='Falecido' && a.aniversarioPublico!==false && /^\d{4}-\d{2}-\d{2}$/.test(a.nascimento||'') ? {aniversario:a.nascimento.slice(5)} : {})
   }))
