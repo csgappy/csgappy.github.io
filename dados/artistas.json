@@ -472,6 +472,36 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/sandro-g2.jpg"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "striikxr",
+      "nome": "Striikxr",
+      "tipo": "Artista a solo",
+      "ilha": "Faial",
+      "generos": [
+        "Drill",
+        "Rap / Hip-Hop",
+        "Trap"
+      ],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Rapper açoriano da Feteira, ilha do Faial, que combina rap, hip-hop e R&B, incorporando na sua música elementos da identidade e da cultura açoriana.",
+      "biografia": "Natural da Feteira, na ilha do Faial, Striikxr é um artista açoriano que explora diferentes sonoridades entre o rap, o hip-hop e o R&B. Associado à Feteira Boyz, selo pelo qual edita os seus trabalhos, desenvolve uma identidade musical própria, inspirada nas suas raízes insulares.\n\nEm 2025, apresentou os seus primeiros trabalhos discográficos, entre os quais «Açores», «Kima» e «Régua», lançados com os respetivos videoclipes. No ano seguinte, colaborou com Spatriple9 no single «Feiteira Figueira», editado em abril, e participou no tema «Blessed», de holden e Xais.\n\nO seu EP de estreia, intitulado «Açoreano Sem Sotaque», foi lançado a 17 de julho de 2026. O projeto reúne cinco temas: «Sou das Ilhas», «Lifestyle Açoriano», com Sandro G2, «Tou a Ficar Bom», «Baby», em colaboração com Project 1, e «Passo a Passo».\n\nPreservando a linguagem e as particularidades da expressão açoriana, Striikxr procura transmitir através da sua música a identidade cultural do arquipélago, contribuindo para a divulgação e afirmação da música urbana produzida nos Açores.",
+      "links": {
+        "youtube": "https://www.youtube.com/@striikxro",
+        "spotify": "https://open.spotify.com/artist/0d5hdbkrZMjzJIoWllIm5C",
+        "applemusic": "https://music.apple.com/ca/artist/striikxr/1549402185",
+        "instagram": "https://www.instagram.com/striikxr/",
+        "tiktok": "https://www.tiktok.com/@striikxr"
+      },
+      "anoFormacao": "2025",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/striikxr.jpg"
     }
   ]
 }
