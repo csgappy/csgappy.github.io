@@ -312,6 +312,37 @@
         "Rock"
       ],
       "foto": "img/artistas/nuno-bettencourt.jpg"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "espama-trincana",
+      "nome": "Espama Trincana",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [
+        "Funk Brasileiro",
+        "R&B",
+        "Rap / Hip-Hop"
+      ],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Rapper e produtor musical açoriano, reconhecido pela irreverência, autenticidade e sonoridade que combina rap e trap com referências à cultura e identidade dos Açores.",
+      "biografia": "Espama Trincana é um rapper e produtor musical açoriano que encontra nas suas raízes insulares uma das principais inspirações para o seu trabalho. Com uma identidade artística marcada pela irreverência, linguagem direta e referências ao quotidiano, combina rap e trap numa sonoridade própria, assumindo grande parte do processo criativo, desde a composição e produção até à mistura e masterização.\n\nGanhou maior notoriedade com o single «O Que Tu Quiseres :P», que se tornou viral no TikTok e alcançou o primeiro lugar da tabela Daily Viral Songs do Spotify em Portugal.\n\nEm 2025, lançou a mixtape «Espamah Montana», que inclui temas como «Hino dos Açores» e «O Espama Não Presta». O seu catálogo musical conta ainda com «O Pior Álbum De Sempre», a mixtape «Gran-de Bico» e o single «Não Entendo».\n\nEm julho de 2026, lançou «Bad Bitches Ouvem Espama», um projeto composto por nove faixas, editado pela Filho de Mãe Records e distribuído pela Sony Music Portugal, ao qual se seguiu «Bad Bitches Ainda Ouvem Espama».\n\nCom passagens por festivais como o Sumol Summer Fest e o MEO Monte Verde, Espama Trincana tem vindo a consolidar a sua presença no panorama musical português, afirmando-se como um dos nomes de maior visibilidade do rap contemporâneo produzido nos Açores.",
+      "links": {
+        "youtube": "https://www.youtube.com/@espamatrincana",
+        "spotify": "https://open.spotify.com/artist/1wdoxUHwOxaPHVTOQXU5TQ",
+        "applemusic": "https://music.apple.com/pt/artist/espama-trincana/1660314754",
+        "soundcloud": "https://soundcloud.com/espamatrincana",
+        "instagram": "https://www.instagram.com/espamatrincana/",
+        "tiktok": "https://www.tiktok.com/@espama.trincana"
+      },
+      "nomeRegisto": "Anónimo",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/espama-trincana.png"
     }
   ]
 }
