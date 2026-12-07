@@ -366,6 +366,29 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/flavio-lagarto-ferreira.jpg"
+    },
+    {
+      "areaPrincipal": "criacao-de-conteudo-digital",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "mane-natural",
+      "nome": "Mané Natural",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Personalidade da internet (Tiktok)",
+      "biografia": "",
+      "links": {
+        "tiktok": "https://www.tiktok.com/@soumanuelpt"
+      },
+      "anoFormacao": "2026",
+      "nomeRegisto": "Renato Emanuel",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/mane-natural.jpg"
     }
   ]
 }
