@@ -231,34 +231,37 @@
       "foto": "img/artistas/ryo-mindel.jpg"
     },
     {
-      "apresentacao": "Antigo futebolista internacional português, natural de São Miguel, Açores, reconhecido como um dos maiores goleadores da seleção portuguesa e uma figura histórica do Paris Saint-Germain.",
-      "links": {
-        "instagram": "https://www.instagram.com/pedro.pauleta.9/"
-      },
       "id": "pauleta",
-      "situacao": "Retirado / Reformado",
-      "ilha": "São Miguel",
-      "anoFim": "2008",
-      "adicionado": "2026-12-07",
-      "nomeRegisto": "Pedro Miguel Carreiro Resendes",
-      "camposArea": {
-        "Modalidade": "Futebol de 11"
-      },
-      "anoFormacao": "1990",
-      "tipo": "Artista a solo",
-      "areaPrincipal": "desporto",
-      "especialidades": [],
-      "areasSecundarias": [],
-      "biografia": "Pedro Miguel Carreiro Resendes, conhecido internacionalmente como Pauleta, é um antigo futebolista português, nascido a 28 de abril de 1973, em Ponta Delgada, na ilha de São Miguel, Açores.\n\nConhecido como a «Águia dos Açores», destacou-se pela sua capacidade goleadora, inteligência dentro de campo e eficácia na finalização.\n\nAo longo da sua carreira profissional, representou clubes como o Estoril Praia, Salamanca, Deportivo da Corunha, Bordéus e Paris Saint-Germain, conquistando títulos e distinções individuais em Espanha e França.\n\nNo Paris Saint-Germain, tornou-se uma das figuras mais emblemáticas da história do clube, conquistando o reconhecimento e a admiração dos adeptos.\n\nRepresentou a seleção nacional portuguesa em 88 jogos, marcando 47 golos. Participou nos Campeonatos da Europa de 2000 e 2004 e nos Campeonatos do Mundo de 2002 e 2006.\n\nPauleta é considerado uma das maiores referências do futebol açoriano e um dos mais importantes embaixadores desportivos dos Açores.",
       "foto": "img/artistas/pauleta.jpg",
-      "nascimento": "1973-04-28",
       "outrasLigacoes": [
         "https://www.fundacaopauleta.com/",
         "https://www.zerozero.pt/person.php?id=417614"
       ],
+      "generos": [],
       "nome": "Pauleta",
+      "ilha": "São Miguel",
+      "links": {
+        "youtube": "https://www.youtube.com/@Funda%C3%A7%C3%A3oPauleta",
+        "facebook": "https://www.facebook.com/p/Pedro-Miguel-PAULETA-100050650682005",
+        "website": "https://www.fundacaopauleta.com/",
+        "instagram": "https://www.instagram.com/pedro.pauleta.9/"
+      },
+      "areasSecundarias": [],
+      "apresentacao": "Antigo futebolista internacional português, natural de São Miguel, Açores, reconhecido como um dos maiores goleadores da seleção portuguesa e uma figura histórica do Paris Saint-Germain.",
+      "tipo": "Artista a solo",
+      "areaPrincipal": "desporto",
+      "especialidades": [],
+      "anoFormacao": "1990",
+      "nascimento": "1973-04-28",
+      "anoFim": "2008",
+      "biografia": "Pedro Miguel Carreiro Resendes, conhecido internacionalmente como Pauleta, é um antigo futebolista português, nascido a 28 de abril de 1973, em Ponta Delgada, na ilha de São Miguel, Açores.\n\nConhecido como a «Águia dos Açores», destacou-se pela sua capacidade goleadora, inteligência dentro de campo e eficácia na finalização.\n\nAo longo da sua carreira profissional, representou clubes como o Estoril Praia, Salamanca, Deportivo da Corunha, Bordéus e Paris Saint-Germain, conquistando títulos e distinções individuais em Espanha e França.\n\nNo Paris Saint-Germain, tornou-se uma das figuras mais emblemáticas da história do clube, conquistando o reconhecimento e a admiração dos adeptos.\n\nRepresentou a seleção nacional portuguesa em 88 jogos, marcando 47 golos. Participou nos Campeonatos da Europa de 2000 e 2004 e nos Campeonatos do Mundo de 2002 e 2006.\n\nPauleta é considerado uma das maiores referências do futebol açoriano e um dos mais importantes embaixadores desportivos dos Açores.",
+      "camposArea": {
+        "Modalidade": "Futebol de 11"
+      },
+      "situacao": "Retirado / Reformado",
+      "adicionado": "2026-12-07",
       "membros": [],
-      "generos": []
+      "nomeRegisto": "Pedro Miguel Carreiro Resendes"
     },
     {
       "nascimento": "1966-09-20",
