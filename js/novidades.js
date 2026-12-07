@@ -78,7 +78,7 @@ Promise.all([
     p.textContent = new Date(v.published).toLocaleDateString('pt-PT');
 
     const profile = document.createElement('a');
-    profile.href = 'artistas/' + encodeURIComponent(a.id) + '/';
+    profile.href = 'personalidades/' + encodeURIComponent(a.id) + '/';
     profile.textContent = a.nome;
     profile.insertAdjacentHTML('beforeend', CSG.selo(a));
     profile.append(' · Conhecer artista →');

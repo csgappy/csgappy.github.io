@@ -44,7 +44,9 @@ for(const a of src.artistas){
     if(v&&(!PLAT[k]||!/^https:\/\//.test(v)))
       erros.push('link inválido em '+a.id+': '+k);
 
-  if(a.nascimento&&/^\d{4}-/.test(a.nascimento)&&idade(a.nascimento)<18)
+  if(a.falecimento&&(!dataValida(a.falecimento)||(a.nascimento&&a.falecimento.slice(0,4)<a.nascimento.slice(0,4))||(a.nascimento?.length===10&&a.falecimento.length===10&&a.falecimento<a.nascimento)))erros.push('Falecimento inválido: '+a.id);
+  if(a.anoFim&&(!/^\d{4}$/.test(String(a.anoFim))||!dataValida(String(a.anoFim))||(a.anoFormacao&&+a.anoFim<+a.anoFormacao)))erros.push('Ano de fim inválido: '+a.id);
+  if(a.nascimento&&!a.falecimento&&/^\d{4}-/.test(a.nascimento)&&idade(a.nascimento)<18)
     erros.push('Data de nascimento de menor: '+a.id);
 
   if(a.anoFormacao&&(!/^\d{4}$/.test(String(a.anoFormacao))||!dataValida(String(a.anoFormacao))))
@@ -94,7 +96,7 @@ const catalogo=SEO.catalog(src.artistas,src.generos);
 
 function pagina(a){
 
-  const url=`${SITE}/artistas/${a.id}/`;
+  const url=`${SITE}/personalidades/${a.id}/`;
   const gen=a.generos||[];
   const L=Object.entries(a.links||{}).filter(([k,v])=>v&&PLAT[k]);
 
@@ -127,7 +129,7 @@ function pagina(a){
   for(const k of areas.find(x=>x.id===a.areaPrincipal).campos)if(a.camposArea?.[k])rows.push([E(k),E(a.camposArea[k])]);
 
   if(a.tipo)
-    rows.push(['Tipo de projeto',E(a.tipo)]);
+    rows.push(['Tipo de perfil',E(({ 'Artista a solo':'Individual','Banda/Grupo':'Grupo / Coletivo','DJ':'Individual','Produtor':'Individual','Outro projeto artístico':'Outro' })[a.tipo]||a.tipo)]);
 
   if(a.anoFormacao)
     rows.push([
@@ -135,24 +137,19 @@ function pagina(a){
         ?'Período de atividade'
         :grupo
           ?'Ano de formação'
-          :'Em atividade desde',
-      E(a.anoFormacao)+(a.anoFim?'–'+E(a.anoFim):'')
+          :(a.situacao&&a.situacao!=='Em atividade'||a.falecimento?'Ano de início de atividade':'Em atividade desde'),
+      E(a.anoFormacao)+(a.anoFim?'–'+E(a.anoFim):a.situacao==='Em atividade'?'–presente':'')
     ]);
 
   if(!grupo&&a.nomeRegisto)
     rows.push(['Nome de registo',E(a.nomeRegisto)]);
 
-  if(!grupo&&a.falecimento)
-    rows.push(['Falecimento',E(a.falecimento)]);
-
-  if(!grupo&&m&&!a.falecimento&&a.situacao!=='Falecido'){
-    rows.push(
-      ['Nascimento',`${+m[3]} de ${MES[+m[2]-1]} de ${m[1]}`],
-      ['Idade',`<span data-nasc="${a.nascimento}">${ida} anos</span>`]
-    );
-  }else if(!grupo&&a.nascimento){
-    rows.push(['Ano de nascimento',E(a.nascimento)]);
-  }
+  const fmt=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?`${+m[3]} de ${MES[+m[2]-1]} de ${m[1]}`:E(s||'');};
+  if(!grupo&&a.nascimento)rows.push([m?'Nascimento':'Ano de nascimento',fmt(a.nascimento)]);
+  if(!grupo&&a.falecimento){rows.push(['Falecimento',fmt(a.falecimento)]);if(m&&/^\d{4}-\d{2}-\d{2}$/.test(a.falecimento)){const d=new Date(a.falecimento+'T12:00:00');const age=idade(a.nascimento,d);if(age!==null)rows.push(['Idade ao falecer',age+' anos']);}}
+  else if(!grupo&&m&&a.situacao!=='Falecido')rows.push(['Idade',`<span data-nasc="${a.nascimento}">${ida} anos</span>`]);
+  for(const id of a.areasSecundarias||[]){const def=areas.find(x=>x.id===id);if(def)for(const k of def.campos)if(a.camposSecundarios?.[id]?.[k])rows.push([E(def.nome+' · '+k),E(a.camposSecundarios[id][k])]);}
+  if(a.nomesAlternativos)rows.push(['Outros nomes públicos',E(a.nomesAlternativos)]);
 
   if(a.ilha)
     rows.push(['Ilha',E(a.ilha)]);
@@ -160,8 +157,8 @@ function pagina(a){
   if(gen.length)
     rows.push(['Géneros',gen.map(E).join(', ')]);
 
-  if(a.situacao)
-    rows.push(['Estado de atividade',E(a.situacao)]);
+  if(a.falecimento||a.situacao)
+    rows.push(['Estado de atividade',E(a.falecimento?'Falecido':a.situacao)]);
 
   const bio=(a.biografia||'')
     .split(/\n\s*\n/)
@@ -175,7 +172,7 @@ function pagina(a){
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-${SEO.meta({title,description:d,route:`/artistas/${a.id}/`,image:a.foto?fotoAbs(a.foto):SEO.IMAGE,imageAlt:a.foto?`Fotografia de ${a.nome}`:undefined,noindex:a.demo,type:grupo?"website":"profile"})}
+${SEO.meta({title,description:d,route:`/personalidades/${a.id}/`,image:a.foto?fotoAbs(a.foto):SEO.IMAGE,imageAlt:a.foto?`Fotografia de ${a.nome}`:undefined,noindex:a.demo,type:grupo?"website":"profile"})}
 <meta name="theme-color" content="#071B3B">
 <link rel="icon" href="../../img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="../../img/marca/favicon.png">
 <link rel="stylesheet" href="../../css/style.css">
@@ -215,7 +212,7 @@ ${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}
 
 <h1>${E(a.nome)}${selo(a)}</h1>
 
-${a.situacao==='Falecido'?'<span class="tag">Em memória</span>':''}
+${(a.situacao==='Falecido'||a.falecimento)?'<span class="tag">Em memória</span>':''}
 
 ${a.demo?'<span class="tag demo">PERFIL DE DEMONSTRAÇÃO</span>':''}
 
@@ -272,6 +269,7 @@ ${a.destaques.slice(0,4)
 ${bio||'<p class="meta">Biografia ainda não disponível.</p>'}
 </div>
 
+${[['Percurso profissional','percurso'],['Obras e projetos','obras'],['Prémios e distinções','distincoes'],['Referências','referencias']].map(([label,key])=>{const lines=String(a[key]||'').split(/\n/).map(x=>x.trim()).filter(Boolean);if(!lines.length)return '';return `<h2>${label}</h2><div class="bio"><ul>${lines.map(x=>`<li>${key==='referencias'&&/^https:\/\//.test(x)?`<a href="${E(x)}" target="_blank" rel="noopener noreferrer">${E(rotulo(x))}</a>`:E(x)}</li>`).join('')}</ul></div>`;}).join('')}
 ${catalogo.links(a)}
 
 <div class="perfil-acoes">
@@ -305,7 +303,8 @@ document.querySelectorAll('[data-nasc]').forEach(function(e){
 </html>`;
 }
 
-const ad=path.join(OUT,'artistas');
+for(const dir of ['artistas','personalidades']){
+const ad=path.join(OUT,dir);
 
 if(fs.existsSync(ad)){
   for(const d of fs.readdirSync(ad)){
@@ -318,9 +317,12 @@ if(fs.existsSync(ad)){
   }
 }
 
-src.artistas.forEach(a=>
-  w(`artistas/${a.id}/index.html`,pagina(a))
-);
+}
+src.artistas.forEach(a=>{
+  w(`personalidades/${a.id}/index.html`,pagina(a));
+  const target=`/personalidades/${a.id}/`;
+  w(`artistas/${a.id}/index.html`,`<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>${E(a.nome)} | CS GAPPY</title><link rel="canonical" href="${SITE+target}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><a href="${target}">Abrir perfil de ${E(a.nome)}</a></body></html>`);
+});
 
 w('data/artistas.json',JSON.stringify({
 
@@ -379,6 +381,9 @@ w('data/artistas.json',JSON.stringify({
     especialidades:a.especialidades||[],
     camposArea:Object.fromEntries(areas.find(x=>x.id===a.areaPrincipal).campos.filter(k=>typeof a.camposArea?.[k]==='string').map(k=>[k,a.camposArea[k]])),
     nome:a.nome,
+    nomesAlternativos:a.nomesAlternativos||'',
+    camposSecundarios:a.camposSecundarios||{},
+    situacao:a.situacao||'',
     tipo:a.tipo||'',
     ilha:a.ilha||'',
     generos:a.generos||[],
@@ -400,7 +405,7 @@ const urls=[
   ...categorias,
   ...src.artistas
     .filter(a=>!a.demo)
-    .map(a=>`${SITE}/artistas/${a.id}/`)
+    .map(a=>`${SITE}/personalidades/${a.id}/`)
 ];
 
 w('sitemap.xml',

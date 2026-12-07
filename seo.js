@@ -9,10 +9,10 @@ const ISLANDS = ['Santa Maria','São Miguel','Terceira','Graciosa','São Jorge',
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json = data => '<script type="application/ld+json">' + JSON.stringify({'@context':'https://schema.org',...data}).replace(/</g,'\\u003c') + '</script>';
 const slug = s => s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const profile = a => '/artistas/' + a.id + '/';
+const profile = a => '/personalidades/' + a.id + '/';
 const anchor = (url, name, cls='') => '<a' + (cls ? ' class="'+cls+'"' : '') + ' href="'+esc(url)+'">'+esc(name)+'</a>';
 
-function meta({title, description, route, image=IMAGE, imageAlt='CS GAPPY — música dos Açores', noindex=false, type='website'}) {
+function meta({title, description, route, image=IMAGE, imageAlt='CS GAPPY — personalidades dos Açores', noindex=false, type='website'}) {
   const url = SITE + route;
   return [
     '<title>'+esc(title)+'</title>',
@@ -75,7 +75,7 @@ function artistCards(artists){
     const image=a.foto?'<img src="'+esc(new URL(a.foto,SITE+'/').href.replace(SITE+'/','/'))+'" alt="Foto de '+esc(a.nome)+'" loading="lazy">':'<b>'+esc([...a.nome][0])+'</b>';
     return '<a class="card" style="--h:'+(190+i*37)+'" href="'+profile(a)+'"><div class="ph"><span class="num">'+String(i+1).padStart(2,'0')+'</span>'+
       (a.ilha?'<span class="isl">'+esc(a.ilha)+'</span>':'')+image+'</div><div class="info"><h3>'+esc(a.nome)+selo(a)+'</h3>'+
-      (a.generos||[]).map(g=>'<span class="tag">'+esc(g)+'</span>').join('')+'<span class="go" aria-hidden="true">→</span></div></a>';
+      '<span class="tag">'+esc(require('./dados/areas.json').find(x=>x.id===(a.areaPrincipal||'musica'))?.nome||'Música')+'</span>'+'<span class="go" aria-hidden="true">→</span></div></a>';
   }).join('')+'</div>';
 }
 const homeTemplate=()=>fs.readFileSync(path.join(__dirname,'index.html'),'utf8');

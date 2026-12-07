@@ -25,7 +25,7 @@ if (b) b.onclick = async () => {
   if (!content || content.querySelector('.demo')) return;
 
   const match = location.pathname.match(
-    /\/artistas\/([a-z0-9-]+)\/(?:index\.html)?$/
+    /\/personalidades\/([a-z0-9-]+)\/(?:index\.html)?$/
   );
 
   if (!match) return;

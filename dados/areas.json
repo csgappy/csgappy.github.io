@@ -29,7 +29,8 @@
     "campos": [
       "Instrumentos",
       "Editora",
-      "Discografia"
+      "Discografia",
+      "Função musical"
     ],
     "filtros": [
       "Instrumentos"
@@ -45,6 +46,17 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Instrumentos": "Voz, piano, guitarra ou outros instrumentos.",
+      "Editora": "Nome da editora, se existir.",
+      "Discografia": "Álbuns, EPs ou singles de destaque.",
+      "Função musical": "Ex.: cantor, produtor, compositor ou DJ."
+    },
+    "plataformasAdicionais": [
+      "Deezer",
+      "Tidal",
+      "MusicBrainz"
     ]
   },
   {
@@ -71,7 +83,8 @@
     "campos": [
       "Filmografia",
       "Formatos audiovisuais",
-      "Produtora"
+      "Produtora",
+      "Função audiovisual"
     ],
     "filtros": [
       "Formatos audiovisuais"
@@ -83,6 +96,15 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Filmografia": "Filmes, séries ou documentários em que participaste.",
+      "Formatos audiovisuais": "Indica formatos audiovisuais relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Produtora": "Indica produtora relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Função audiovisual": "Ex.: ator, realizador ou argumentista."
+    },
+    "plataformasAdicionais": [
+      "IMDb"
     ]
   },
   {
@@ -103,7 +125,8 @@
     ],
     "campos": [
       "Formato de humor",
-      "Espetáculos"
+      "Espetáculos",
+      "Função no humor"
     ],
     "filtros": [
       "Formato de humor"
@@ -115,7 +138,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Formato de humor": "Indica formato de humor relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Espetáculos": "Nomes dos espetáculos em que participaste.",
+      "Função no humor": "Ex.: comediante, imitador ou guionista."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "teatro",
@@ -136,7 +165,8 @@
     "campos": [
       "Companhia",
       "Repertório",
-      "Estilo teatral"
+      "Estilo teatral",
+      "Função teatral"
     ],
     "filtros": [
       "Companhia",
@@ -149,7 +179,14 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Companhia": "Nome da companhia atual ou anterior.",
+      "Repertório": "Indica repertório relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Estilo teatral": "Indica estilo teatral relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Função teatral": "Ex.: ator, encenador ou dramaturgo."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "artes-plasticas-e-visuais",
@@ -185,6 +222,14 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Técnicas": "Indica técnicas relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Exposições": "Indica exposições relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Portefólio": "Obras ou séries de destaque; coloca endereços na secção de ligações."
+    },
+    "plataformasAdicionais": [
+      "Behance"
     ]
   },
   {
@@ -217,6 +262,15 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Especialização fotográfica": "Indica especialização fotográfica relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Exposições": "Indica exposições relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Portefólio": "Obras ou séries de destaque; coloca endereços na secção de ligações."
+    },
+    "plataformasAdicionais": [
+      "Flickr",
+      "500px"
     ]
   },
   {
@@ -252,6 +306,15 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Obras": "Livros ou trabalhos publicados, com ano se conhecido.",
+      "Géneros literários": "Indica géneros literários relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Editora": "Nome da editora, se existir."
+    },
+    "plataformasAdicionais": [
+      "Goodreads",
+      "WOOK"
     ]
   },
   {
@@ -284,7 +347,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Estilos de dança": "Indica estilos de dança relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Companhia": "Nome da companhia atual ou anterior.",
+      "Espetáculos": "Nomes dos espetáculos em que participaste."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "comunicacao-e-media",
@@ -322,7 +391,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Meio de comunicação": "Indica meio de comunicação relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Programas": "Programas ou rubricas em que participaste.",
+      "Temas": "Assuntos que abordas publicamente."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "desporto",
@@ -350,7 +425,9 @@
       "Modalidade",
       "Clube",
       "Posição",
-      "Palmarés"
+      "Palmarés",
+      "Seleção nacional",
+      "Função desportiva"
     ],
     "filtros": [
       "Modalidade",
@@ -364,6 +441,19 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Modalidade": "Ex.: futebol, natação ou atletismo.",
+      "Clube": "Clubes atuais ou anteriores, se aplicável.",
+      "Posição": "Ex.: avançado, guarda-redes; deixa vazio se não se aplicar.",
+      "Palmarés": "Títulos ou resultados relevantes, com ano quando conhecido.",
+      "Seleção nacional": "Seleção que representaste, se aplicável.",
+      "Função desportiva": "Ex.: atleta, treinador ou árbitro."
+    },
+    "plataformasAdicionais": [
+      "Zerozero",
+      "Transfermarkt",
+      "Federação"
     ]
   },
   {
@@ -401,6 +491,15 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Plataformas principais": "Indica plataformas principais relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Temas": "Assuntos que abordas publicamente.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": [
+      "Twitch",
+      "Patreon"
     ]
   },
   {
@@ -434,7 +533,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Especialização": "Indica especialização relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Marcas": "Indica marcas relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Portefólio": "Obras ou séries de destaque; coloca endereços na secção de ligações."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "gastronomia",
@@ -467,7 +572,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Especialização culinária": "Indica especialização culinária relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Restaurante": "Indica restaurante relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "ciencia-e-investigacao",
@@ -504,6 +615,15 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Domínio científico": "Indica domínio científico relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Instituição": "Instituições com que trabalhaste, quando publicamente conhecidas.",
+      "Publicações": "Indica publicações relevantes para esta atividade. Deixa em branco se não se aplicar."
+    },
+    "plataformasAdicionais": [
+      "ORCID",
+      "Google Scholar"
     ]
   },
   {
@@ -536,7 +656,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Setor": "Indica setor relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Empresa": "Indica empresa relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "tecnologia-e-inovacao",
@@ -570,6 +696,14 @@
       "tiktok",
       "facebook",
       "x"
+    ],
+    "ajudaCampos": {
+      "Domínio tecnológico": "Indica domínio tecnológico relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Organização": "Organizações com que colaboraste publicamente.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": [
+      "GitHub"
     ]
   },
   {
@@ -604,7 +738,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Especialização": "Indica especialização relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Atelier": "Indica atelier relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "tradicao-e-patrimonio",
@@ -638,7 +778,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Tradição ou técnica": "Indica tradição ou técnica relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Instituição": "Instituições com que trabalhaste, quando publicamente conhecidas.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "educacao",
@@ -671,7 +817,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Área de ensino": "Indica área de ensino relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Instituição": "Instituições com que trabalhaste, quando publicamente conhecidas.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "sociedade-e-causas-sociais",
@@ -699,7 +851,12 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Projetos públicos": "Indica projetos públicos relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Organização pública": "Indica organização pública relevantes para esta atividade. Deixa em branco se não se aplicar."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "politica-e-servico-publico",
@@ -732,7 +889,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Cargo público": "Indica cargo público relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Instituição pública": "Indica instituição pública relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Mandato": "Período do cargo público (ex.: 2010–2014)."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "entretenimento-e-espetaculos",
@@ -766,7 +929,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Formato de espetáculo": "Indica formato de espetáculo relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Projetos": "Nomes de projetos públicos relevantes.",
+      "Companhia": "Nome da companhia atual ou anterior."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "natureza-e-ambiente",
@@ -799,7 +968,13 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Domínio ambiental": "Indica domínio ambiental relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Projetos": "Nomes de projetos públicos relevantes.",
+      "Organização": "Organizações com que colaboraste publicamente."
+    },
+    "plataformasAdicionais": []
   },
   {
     "id": "outras-atividades",
@@ -827,6 +1002,11 @@
       "tiktok",
       "facebook",
       "x"
-    ]
+    ],
+    "ajudaCampos": {
+      "Atividade": "Indica atividade relevantes para esta atividade. Deixa em branco se não se aplicar.",
+      "Projetos": "Nomes de projetos públicos relevantes."
+    },
+    "plataformasAdicionais": []
   }
 ]

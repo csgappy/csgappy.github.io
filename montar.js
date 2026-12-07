@@ -1,7 +1,7 @@
 const fs = require('fs'), path = require('path');
 const R = __dirname, OUT = path.resolve(process.argv[2] || path.join(R, '_site'));
 
-const OBRIGATORIOS = ['index.html', 'sitemap.xml', 'robots.txt', 'css', 'js', 'data', 'artistas', 'ilhas', 'generos'];
+const OBRIGATORIOS = ['index.html', 'sitemap.xml', 'robots.txt', 'css', 'js', 'data', 'artistas', 'personalidades', 'ilhas', 'generos'];
 
 const OPCIONAIS = ['artista.html', '404.html', 'favicon.svg', 'img', 'adicionar-artista', 'reclamar-perfil', 'gestao', 'privacidade', 'aniversarios', 'google881f308692600ead.html'];
 
@@ -36,7 +36,7 @@ function integrarAnalytics(dir) {
         else if (entry.name.endsWith('.html')) {
             const rel = path.relative(OUT, file).split(path.sep).join('/');
             // Excluir redirecionamentos, validações e perfis não indexáveis.
-            if (rel === 'artista.html' || rel === 'adicionar-artista/index.html' || rel === '404.html') continue;
+            if (rel.startsWith('artistas/') || rel === 'artista.html' || rel === 'adicionar-artista/index.html' || rel === '404.html') continue;
             const html = fs.readFileSync(file, 'utf8');
             if (!/<\/head>/i.test(html) || /<meta[^>]+name="robots"[^>]+content="[^" ]*noindex/i.test(html)) continue;
             fs.writeFileSync(file, html.replace(/<\/head>/i, '<link rel="stylesheet" href="/css/analytics.css"><script defer src="/js/analytics.js"></script></head>'));
