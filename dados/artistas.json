@@ -259,29 +259,35 @@
       "generos": []
     },
     {
-      "areaPrincipal": "musica",
-      "areasSecundarias": [],
+      "nascimento": "1966-09-20",
       "especialidades": [],
-      "camposArea": {},
-      "camposSecundarios": {},
-      "id": "nuno-bettencourt",
-      "nome": "Nuno Bettencourt",
-      "tipo": "Artista a solo",
       "ilha": "Terceira",
+      "outrasLigacoes": [],
+      "anoFormacao": "1985",
+      "areasSecundarias": [],
+      "adicionado": "2026-12-07",
+      "foto": "img/artistas/nuno-bettencourt.jpg",
+      "biografia": "Nuno Duarte Gil Mendes Bettencourt, conhecido artisticamente como Nuno Bettencourt, nasceu a 20 de setembro de 1966, na Praia da Vitória, ilha Terceira, nos Açores. Emigrou ainda durante a infância com a família para os Estados Unidos da América, onde desenvolveu o seu interesse pela música.\n\nAlcançou reconhecimento internacional como guitarrista da banda Extreme, à qual se juntou em 1985. Destacou-se pela sua técnica instrumental, criatividade melódica e capacidade de combinar elementos de hard rock, funk e heavy metal.\n\nO sucesso mundial da banda consolidou-se com o álbum *Pornograffitti*, lançado em 1990, que inclui temas como «More Than Words» e «Hole Hearted».\n\nAo longo da sua carreira, desenvolveu também projetos a solo e integrou formações como Mourning Widows, Population 1 e DramaGods. Colaborou com diversos artistas internacionais, destacando-se igualmente como guitarrista nas digressões de Rihanna.\n\nEm 2023, regressou aos lançamentos de estúdio com os Extreme através do álbum *Six*, reafirmando a sua relevância no panorama internacional do rock.\n\nReconhecido pela sua versatilidade e virtuosismo, Nuno Bettencourt é uma das personalidades de origem açoriana com maior projeção na indústria musical internacional.",
+      "id": "nuno-bettencourt",
+      "areaPrincipal": "musica",
+      "situacao": "Em atividade",
+      "membros": [],
+      "links": {
+        "youtube": "https://www.youtube.com/@NunoBettencourtExtreme"
+      },
+      "camposSecundarios": {},
+      "nomeRegisto": "Nuno Duarte Gil Mendes Bettencourt",
+      "nome": "Nuno Bettencourt",
+      "apresentacao": "Guitarrista, compositor e produtor musical português, natural da ilha Terceira, nos Açores, reconhecido internacionalmente como guitarrista da banda Extreme e pela sua técnica, criatividade e influência no mundo do rock.",
       "generos": [
         "Metal",
         "Rock"
       ],
-      "adicionado": "2026-12-07",
-      "apresentacao": "Guitarrista, compositor e produtor musical português, natural da ilha Terceira, nos Açores, reconhecido internacionalmente como guitarrista da banda Extreme e pela sua técnica, criatividade e influência no mundo do rock.",
-      "biografia": "Nuno Duarte Gil Mendes Bettencourt, conhecido artisticamente como Nuno Bettencourt, nasceu a 20 de setembro de 1966, na Praia da Vitória, ilha Terceira, nos Açores. Emigrou ainda durante a infância com a família para os Estados Unidos da América, onde desenvolveu o seu interesse pela música.\n\nAlcançou reconhecimento internacional como guitarrista da banda Extreme, à qual se juntou em 1985. Destacou-se pela sua técnica instrumental, criatividade melódica e capacidade de combinar elementos de hard rock, funk e heavy metal.\n\nO sucesso mundial da banda consolidou-se com o álbum *Pornograffitti*, lançado em 1990, que inclui temas como «More Than Words» e «Hole Hearted».\n\nAo longo da sua carreira, desenvolveu também projetos a solo e integrou formações como Mourning Widows, Population 1 e DramaGods. Colaborou com diversos artistas internacionais, destacando-se igualmente como guitarrista nas digressões de Rihanna.\n\nEm 2023, regressou aos lançamentos de estúdio com os Extreme através do álbum *Six*, reafirmando a sua relevância no panorama internacional do rock.\n\nReconhecido pela sua versatilidade e virtuosismo, Nuno Bettencourt é uma das personalidades de origem açoriana com maior projeção na indústria musical internacional.",
-      "links": {},
-      "anoFormacao": "1985",
-      "nomeRegisto": "Nuno Duarte Gil Mendes Bettencourt",
-      "nascimento": "1966-09-20",
-      "outrasLigacoes": [],
-      "membros": [],
-      "foto": "img/artistas/nuno-bettencourt.jpg"
+      "camposArea": {
+        "Instrumentos": "guitarra, baixo, teclados e bateria.",
+        "Função musical": "guitarrista, compositor e produtor."
+      },
+      "tipo": "Artista a solo"
     }
   ]
 }
