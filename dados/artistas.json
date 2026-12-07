@@ -343,6 +343,29 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/espama-trincana.png"
+    },
+    {
+      "areaPrincipal": "criacao-de-conteudo-digital",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "flavio-lagarto-ferreira",
+      "nome": "Flávio \"Lagarto\" Ferreira",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [],
+      "adicionado": "2026-12-07",
+      "apresentacao": "Personalidade digital açoriana que conquistou o público através do seu humor, espontaneidade e boa disposição.",
+      "biografia": "Flávio \"Lagarto\" Ferreira é uma personalidade açoriana que ganhou notoriedade nas redes sociais através dos seus vídeos no TikTok. Com uma personalidade alegre, divertida e genuína, conquistou o público pela sua espontaneidade e forma descontraída de entreter, tornando-se uma figura reconhecida no universo digital açoriano.",
+      "links": {
+        "tiktok": "https://www.tiktok.com/@flavio.ferreira478"
+      },
+      "anoFormacao": "2025",
+      "nomeRegisto": "Flávio Ferreira",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/flavio-lagarto-ferreira.jpg"
     }
   ]
 }
