@@ -66,7 +66,7 @@ function categoryLinks(groups){
   return [true,false].map(active=>{
     const current=groups.filter(g=>Boolean(g.artists.length)===active);
     if(!current.length)return '';
-    return '<p class="eyebrow">'+(active?'Com artistas publicados':'Ainda sem perfis')+'</p><div class="chips">'+
+    return '<p class="eyebrow">'+(active?'Com perfis publicados':'Ainda sem perfis')+'</p><div class="chips">'+
       current.map(g=>anchor(g.route,g.label,'chip')).join('')+'</div>';
   }).join('<br>');
 }
@@ -91,14 +91,14 @@ function render(c, write, out) {
   for(const [kind,categories] of [['ilhas',c.islands],['generos',c.genres]]) {
     const island=kind==='ilhas', label=island?'Ilhas':'Géneros';
     const hub='/'+kind+'/';
-    const heading=island?'Artistas por ilha':'Artistas por género';
+    const heading=island?'Personalidades por ilha':'Artistas por género';
     const populated=categories.some(g=>g.artists.length>0);
-    const homeDesc=island?'Explora os perfis de artistas das nove ilhas dos Açores no CS GAPPY.':'Descobre os artistas dos Açores pelos géneros musicais presentes no CS GAPPY.';
+    const homeDesc=island?'Explora os perfis de personalidades das nove ilhas dos Açores no CS GAPPY.':'Descobre os artistas dos Açores pelos géneros musicais presentes no CS GAPPY.';
     page(hub,heading,homeDesc,populated,categories.map(g=>({name:g.label,url:g.route})),
       categories.length?categoryLinks(categories):'<p>Ainda não existem géneros com perfis publicados.</p>');
     for(const {route,label,artists} of categories) {
-      const title=island?'Música dos Açores: '+label:'Artistas dos Açores: '+label;
-      const desc=island?'Descobre os artistas da ilha '+label+' no diretório de música dos Açores CS GAPPY.':'Descobre os perfis de artistas dos Açores com o género '+label+' no CS GAPPY.';
+      const title=island?'Personalidades dos Açores: '+label:'Artistas dos Açores: '+label;
+      const desc=island?'Descobre as personalidades da ilha '+label+' no diretório de personalidades dos Açores CS GAPPY.':'Descobre os perfis de artistas dos Açores com o género '+label+' no CS GAPPY.';
       page(route,title,desc,artists.length>0,artists.map(a=>({name:a.nome,url:profile(a)})),
         artists.length?artistCards(artists):'<p class="empty">Ainda não existem perfis publicados para esta '+(island?'ilha':'categoria')+'.</p><div class="links">'+anchor(hub,'Ver '+(island?'todas as ilhas':'todos os géneros'),'btn s')+'</div>',{label,hub});
     }
@@ -124,7 +124,7 @@ function render(c, write, out) {
       ]};
       const nav=crumbs.slice(0,-1).map(g=>anchor(g.url,g.name,'chip')).join('');
       const heading=back?back.label:h1;
-      const eyebrow=back?(island?'Música por ilha':'Género musical'):'Diretório';
+      const eyebrow=back?(island?'Personalidades por ilha':'Género musical'):'Diretório';
       const other=island?anchor('/generos/','Explorar por género','chip'):anchor('/ilhas/','Explorar por ilha','chip');
       write(route.slice(1)+'index.html','<!doctype html>\n<!-- CS GAPPY: página de catálogo gerada -->\n<html lang="pt-PT"><head>\n<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'+
         meta({title:h1+' | CS GAPPY',description:desc,route,noindex:!index})+'\n'+json(schema)+
@@ -139,7 +139,7 @@ function render(c, write, out) {
 }
 
 function home(template,c) {
-  const body='<div class="links">'+anchor('/ilhas/','Artistas por ilha','btn s')+anchor('/generos/','Artistas por género','btn s')+'</div>'+
+  const body='<div class="links">'+anchor('/ilhas/','Personalidades por ilha','btn s')+anchor('/generos/','Artistas por género','btn s')+'</div>'+
     (c.real.length?'<details><summary>Lista de perfis</summary><div class="chips">'+c.real.map(a=>'<a class="chip" href="'+esc(profile(a))+'">'+esc(a.nome)+selo(a)+'</a>').join('')+'</div></details>':'');
   const start='<!-- SEO-DIRETORIO:inicio -->',end='<!-- SEO-DIRETORIO:fim -->';
   const i=template.indexOf(start),j=template.indexOf(end);

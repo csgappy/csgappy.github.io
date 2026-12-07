@@ -123,3 +123,5 @@ body{background-image:url(../img/paisley.svg);background-repeat:repeat}.perfil-a
 
 /* Selo global de titularidade */
 .verified-badge{display:inline-block;width:0.85em;height:0.85em;margin-inline-start:.3em;vertical-align:-.02em;background:url("/img/marca/verificado.svg") center/contain no-repeat;flex-shrink:0}.claim-status{color:#75b9f5;font-size:.9rem;margin:.5rem 0}.claim-link{margin:.5rem 0}
+
+.tools select,.birthday-controls select{max-width:100%;min-width:0}.chip img{vertical-align:middle}.tools [hidden]{display:none!important}

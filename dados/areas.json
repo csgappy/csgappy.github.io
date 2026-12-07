@@ -1,0 +1,832 @@
+[
+  {
+    "id": "musica",
+    "nome": "Música",
+    "cor": "#1689ff",
+    "selo": "/img/selos/musica.svg",
+    "especialidades": [
+      "Cantor",
+      "Banda",
+      "Rapper",
+      "DJ",
+      "Produtor musical",
+      "Compositor",
+      "Instrumentista",
+      "Maestro",
+      "Letrista",
+      "Vocalista",
+      "Beatmaker",
+      "Engenheiro de som",
+      "Arranjador",
+      "Pianista",
+      "Guitarrista",
+      "Baterista",
+      "Baixista",
+      "Coralista",
+      "Topliner",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Instrumentos",
+      "Editora",
+      "Discografia"
+    ],
+    "filtros": [
+      "Instrumentos"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "spotify",
+      "applemusic",
+      "soundcloud",
+      "bandcamp",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "cinema-e-audiovisual",
+    "nome": "Cinema e audiovisual",
+    "cor": "#7545ed",
+    "selo": "/img/selos/cinema-e-audiovisual.svg",
+    "especialidades": [
+      "Ator",
+      "Realizador",
+      "Argumentista",
+      "Produtor",
+      "Dobrador",
+      "Editor de vídeo",
+      "Documentarista",
+      "Diretor de fotografia",
+      "Montador",
+      "Animador",
+      "Sonoplasta",
+      "Guionista",
+      "Operador de câmara",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Filmografia",
+      "Formatos audiovisuais",
+      "Produtora"
+    ],
+    "filtros": [
+      "Formatos audiovisuais"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "comedia-e-humor",
+    "nome": "Comédia e humor",
+    "cor": "#e58b13",
+    "selo": "/img/selos/comedia-e-humor.svg",
+    "especialidades": [
+      "Comediante",
+      "Humorista",
+      "Imitador",
+      "Stand-up",
+      "Guionista de humor",
+      "Criador de sketches",
+      "Improvisador",
+      "Caricaturista",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Formato de humor",
+      "Espetáculos"
+    ],
+    "filtros": [
+      "Formato de humor"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "teatro",
+    "nome": "Teatro",
+    "cor": "#db315d",
+    "selo": "/img/selos/teatro.svg",
+    "especialidades": [
+      "Ator de teatro",
+      "Encenador",
+      "Dramaturgo",
+      "Cenógrafo",
+      "Figurinista",
+      "Técnico de luz",
+      "Produtor teatral",
+      "Marionetista",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Companhia",
+      "Repertório",
+      "Estilo teatral"
+    ],
+    "filtros": [
+      "Companhia",
+      "Estilo teatral"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "artes-plasticas-e-visuais",
+    "nome": "Artes plásticas e visuais",
+    "cor": "#13a45b",
+    "selo": "/img/selos/artes-plasticas-e-visuais.svg",
+    "especialidades": [
+      "Pintor",
+      "Escultor",
+      "Ilustrador",
+      "Artista digital",
+      "Muralista",
+      "Tatuador",
+      "Gravador",
+      "Ceramista",
+      "Artista conceptual",
+      "Artista de instalação",
+      "Artista de banda desenhada",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Técnicas",
+      "Exposições",
+      "Portefólio"
+    ],
+    "filtros": [
+      "Técnicas"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "fotografia",
+    "nome": "Fotografia",
+    "cor": "#3858c9",
+    "selo": "/img/selos/fotografia.svg",
+    "especialidades": [
+      "Fotógrafo",
+      "Fotojornalista",
+      "Artista fotográfico",
+      "Fotógrafo documental",
+      "Fotógrafo de natureza",
+      "Fotógrafo de retrato",
+      "Fotógrafo de eventos",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Especialização fotográfica",
+      "Exposições",
+      "Portefólio"
+    ],
+    "filtros": [
+      "Especialização fotográfica"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "literatura",
+    "nome": "Literatura",
+    "cor": "#a47a32",
+    "selo": "/img/selos/literatura.svg",
+    "especialidades": [
+      "Escritor",
+      "Poeta",
+      "Romancista",
+      "Cronista",
+      "Autor",
+      "Contista",
+      "Ensaísta",
+      "Tradutor literário",
+      "Dramaturgo",
+      "Editor literário",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Obras",
+      "Géneros literários",
+      "Editora"
+    ],
+    "filtros": [
+      "Géneros literários"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "danca",
+    "nome": "Dança",
+    "cor": "#c83bc5",
+    "selo": "/img/selos/danca.svg",
+    "especialidades": [
+      "Bailarino",
+      "Coreógrafo",
+      "Professor de dança",
+      "Dançarino",
+      "Intérprete",
+      "Diretor artístico",
+      "Professor de ballet",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Estilos de dança",
+      "Companhia",
+      "Espetáculos"
+    ],
+    "filtros": [
+      "Estilos de dança"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "comunicacao-e-media",
+    "nome": "Comunicação e Media",
+    "cor": "#089da9",
+    "selo": "/img/selos/comunicacao-e-media.svg",
+    "especialidades": [
+      "Apresentador",
+      "Locutor",
+      "Jornalista",
+      "Repórter",
+      "Comentador",
+      "Entrevistador",
+      "Radialista",
+      "Podcaster",
+      "Editor",
+      "Pivô",
+      "Comunicador",
+      "Correspondente",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Meio de comunicação",
+      "Programas",
+      "Temas"
+    ],
+    "filtros": [
+      "Meio de comunicação",
+      "Temas"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "desporto",
+    "nome": "Desporto",
+    "cor": "#80b51c",
+    "selo": "/img/selos/desporto.svg",
+    "especialidades": [
+      "Atleta",
+      "Futebolista",
+      "Treinador",
+      "Árbitro",
+      "Nadador",
+      "Ciclista",
+      "Corredor",
+      "Basquetebolista",
+      "Voleibolista",
+      "Andebolista",
+      "Surfista",
+      "Piloto",
+      "Ginasta",
+      "Dirigente desportivo",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Modalidade",
+      "Clube",
+      "Posição",
+      "Palmarés"
+    ],
+    "filtros": [
+      "Modalidade",
+      "Clube",
+      "Posição"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "criacao-de-conteudo-digital",
+    "nome": "Criação de conteúdo digital",
+    "cor": "#ff795e",
+    "selo": "/img/selos/criacao-de-conteudo-digital.svg",
+    "especialidades": [
+      "YouTuber",
+      "TikToker",
+      "Streamer",
+      "Influenciador",
+      "Blogger",
+      "Vlogger",
+      "Criador de gaming",
+      "Podcaster",
+      "Criador educativo",
+      "Criador de vídeos",
+      "Criador de animação",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Plataformas principais",
+      "Temas",
+      "Projetos"
+    ],
+    "filtros": [
+      "Plataformas principais",
+      "Temas"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "moda-e-beleza",
+    "nome": "Moda e beleza",
+    "cor": "#c989aa",
+    "selo": "/img/selos/moda-e-beleza.svg",
+    "especialidades": [
+      "Modelo",
+      "Estilista",
+      "Designer de moda",
+      "Maquilhador",
+      "Cabeleireiro",
+      "Barbeiro",
+      "Consultor de imagem",
+      "Fotógrafo de moda",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Especialização",
+      "Marcas",
+      "Portefólio"
+    ],
+    "filtros": [
+      "Especialização"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "gastronomia",
+    "nome": "Gastronomia",
+    "cor": "#a85c32",
+    "selo": "/img/selos/gastronomia.svg",
+    "especialidades": [
+      "Chef",
+      "Pasteleiro",
+      "Cozinheiro",
+      "Divulgador gastronómico",
+      "Padeiro",
+      "Sommelier",
+      "Chocolateiro",
+      "Autor gastronómico",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Especialização culinária",
+      "Restaurante",
+      "Projetos"
+    ],
+    "filtros": [
+      "Especialização culinária"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "ciencia-e-investigacao",
+    "nome": "Ciência e investigação",
+    "cor": "#b4c9f0",
+    "selo": "/img/selos/ciencia-e-investigacao.svg",
+    "especialidades": [
+      "Cientista",
+      "Investigador",
+      "Inventor",
+      "Divulgador científico",
+      "Biólogo",
+      "Físico",
+      "Químico",
+      "Matemático",
+      "Geólogo",
+      "Astrónomo",
+      "Investigador social",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Domínio científico",
+      "Instituição",
+      "Publicações"
+    ],
+    "filtros": [
+      "Domínio científico",
+      "Instituição"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "empreendedorismo",
+    "nome": "Empreendedorismo",
+    "cor": "#596b3a",
+    "selo": "/img/selos/empreendedorismo.svg",
+    "especialidades": [
+      "Empresário",
+      "Empreendedor",
+      "Fundador",
+      "Gestor",
+      "Cofundador",
+      "Empreendedor social",
+      "Investidor",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Setor",
+      "Empresa",
+      "Projetos"
+    ],
+    "filtros": [
+      "Setor"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "tecnologia-e-inovacao",
+    "nome": "Tecnologia e inovação",
+    "cor": "#007d75",
+    "selo": "/img/selos/tecnologia-e-inovacao.svg",
+    "especialidades": [
+      "Programador",
+      "Criador de videojogos",
+      "Engenheiro",
+      "Inovador",
+      "Engenheiro de software",
+      "Designer de videojogos",
+      "Especialista em robótica",
+      "Investigador tecnológico",
+      "Desenvolvedor web",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Domínio tecnológico",
+      "Organização",
+      "Projetos"
+    ],
+    "filtros": [
+      "Domínio tecnológico"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "arquitetura-e-design",
+    "nome": "Arquitetura e design",
+    "cor": "#9d8273",
+    "selo": "/img/selos/arquitetura-e-design.svg",
+    "especialidades": [
+      "Arquiteto",
+      "Designer gráfico",
+      "Designer de interiores",
+      "Designer de produto",
+      "Urbanista",
+      "Paisagista",
+      "Designer industrial",
+      "Designer UX/UI",
+      "Designer de comunicação",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Especialização",
+      "Atelier",
+      "Projetos"
+    ],
+    "filtros": [
+      "Especialização"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "tradicao-e-patrimonio",
+    "nome": "Tradição e património",
+    "cor": "#873c25",
+    "selo": "/img/selos/tradicao-e-patrimonio.svg",
+    "especialidades": [
+      "Artesão",
+      "Folclorista",
+      "Historiador",
+      "Divulgador cultural",
+      "Etnógrafo",
+      "Mestre artesão",
+      "Conservador",
+      "Museólogo",
+      "Investigador cultural",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Tradição ou técnica",
+      "Instituição",
+      "Projetos"
+    ],
+    "filtros": [
+      "Tradição ou técnica"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "educacao",
+    "nome": "Educação",
+    "cor": "#6865a1",
+    "selo": "/img/selos/educacao.svg",
+    "especialidades": [
+      "Professor",
+      "Educador",
+      "Académico",
+      "Divulgador educativo",
+      "Formador",
+      "Investigador em educação",
+      "Pedagogo",
+      "Professor universitário",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Área de ensino",
+      "Instituição",
+      "Projetos"
+    ],
+    "filtros": [
+      "Área de ensino"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "sociedade-e-causas-sociais",
+    "nome": "Sociedade e causas sociais",
+    "cor": "#eaa4c1",
+    "selo": "/img/selos/sociedade-e-causas-sociais.svg",
+    "especialidades": [
+      "Ativista",
+      "Humanitário",
+      "Voluntário",
+      "Mediador comunitário",
+      "Dirigente associativo",
+      "Promotor de inclusão",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Projetos públicos",
+      "Organização pública"
+    ],
+    "filtros": [],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "politica-e-servico-publico",
+    "nome": "Política e serviço público",
+    "cor": "#597d96",
+    "selo": "/img/selos/politica-e-servico-publico.svg",
+    "especialidades": [
+      "Político",
+      "Diplomata",
+      "Servidor público",
+      "Autarca",
+      "Deputado",
+      "Governante",
+      "Administrador público",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Cargo público",
+      "Instituição pública",
+      "Mandato"
+    ],
+    "filtros": [
+      "Cargo público",
+      "Instituição pública"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "entretenimento-e-espetaculos",
+    "nome": "Entretenimento e espetáculos",
+    "cor": "#a04fdc",
+    "selo": "/img/selos/entretenimento-e-espetaculos.svg",
+    "especialidades": [
+      "Mágico",
+      "Ilusionista",
+      "Artista circense",
+      "Animador",
+      "Apresentador de eventos",
+      "Animador cultural",
+      "Performer",
+      "Produtor de espetáculos",
+      "Ventríloquo",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Formato de espetáculo",
+      "Projetos",
+      "Companhia"
+    ],
+    "filtros": [
+      "Formato de espetáculo"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "natureza-e-ambiente",
+    "nome": "Natureza e ambiente",
+    "cor": "#386b30",
+    "selo": "/img/selos/natureza-e-ambiente.svg",
+    "especialidades": [
+      "Ambientalista",
+      "Naturalista",
+      "Explorador",
+      "Divulgador ambiental",
+      "Conservacionista",
+      "Guia de natureza",
+      "Ecólogo",
+      "Investigador ambiental",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Domínio ambiental",
+      "Projetos",
+      "Organização"
+    ],
+    "filtros": [
+      "Domínio ambiental"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  },
+  {
+    "id": "outras-atividades",
+    "nome": "Outras atividades",
+    "cor": "#69788e",
+    "selo": "/img/selos/outras-atividades.svg",
+    "especialidades": [
+      "Outra atividade",
+      "Profissional independente",
+      "Divulgador",
+      "Personalidade cultural",
+      "Outra especialidade"
+    ],
+    "campos": [
+      "Atividade",
+      "Projetos"
+    ],
+    "filtros": [
+      "Atividade"
+    ],
+    "plataformas": [
+      "website",
+      "instagram",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "x"
+    ]
+  }
+]

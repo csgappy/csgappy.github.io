@@ -23,6 +23,8 @@ x:'<path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2"/>'
 
 const ROOT=path.resolve(path.dirname(IN),'..');
 const src=JSON.parse(fs.readFileSync(IN,'utf8'));
+const areas=require('./dados/areas.json');
+for(const a of src.artistas){a.areaPrincipal=a.areaPrincipal||'musica';if(!areas.some(x=>x.id===a.areaPrincipal))throw Error('Área inválida: '+a.id);}
 const ids=new Set(),erros=[];
 
 for(const a of src.artistas){
@@ -103,7 +105,7 @@ function pagina(a){
   const summary=base || fallback;
   const d=summary.length>160 ? summary.slice(0,157).replace(/\s+\S*$/,'')+'…' : summary;
   const ld={
-    '@type':grupo?'MusicGroup':'Person',
+    '@type':grupo?(a.areaPrincipal==='musica'?'MusicGroup':'Organization'):'Person',
     '@id':url+'#artista',
     name:a.nome,
     url,
@@ -119,7 +121,10 @@ function pagina(a){
 
   const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(a.nascimento||'');
   const ida=idade(a.nascimento);
-  const rows=[];
+  const rows=[['Área principal',E(areas.find(x=>x.id===a.areaPrincipal).nome)]];
+  if(a.especialidades?.length)rows.push(['Especialidades',a.especialidades.map(E).join(', ')]);
+  if(a.areasSecundarias?.length)rows.push(['Áreas secundárias',a.areasSecundarias.map(id=>E(areas.find(x=>x.id===id)?.nome||id)).join(', ')]);
+  for(const k of areas.find(x=>x.id===a.areaPrincipal).campos)if(a.camposArea?.[k])rows.push([E(k),E(a.camposArea[k])]);
 
   if(a.tipo)
     rows.push(['Tipo de projeto',E(a.tipo)]);
@@ -195,7 +200,7 @@ ${a.foto?`<img src="${E(foto(a.foto))}" alt="Fotografia de ${E(a.nome)}">`:`<b>$
 
 ${rows.length?`
 <aside class="ficha">
-<h2>Ficha do artista</h2>
+<h2>Ficha da personalidade</h2>
 <dl>
 ${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}
 </dl>
@@ -209,7 +214,7 @@ ${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}
 <p class="kicker">${E(a.ilha||'Açores')}</p>
 
 <h1>${E(a.nome)}${selo(a)}</h1>
-${a.demo||a.situacao==='Falecido'||a.falecimento?'':a.verificado===true?'<p class="claim-status">Perfil reclamado pelo artista</p>':`<a class="btn s claim-link" href="${FORM_URL}?pagina=reclamar&amp;id=${encodeURIComponent(a.id)}">Reclamar este perfil</a>`}
+${a.demo||a.situacao==='Falecido'||a.falecimento?'':a.verificado===true?'<p class="claim-status">Perfil reclamado pelo titular</p>':`<a class="btn s claim-link" href="${FORM_URL}?pagina=reclamar&amp;id=${encodeURIComponent(a.id)}">Reclamar este perfil</a>`}
 
 ${a.situacao==='Falecido'?'<span class="tag">Em memória</span>':''}
 
@@ -218,7 +223,7 @@ ${a.demo?'<span class="tag demo">PERFIL DE DEMONSTRAÇÃO</span>':''}
 ${a.apresentacao?`<p class="lead2">${E(a.apresentacao)}</p>`:''}
 
 ${L.length?`
-<h2>Encontra o artista</h2>
+<h2>Ligações oficiais</h2>
 <div class="links">
 ${L.map(([k,v])=>`
 <a class="btn s plat" href="${E(v)}" target="_blank" rel="noopener">
@@ -272,7 +277,7 @@ ${catalogo.links(a)}
 
 <div class="perfil-acoes">
 <button class="btn s" id="partilhar">Partilhar perfil</button>
-<a class="btn s" href="../../#diretorio">Descobrir outros artistas</a>
+<a class="btn s" href="../../#diretorio">Descobrir outras personalidades</a>
 </div>
 
 </div>
@@ -282,7 +287,7 @@ ${catalogo.links(a)}
 <footer>
 <div class="wrap">
 <span>© CS GAPPY. Todos os direitos reservados.</span>
-<a href="../../adicionar-artista/">Candidatura de artista</a>
+<a href="../../adicionar-artista/">Candidatura ao diretório</a>
 <a href="../../#diretorio">Voltar ao diretório</a>
 </div>
 </footer>
@@ -320,6 +325,7 @@ src.artistas.forEach(a=>
 
 w('data/artistas.json',JSON.stringify({
 
+  areas,
   generos:[
     "Afrobeat / Afrobeats",
     "Alternativo",
@@ -369,6 +375,10 @@ w('data/artistas.json',JSON.stringify({
 
   artistas:src.artistas.map(a=>({
     id:a.id,
+    areaPrincipal:a.areaPrincipal,
+    areasSecundarias:a.areasSecundarias||[],
+    especialidades:a.especialidades||[],
+    camposArea:Object.fromEntries(areas.find(x=>x.id===a.areaPrincipal).campos.filter(k=>typeof a.camposArea?.[k]==='string').map(k=>[k,a.camposArea[k]])),
     nome:a.nome,
     tipo:a.tipo||'',
     ilha:a.ilha||'',

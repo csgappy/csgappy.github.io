@@ -25,8 +25,12 @@ async function page(){
     const data=await r.json();
     const publicos=data.artistas.filter(a=>a&&!a.demo&&typeof a.aniversario==='string'&&/^\d{2}-\d{2}$/.test(a.aniversario)&&
       Number(a.aniversario.slice(3))>=1&&Number(a.aniversario.slice(3))<=days[Number(a.aniversario.slice(0,2))-1]);
+    const island=document.getElementById('birthday-island'),area=document.getElementById('birthday-area');
+    island.replaceChildren(new Option('Todas as ilhas',''),...Array.from(new Set(publicos.map(a=>a.ilha).filter(Boolean))).map(x=>new Option(x,x)));
+    area.replaceChildren(new Option('Todas as áreas',''),...data.areas.map(x=>new Option(x.nome,x.id)));
+    island.onchange=area.onchange=render;
     function render(){
-      const found=publicos.filter(a=>(!m.value||a.aniversario.slice(0,2)===pad(m.value))&&(!d.value||a.aniversario.slice(3)===pad(d.value)))
+      const found=publicos.filter(a=>(!island.value||a.ilha===island.value)&&(!area.value||a.areaPrincipal===area.value||(a.areasSecundarias||[]).includes(area.value))&&(!m.value||a.aniversario.slice(0,2)===pad(m.value))&&(!d.value||a.aniversario.slice(3)===pad(d.value)))
         .sort((a,b)=>a.aniversario.localeCompare(b.aniversario)||a.nome.localeCompare(b.nome,'pt'));
       status.textContent=found.length?(found.length===1?'1 aniversário':found.length+' aniversários'):
         (m.value||d.value?'Nenhum aniversário encontrado com estes filtros.':'Ainda não há aniversários publicados.');
