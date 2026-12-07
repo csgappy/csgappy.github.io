@@ -4,7 +4,7 @@ const ILHAS=['Santa Maria','São Miguel','Terceira','Graciosa','São Jorge','Pic
 let D={generos:[],artistas:[]},base=[],gen='';
 function card(a,i){
   const img=a.foto?`<img src="${esc(a.foto)}" alt="Foto de ${esc(a.nome)}" loading="lazy">`:`<b>${esc([...a.nome][0])}</b>`;
-  return `<a class="card" style="--h:${190+i*37}" href="artistas/${encodeURIComponent(a.id)}/"><div class="ph"><span class="num">${String(i+1).padStart(2,'0')}</span>${a.ilha?`<span class="isl">${esc(a.ilha)}</span>`:''}${img}</div><div class="info"><h3>${esc(a.nome)}${CSG.selo(a)}</h3><span class="tag">${esc(D.areas.find(x=>x.id===a.areaPrincipal)?.nome||'Música')}</span>${a.generos.map(g=>`<span class="tag">${esc(g)}</span>`).join('')}${a.demo?'<span class="tag demo">DEMO</span>':''}<span class="go" aria-hidden="true">→</span></div></a>`;
+  return `<a class="card" style="--h:${190+i*37}" href="artistas/${encodeURIComponent(a.id)}/"><div class="ph"><span class="num">${String(i+1).padStart(2,'0')}</span>${a.ilha?`<span class="isl">${esc(a.ilha)}</span>`:''}${img}</div><div class="info"><h3>${esc(a.nome)}${CSG.selo(a)}</h3><span class="tag">${esc(D.areas.find(x=>x.id===a.areaPrincipal)?.nome||'Música')}</span>${a.demo?'<span class="tag demo">DEMO</span>':''}<span class="go" aria-hidden="true">→</span></div></a>`;
 }
 function render(){
   const r=filtrar(base,{q:$('#q').value,gen:$('#gen').value,area:$('#area').value,esp:$('#esp').value,ilha:$('#ilha').value,campos:Object.fromEntries([...$('#filtros-area').querySelectorAll('select')].map(x=>[x.dataset.campo,x.value]))});

@@ -130,3 +130,12 @@ body{background-image:url(../img/paisley.svg);background-repeat:repeat}.perfil-a
 
 /* Selo profissional: apenas no título da ficha individual. */
 #perfil h1 .area-badge{width:clamp(22px,.5em,36px);height:clamp(22px,.5em,36px);margin-inline-start:8px;vertical-align:middle;position:relative;top:-.045em}
+
+/* Cartões uniformes: destaque e diretório, sem alterar a ficha individual. */
+#destaque.grid,#lista.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));align-items:stretch}
+#destaque .card:first-child{grid-column:auto;grid-row:auto}
+#destaque .card,#lista .card{min-width:0}
+#destaque .card .ph,#lista .card .ph{flex:none;width:100%;aspect-ratio:1;min-height:0}
+#destaque .card .info,#lista .card .info{flex:1;min-width:0;padding-right:48px}
+#destaque .card h3,#lista .card h3{overflow-wrap:anywhere}
+@media(max-width:700px){#destaque.grid,#lista.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#destaque .card .info,#lista .card .info{padding-right:10px}#destaque .card .go,#lista .card .go{display:none}}
