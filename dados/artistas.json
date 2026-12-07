@@ -228,29 +228,31 @@
       "foto": "img/artistas/ryo-mindel.jpg"
     },
     {
-      "foto": "img/artistas/pauleta.jpg",
-      "tipo": "Artista a solo",
-      "ilha": "São Miguel",
-      "membros": [],
-      "nomeRegisto": "Pedro Miguel Carreiro Resendes",
-      "areaPrincipal": "desporto",
-      "nascimento": "1973-04-28",
-      "camposArea": {},
       "adicionado": "2026-12-07",
-      "anoFim": "2008",
-      "generos": [],
-      "nome": "Pauleta",
-      "situacao": "Retirado / Reformado",
-      "especialidades": [],
+      "areasSecundarias": [],
       "anoFormacao": "1994",
+      "foto": "img/artistas/pauleta.jpg",
+      "membros": [],
+      "situacao": "Retirado / Reformado",
+      "id": "pauleta",
+      "generos": [],
+      "nascimento": "1973-04-28",
       "outrasLigacoes": [
         "https://www.fundacaopauleta.com/",
         "https://www.zerozero.pt/person.php?id=417614"
       ],
+      "nomeRegisto": "Pedro Miguel Carreiro Resendes",
       "biografia": "Pedro Miguel Carreiro Resendes, conhecido internacionalmente como Pauleta, é um antigo futebolista português, nascido a 28 de abril de 1973, em Ponta Delgada, na ilha de São Miguel, Açores.\n\nConhecido como a «Águia dos Açores», destacou-se pela sua capacidade goleadora, inteligência dentro de campo e eficácia na finalização.\n\nAo longo da sua carreira profissional, representou clubes como o Estoril Praia, Salamanca, Deportivo da Corunha, Bordéus e Paris Saint-Germain, conquistando títulos e distinções individuais em Espanha e França.\n\nNo Paris Saint-Germain, tornou-se uma das figuras mais emblemáticas da história do clube, conquistando o reconhecimento e a admiração dos adeptos.\n\nRepresentou a seleção nacional portuguesa em 88 jogos, marcando 47 golos. Participou nos Campeonatos da Europa de 2000 e 2004 e nos Campeonatos do Mundo de 2002 e 2006.\n\nPauleta é considerado uma das maiores referências do futebol açoriano e um dos mais importantes embaixadores desportivos dos Açores.",
+      "ilha": "São Miguel",
+      "anoFim": "2008",
+      "nome": "Pauleta",
+      "especialidades": [],
+      "camposArea": {
+        "Modalidade": "Futebol de 11"
+      },
       "apresentacao": "Antigo futebolista internacional português, natural de São Miguel, Açores, reconhecido como um dos maiores goleadores da seleção portuguesa e uma figura histórica do Paris Saint-Germain.",
-      "id": "pauleta",
-      "areasSecundarias": [],
+      "areaPrincipal": "desporto",
+      "tipo": "Artista a solo",
       "links": {
         "instagram": "https://www.instagram.com/pedro.pauleta.9/"
       }
