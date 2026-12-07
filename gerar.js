@@ -138,7 +138,7 @@ function pagina(a){
         :grupo
           ?'Ano de formação'
           :(a.situacao&&a.situacao!=='Em atividade'||a.falecimento?'Ano de início de atividade':'Em atividade desde'),
-      E(a.anoFormacao)+(a.anoFim?'–'+E(a.anoFim):a.situacao==='Em atividade'?'–presente':'')
+      E(a.anoFormacao)+(a.anoFim?'–'+E(a.anoFim):'')
     ]);
 
   if(!grupo&&a.nomeRegisto)
