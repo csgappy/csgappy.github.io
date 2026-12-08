@@ -502,6 +502,34 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/striikxr.jpg"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "lbc",
+      "nome": "LBC",
+      "tipo": "Artista a solo",
+      "ilha": "São Miguel",
+      "generos": [
+        "Drill",
+        "Rap / Hip-Hop",
+        "Trap"
+      ],
+      "adicionado": "2026-12-08",
+      "apresentacao": "Rapper, São Miguel, Açores.",
+      "biografia": "",
+      "links": {
+        "youtube": "https://www.youtube.com/@lbc580",
+        "instagram": "https://www.instagram.com/lbc_b13/"
+      },
+      "anoFormacao": "2016",
+      "nomeRegisto": "Luis Branco",
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/lbc.jpg"
     }
   ]
 }
