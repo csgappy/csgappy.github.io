@@ -530,6 +530,35 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/lbc.jpg"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "shiny",
+      "nome": "SHINY",
+      "tipo": "Artista a solo",
+      "ilha": "Flores",
+      "generos": [
+        "Pop",
+        "R&B",
+        "Rap / Hip-Hop"
+      ],
+      "adicionado": "2026-12-08",
+      "apresentacao": "Artista Musical dos Açores",
+      "biografia": "",
+      "links": {
+        "youtube": "https://www.youtube.com/@SHINY24music",
+        "spotify": "https://open.spotify.com/artist/3PLznxCPat6iY9LWA8177i",
+        "applemusic": "https://music.apple.com/us/artist/shiny/1693090883",
+        "instagram": "https://www.instagram.com/shiny24rt/",
+        "tiktok": "https://www.tiktok.com/@shiny24rt"
+      },
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/shiny.jpg"
     }
   ]
 }
