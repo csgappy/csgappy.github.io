@@ -559,6 +559,34 @@
       "outrasLigacoes": [],
       "membros": [],
       "foto": "img/artistas/shiny.jpg"
+    },
+    {
+      "areaPrincipal": "musica",
+      "areasSecundarias": [],
+      "especialidades": [],
+      "camposArea": {},
+      "camposSecundarios": {},
+      "id": "holden",
+      "nome": "Holden",
+      "tipo": "Artista a solo",
+      "ilha": "Faial",
+      "generos": [
+        "Drill",
+        "Rap / Hip-Hop",
+        "Trap"
+      ],
+      "adicionado": "2026-12-08",
+      "apresentacao": "Artista Musical dos Açores",
+      "biografia": "",
+      "links": {
+        "youtube": "https://www.youtube.com/@holdenftbz",
+        "spotify": "https://open.spotify.com/artist/03AqS2MM1QpnjL1xOBgwmH",
+        "instagram": "https://www.instagram.com/hhoolden/",
+        "tiktok": "https://www.tiktok.com/@hhoolden"
+      },
+      "outrasLigacoes": [],
+      "membros": [],
+      "foto": "img/artistas/holden.jpg"
     }
   ]
 }
