@@ -401,6 +401,8 @@ const categorias=SEO.render(catalogo,w,OUT);
 const urls=[
   SITE+'/',
   SITE+'/aniversarios/',
+  SITE+'/jogos/',
+  SITE+'/jogos/flappy-gappy/',
   SITE+'/privacidade/',
   ...categorias,
   ...src.artistas
