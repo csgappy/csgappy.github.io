@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 
 // Uso: node gerar.js
 const fs=require('fs'),path=require('path'),{idade,dataValida,selo}=require('./js/util.js');
@@ -73,6 +74,8 @@ if(erros.length){
 const w=(p,c)=>{
   p=path.join(OUT,p);
   fs.mkdirSync(path.dirname(p),{recursive:true});
+  if (p.endsWith(".html")) c = c.replace(/<!doctype[^>]*>/i, m => m + "\n<!-- CS GAPPY | https://csgappy.github.io/ | Identifica\u00e7\u00e3o do projeto; direitos de terceiros preservados. -->").replace(/<head\b[^>]*>/i, m => m + "<meta name=\"author\" content=\"CS GAPPY\">");
+  if (p.endsWith(".xml")) c = c.replace(/<\?xml[^?]*\?>/, m => m + "\n<!-- CS GAPPY | https://csgappy.github.io/ | Identifica\u00e7\u00e3o do projeto; direitos de terceiros preservados. -->");
   fs.writeFileSync(p,c);
 };
 

@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');

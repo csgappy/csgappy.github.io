@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 const fs=require('node:fs');
 const decode=s=>s.replace(/&(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-f]+);/gi,x=>{const m={'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&apos;':"'"};if(m[x])return m[x];try{return String.fromCodePoint(x[2]==='x'?parseInt(x.slice(3,-1),16):Number(x.slice(2,-1)))}catch{return x}});
 function parse(xml){return [...xml.matchAll(/<entry\b[^>]*>([\s\S]*?)<\/entry>/g)].map(([,e])=>{const get=k=>e.match(new RegExp('<'+k+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+k+'>'))?.[1]||'';return {video:get('yt:videoId'),title:decode(get('title')),published:get('published')}}).filter(v=>/^[\w-]{11}$/.test(v.video)&&Number.isFinite(Date.parse(v.published))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published))[0]||null;}

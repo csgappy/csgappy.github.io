@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 
 Promise.all([
   fetch('data/novidades.json').then(r => r.json()),

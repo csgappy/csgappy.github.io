@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 'use strict';
 const fs = require('node:fs');
 const {selo}=require('./js/util.js');

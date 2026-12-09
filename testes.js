@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 // Uso: node testes.js  (sem dependências). Falha (código 1) se algo estiver errado.
 const A=require('assert'),fs=require('fs'),os=require('os'),path=require('path'),cp=require('child_process'),U=require('./js/util.js');
 const R=__dirname,rd=p=>fs.readFileSync(p,'utf8'),dados=JSON.parse(rd(R+'/dados/artistas.json'));

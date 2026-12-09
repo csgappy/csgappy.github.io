@@ -1,0 +1,1897 @@
+{
+  "projeto": "CS GAPPY",
+  "site": "https://csgappy.github.io/",
+  "nota": "Inventário de integração no projeto, não atribuição de autoria de recursos de terceiros. O inventário não inclui o seu próprio hash.",
+  "ficheiros": [
+    {
+      "ficheiro": ".github/workflows/gerar.yml",
+      "sha256": "ce424f2f98d246d3b7aa89ffc03586f412ed1787c6a57c6f5f4561713f645d81",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": ".github/workflows/testar-youtube.yml",
+      "sha256": "00c4d748116504bc0845d6d6aa7f1e82b7e82e710945b7a6bd42ad9c892f15c4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": ".gitignore",
+      "sha256": "25954499bcae6485a3cfa23176612d773fc82f188767c007f90b64906e4d91d5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": ".nojekyll",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "LEIA-ME-DESIGN.txt",
+      "sha256": "c78b3d5b81541b978b4b8147985172c903d1f308c94e7d060f0dc4b358921575",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "LEIA-ME-SEO.txt",
+      "sha256": "e829711f28a3cb4bec29c51c284db6a24baab716f004d028a9d71eba0d169b1b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "LICENSE",
+      "sha256": "35932298f2af2057cf5d67819e7810c9c486f29e1fecc6287643b684b525dcdc",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "README.md",
+      "sha256": "687bf1f2c6210a6b937da0ace3a34093f9ff280ef7ffbc7560ecb10979271461",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "adicionar-artista/config.js",
+      "sha256": "6c2a00dd74e070c1002bb4ba449d4178ab958d13add97a65db39c5ba2f654948",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "adicionar-artista/index.html",
+      "sha256": "234425f9dbab7ee1d54899000ee7e8962edc9d1712af3248f21f248993ade097",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "aniversarios/index.html",
+      "sha256": "fbe583824a38379f5cb4d8432ba875b91192f734d700691d4608c7034d8cfe98",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "artista.html",
+      "sha256": "0fe88d5ff71b012590af1f29a99aa882b32855569fa444e3b2a46c0e44820efd",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "artistas/artista-exemplo-1/index.html",
+      "sha256": "a7abcb9a315e3fdfc9e623967a6c1d7265b5c6fe58eecfe0c0e846350034d6cf",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "artistas/banda-exemplo/index.html",
+      "sha256": "0f0b8be94419b23b31bcfb258e0faf01f7309ff18cea9f1017c656578bd4311e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "artistas/cantora-exemplo/index.html",
+      "sha256": "ab07fe61db219fcf204aacd6574b4a5defee2c3a8c159d022cc49b9efd4b9506",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "artistas/cs-gappy/index.html",
+      "sha256": "070b3758678b76619bc0d448ebd7405d8ad3f47c8979cfb28f441715603d0d63",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "artistas/dj-exemplo/index.html",
+      "sha256": "6f43baff9fb4a47f44d830e674742428d9d63d0822e4312326c45216a5093019",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "artistas/pedrem/index.html",
+      "sha256": "8f9cae6a87d690a4229f2585aa6fa5bb9cb1963a343610148c361d14a0009d96",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "css/analytics.css",
+      "sha256": "cfba909df3725b21834ec855cdd6e7d76b4679d9b060b0a925d73d7d10d47c24",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "css/style.css",
+      "sha256": "6273d77a3ca300d35c842efbd91090006b81fcf7a790784c0a6fc590de83a0a4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "dados/areas.json",
+      "sha256": "437f13fee89ee263cb91d894ea65cf1878ad5d69c14a308cf8a2a88ad0554119",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "dados/artistas.json",
+      "sha256": "d21f0f7a3c2ef0562e17144c1bf66e12ccdbcb0f0b107082ae939bb067c59146",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "data/artistas.json",
+      "sha256": "56de0e97eeed0e9383d7bc4650f07e142db8e158d43f788c2b3e1581cc4bef7f",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "data/novidades.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "favicon.svg",
+      "sha256": "39513fa84b700983908883a9a45654e0b5200c2bae545a9a53b5558c8155882b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/afrobeat-afrobeats/index.html",
+      "sha256": "5b9693c18f6ba9efb745382e1116335972f475e6f2d21732c456eafc444d7bc5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/alternativo/index.html",
+      "sha256": "4731fdec669fa3e2ee485337896f9c2881ff0d25b96654c5c0074c75a7e68b8e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/blues/index.html",
+      "sha256": "de79bfaeb319a7cca5329ff31bbfe36135a04d71a83fa86e5d3ac9eb42fbc275",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/bossa-nova/index.html",
+      "sha256": "235132abda7fa7b08a6936bd2a9c9eaf95679bb7a23da220cbe574a38a94315b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/classica/index.html",
+      "sha256": "0d42cee514d8fd557c776012ba5983b7272d8d8ddb6649c1f16b482477164a7b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/country/index.html",
+      "sha256": "c46ee620680926af3a4fc8c8a8192f292b5d7b190cf3d80a5786790ed5ffc2e5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/dance/index.html",
+      "sha256": "7569b0b40d96840a1f6604e8c94e8d45d8808ad7e9dc46bbb917ba7f5b243347",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/dancehall/index.html",
+      "sha256": "5b5e4e7b351a5626b6309ac488a347d64c733124ba940f368c89d75be03e38fb",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/disco/index.html",
+      "sha256": "249cbbaa8a967a2cdf379cdd1d1b58e2dd2a3bd7ea87eab1b2bf645b41abb2a8",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/drill/index.html",
+      "sha256": "c0556bfb232e694ae108ab82c55ece6536a308771f698aac15c50be6bd77e72e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/drum-and-bass/index.html",
+      "sha256": "5809fa9c461ddaee644396b16961c5b70effe8376249864634162b65f50d276d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/dubstep/index.html",
+      "sha256": "b59f08cd78a45aa80caedd490c270ef37a71ceef23695c0b42744fbd835f173e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/eletronica/index.html",
+      "sha256": "a79008660147b6cf84905254c111a4b6d8f63b45285b8df8e1052826a4e8ba36",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/experimental/index.html",
+      "sha256": "50c8c9cce2a09518204ad783e51d582821d0969be0768200fd93c047f4949088",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/fado/index.html",
+      "sha256": "2a5837ae0771be8ccd9d8589a07ed03dc1b9fd2329be8810ad771b17444d2c9a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/folk/index.html",
+      "sha256": "5b8f90ab7003e8c24bf27c944d5f7b5d63d316d565dc4bf6ab322adcd98be5dd",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/funk-brasileiro/index.html",
+      "sha256": "05d1bd66eaf77f5cc16d65d33aa58ffa13072b11b6729c66da9671662fba84b7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/funk/index.html",
+      "sha256": "eb663283f256a8cdac49cceda54fecb815001c8afc4010a2e74d6aa411c96c2d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/gospel/index.html",
+      "sha256": "ed43f446980bd80ca0e711888503af8c33d1548f3c42bc640627a83b73b34856",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/house/index.html",
+      "sha256": "03dbd0c464145651d91ace0f3d234af11561587e9a8e133994990a76f770adff",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/index.html",
+      "sha256": "a4b8371c9a65a68b5c09b4ac59e50c1c93a007013eb5891d0fbbf4b79e412fe9",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/indie/index.html",
+      "sha256": "7a3d461c33f6775edbe3a2eab44ad3b2bafe8eef0d1a0eb19dfd6aef63ce8a4b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/instrumental/index.html",
+      "sha256": "9b190b271e871256823545fe5d1878ce90b3b36c31b2df37c0d554aa61a2f568",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/jazz/index.html",
+      "sha256": "0bdc53a6c95924c994b05223b0d5936dd13b9a9bb2b64e5397c17053b34ceed3",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/kizomba/index.html",
+      "sha256": "485b94cc8479b3000e36aeaaedcd798710d7f7e1dd0a640c3e51b8d1eb673cfd",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/lo-fi/index.html",
+      "sha256": "c4ea6b6b57ae77c52f696fa4c73bf296169ef0ac8b296ed095dbc4e4caaa198a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/metal/index.html",
+      "sha256": "9b8b681385d5d7654848fd7af06edaca7a05416bccb59ccbaac41459c27c2d98",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/musica-ambiente/index.html",
+      "sha256": "cc3b3ac6bf000d28096b624e254b8367e7377cf8f3437a0384b799f574972ff3",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/musica-popular-portuguesa/index.html",
+      "sha256": "f6b6f4f150b68640fcd29a0e5830697f54cd8a001fed5cd5b5207a5987c44e50",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/musica-regional-acoriana/index.html",
+      "sha256": "68c7067e06f9d25b56b3a4253b4c4836b3d78793aeae234ac98b35c47e1a35fb",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/musica-tradicional/index.html",
+      "sha256": "43b96b924f66c84372fa2a5b6c8717e4081da1e5bd27db2f1656d73ce4a9bdb0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/outros/index.html",
+      "sha256": "7fe44581ad2d7dccfbf4c864a81d5c61982560c3959423d0cdf5c6474a56d6ff",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/pop/index.html",
+      "sha256": "03083b333c17bb1237da4d2bec5f27e46497df83a779ae3222562cd41cb26d27",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/punk/index.html",
+      "sha256": "8776cd570396246c32551b5d10874ee0524f25fd1fd78a2fe43d6eb9193c79aa",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/r-b/index.html",
+      "sha256": "8017bbb1801dff0d9dacf9e8b670cc63ba3d4ca75206cdbf28831a3dae00a98e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/rap-hip-hop/index.html",
+      "sha256": "247d21342b299b784a24312735650dd667d1d9581ff664ab62845c6a84c1e763",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/reggae/index.html",
+      "sha256": "7dbf3ffc009e756645934d88bed42bf0e805d298bb3663b22f67b6888b00046e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/reggaeton/index.html",
+      "sha256": "84a8d02a8d4f2eb44ae5e91d7615dc0e760a183b7c7916fc418fc7d372f0b2e7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/rock/index.html",
+      "sha256": "0445d4e3fea07683ebc0b10f295f72e1ffc67cc1f8da88b12327b7aaaf7386b4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/soul/index.html",
+      "sha256": "9f1fab7729c359768f02bfba09ae598c2fdf6a5c4c6314162927d127aa766e71",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/techno/index.html",
+      "sha256": "3a1b198c20749e51e601b66ea69b486c86ef3b78007f7b0957f631a0f0dce0e2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/trance/index.html",
+      "sha256": "90d4762ccf8140a0de4dfdcc6768b0dde46909bc08f868ba969af22a45cb2daa",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/trap/index.html",
+      "sha256": "7f67046735a65173d176a811279bdd7a3e1a8e4112d708e7609d572a46d324d0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/world-music/index.html",
+      "sha256": "b686ab1e323e79c7a5a79a4f0f30c014d4755b625db6838364c748a9b1221faa",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "generos/zouk/index.html",
+      "sha256": "9d70f351bf766279d1bdb199d2f113f6cf2d127cd95fa3daa19658dab925ca24",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "gerar.js",
+      "sha256": "a3a704df239bd4cd37a67401814c6f5dfa8db5e5f456305766bf8135fe056eb7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "gestao/gestao.css",
+      "sha256": "c60db9457ca9b7f8187b3c86433ad6aa753a94a79de394e02b02af4e7a12605b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "gestao/index.html",
+      "sha256": "f0319fa8a2e9483828b97ad91a9effd7ba2474063a30523a52fdab4769151f2d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "gestao/login.js",
+      "sha256": "c60db9457ca9b7f8187b3c86433ad6aa753a94a79de394e02b02af4e7a12605b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "google881f308692600ead.html",
+      "sha256": "53a7c3beb20ddc717469e6c8d9f3d37da421a868fc2fb0df209e69622187e1a3",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "ilhas/corvo/index.html",
+      "sha256": "a115630848d0a86b218107e4f81ad10e1d126d1f2d64707ed4fd6787ea36a552",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/faial/index.html",
+      "sha256": "ef26b2843c4d280669a3aa6158a7603ead068d9bd724846f69afddc2438a13bf",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/flores/index.html",
+      "sha256": "b96dd65ff65232f610614c06108aebe652a3e9faefefcb4517abe5d5ac6049ff",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/graciosa/index.html",
+      "sha256": "dc717ce41accb7bff57d6356ee80cd71b79a654eef9f3d4c021f8a140f4cdc86",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/index.html",
+      "sha256": "254ea1b9a5d24f9cdf85c6136a604b9147e3f8db0f39d805801bf464c23d4829",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/pico/index.html",
+      "sha256": "0a64d8072c88ab15fa441e210d9981a9c967fabe49f20feadf9a5664452ce2a7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/santa-maria/index.html",
+      "sha256": "999175072798126cf2c7d633e9e522748a5863c51a73c3944ea5ba8db0b98317",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/sao-jorge/index.html",
+      "sha256": "440c3897537aceefbf1bde425295b0450028ad0ea17abf9571e2f1da96b42892",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/sao-miguel/index.html",
+      "sha256": "02fd3c3ed373fe4f75fc2623025cc84317cddca4538417bc4903b1b962c8036d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "ilhas/terceira/index.html",
+      "sha256": "3dbf488b2cbb5daf83dd4e186a3c8255c37ab09998f6ec61d27e043900c72e97",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/artistas/botaaco.jpg",
+      "sha256": "3a59662a6f164ae9a9acc6f3211d8e9fd47c65bb7ccb8b7edc8195031443e2d1",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/cs-gappy.jpg",
+      "sha256": "c8630f267949bcf2e7efac4e59956e8640a073ae4fda02bc24d3c0e050f0eee5",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/espama-trincana.png",
+      "sha256": "2e256fff1fc14afa8f3b1f88cb9c929739b911daffbcfc05cb34f80c6a79f2f0",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/flavio-lagarto-ferreira.jpg",
+      "sha256": "79529206b3d65ca0723120ff3538902c21e2f584d473a8cfa3d6c390e7bbf54a",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/helfimed.png",
+      "sha256": "dd1549c3ce32b91654d62bfbc7eb3e7de46b1ab34622b970fe8ac00e623e28e0",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/holden.jpg",
+      "sha256": "50b86c2ab43fe2539cd2e981f95bdecbc2f26f79a19d28682ccd704c372404d2",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/lbc.jpg",
+      "sha256": "c916062354c2348afe4757aa19885f39515f7b0a2ef1c6df2107f32c800f9955",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/mane-natural.jpg",
+      "sha256": "3457a61cbecafd95d5510ed40b8eee5645d265a7ae273d755ea2c5fe7f1d3c94",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/marrafa-ao-lado.jpg",
+      "sha256": "7cc23280700cf461bbf7f9c361ab47e72c7b77289a765ad003501cccd21189b5",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/nuno-bettencourt.jpg",
+      "sha256": "28a737e8262f41c68bf80690a17c9b20cb100d004c6e9aedcc464737fac4ac17",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/pauleta.jpg",
+      "sha256": "25fd7946778f2378fbbaa4b85e7db68dcdbe76facc04778ee52a4eb78b5d84bd",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/pedrem.jpg",
+      "sha256": "d9495757a6b7da43fae1d1e05d64fecba4cadd5a764fbd20cd2532c5c98069f6",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/ryo-mindel.jpg",
+      "sha256": "9130e4093a4b82d17e6025ca51e299c3376094a315d7a34d6338b5c884775c29",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/sandro-g.jpg",
+      "sha256": "064affecda5c5f65018d8719665916615dd7e82344d7589c676df9973b814b2e",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/sandro-g2.jpg",
+      "sha256": "168875970034245a2afbc7a66a52632a2f35902d3350d5b74df09967827db163",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/shiny.jpg",
+      "sha256": "21b603abb0ba6145e0774977b8e05ff17a9ddf2bd2fe9e9e6ae5ce4884556d19",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/artistas/striikxr.jpg",
+      "sha256": "8ec93cd896e1dd94c230682a28e89c3670159e6033dba471abe137c88706d097",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/favicon.ico",
+      "sha256": "e371e2fa5c2a5357312bf6b41179555fbe03341db737124f371900ca725e619e",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/favicon.png",
+      "sha256": "31a3816db7f34d843ed8134f0a93358709f182d6cf0ce768fb580224df97857d",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/logo-menu.webp",
+      "sha256": "7a46cc9d558e3b089e82b834d6eaf59d52f1ff4124288a3fc230819066e6cc73",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/logo-principal.webp",
+      "sha256": "3fae79b2a4424bdab9ed63c03c717f2eec161c7ede71240cf39d6390448664ce",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/partilha.jpg",
+      "sha256": "c2f32d90ee499c4dc0a45aa080f9847ef698eeb791624d49dfe9ea9f36c86229",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/personagem.png",
+      "sha256": "364493a6469fb04e962361c488ccc0137a97a2c799ef089258ac693fa63fa464",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/personagem.webp",
+      "sha256": "97cd0c77dd531cd692abaf263ed2fde056ecc74d9a5393dfcc34f9b2945c5154",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "img/marca/verificado.svg",
+      "sha256": "d3c05079f21856de5b891618402da9da707c6a17f7384ab7eaf9e07fe7c8d52f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/paisley.svg",
+      "sha256": "1b9aebcb6cbd4dc9ba9412b63b87e8a2a7fcd5a8fda4a6c79710c940e8d2599c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/arquitetura-e-design.svg",
+      "sha256": "cc8cc879f1861a07606d9325d95887d9df527384a17539fd1f5ca83b808badd8",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/artes-plasticas-e-visuais.svg",
+      "sha256": "1e87f8e5f08ad16f82937e311fe15eb221fc098e512bbdaf736230ba1681cff2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/ciencia-e-investigacao.svg",
+      "sha256": "e49e2dccc8023ad168578e76cb09af3c05f7c1753a4fb5fb0e3716e6aca4bfd7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/cinema-e-audiovisual.svg",
+      "sha256": "e9914910f3b23320c9791aeafbf447af0db8519c05a1de18376ba20238ab5a4d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/comedia-e-humor.svg",
+      "sha256": "389b02ec70df1f4faf527718a9938c6782440cb9fa0f7e3615694ed0e6c9b5c2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/comunicacao-e-media.svg",
+      "sha256": "7c19ed3932d51c86748c4edc03b00cd33589394cf45c7970878c2dd3e2f6ea68",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/criacao-de-conteudo-digital.svg",
+      "sha256": "57d1bcd4b4d976e6fb875aa47810552d70f6a19b578a95519762606b57b7dd83",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/danca.svg",
+      "sha256": "0385f9c27ecf62f360403a828d9e0ff2ec9e669f1adf65b1f1af51a2899a30d7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/desporto.svg",
+      "sha256": "7e9f74d6c760ec20fcdf54ead1c6c7ad02c010e30b01d47cb977e9447e0b3401",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/educacao.svg",
+      "sha256": "5ce69f0ff188e70fc1b675df11715266747589cac9f9c5d0fac9b28fedb5b350",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/empreendedorismo.svg",
+      "sha256": "e14f552be082cc77f8a9249244354b42b922e5f7ab30fd696ee85193ca31369a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/entretenimento-e-espetaculos.svg",
+      "sha256": "d161eea95a58b94419b1bfaae7e625df5534a91d361e21648f87779ebb203fb0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/fotografia.svg",
+      "sha256": "f900397deb177392758dfc0592b0a4d812e205266fa417e54e243f8e6a52e38b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/gastronomia.svg",
+      "sha256": "fc5541031aea1792f1b3d719a1b51d3196373375f55c2e6f58d401a2e9541f3d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/literatura.svg",
+      "sha256": "74f090ebc38ed784482e8c46d638aeff07d0c749018480e38afae98c101c1cc1",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/moda-e-beleza.svg",
+      "sha256": "f4f977906a5bda676b69b12e8dcefbed13ee1a8fe735c91198fd16428c7c8708",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/musica.svg",
+      "sha256": "5a6ad8272d477a6fa5224bfe1da9780c65b7a6ffd7e7b02807080b36a140b089",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/natureza-e-ambiente.svg",
+      "sha256": "eee032c9a8da3650350d0bd32026ed226e0396590bd15cb22178efcd74b840f5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/outras-atividades.svg",
+      "sha256": "ebb03b92e5a349e8dfcbc57cea3d31c514d0e55b47ffa435af8422e8c454caeb",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/politica-e-servico-publico.svg",
+      "sha256": "3e7317117c08249ee3097d81f1e75d8d1b5c259c89e519a7f042a79bc10db0c9",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/sociedade-e-causas-sociais.svg",
+      "sha256": "8e40668f99337fcc9d84302904f5665883de3e58b3b68c31615a73b97760ec22",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/teatro.svg",
+      "sha256": "f9c504bdc5ec8dd4a289352815ae6d8da7006c0830475899825abf59e4638c61",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/tecnologia-e-inovacao.svg",
+      "sha256": "5c4727b88413e297019e7036dd81e4bf3bb7abf3a4b1c690cf9c81c3ebaeae70",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "img/selos/tradicao-e-patrimonio.svg",
+      "sha256": "7cc0957406d06aa4310a74c297ad7bd2514cc81bce3ff7a7d8f5c4745682cb9f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "index.html",
+      "sha256": "62f0e940c2bdd608017a8924528d6be062402725e07663ee3b9d9094b722946a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "indexnow.js",
+      "sha256": "a249c51ad502e6ad1bac498c3179120ad83cbda1f87332195de10a30edb790c0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/flappy-gappy/cabeca.webp",
+      "sha256": "1e4c73c15721d26b0c1baa0b8f84fd7750e69798f4f20f6b109b45c8422d12c1",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "jogos/flappy-gappy/capa.webp",
+      "sha256": "64f826bf3afbcdb11c754bc4ead13ef69703e270b48ce896f9baffc81d9405ca",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "jogos/flappy-gappy/config.js",
+      "sha256": "1377ed22cb3be877dc1945ec11723de9fbf43e44a018e916cf2383061a4fac8c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/flappy-gappy/game.js",
+      "sha256": "87b4cae74ec4f917295f51dd35e9edf581eb4d67d5b340b4f719a6348fd346e6",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/flappy-gappy/index.html",
+      "sha256": "52ad4844b68e9958cf438eeca725c63e24f023f36d98737958bb136e75c03ca9",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-flags/capa.svg",
+      "sha256": "a5b66cd1436aa0c3e0b38a7c5d17c04660c34a921ba130155746371799f66480",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-flags/config.js",
+      "sha256": "1377ed22cb3be877dc1945ec11723de9fbf43e44a018e916cf2383061a4fac8c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-flags/countries.js",
+      "sha256": "862806c875de12a9de9034f9cde2f615ff2c7834ce45d9afad11b29a67a520ba",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-flags/flags.css",
+      "sha256": "b8636beb1e2e17684aba672a021e28c00262f18e10197c3d42bbabc27fae8499",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-flags/game.js",
+      "sha256": "780ad60e6e108b8eb87f9f1e5d6dc46cb449cfc9d90d33c257fb65c658a11d28",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-flags/index.html",
+      "sha256": "947e509a1467845e60c588442a462d8a9716d861b82007f0fc9434a05c95e4df",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/FONTE.txt",
+      "sha256": "878f82be0db2dd5a68ca48920a3dd6ad9b498feefc366207a8f0bba45b2ab3c7",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/REVISAO.tsv",
+      "sha256": "dfb9bee87b74922e4bbba33c283d93cbb4a9bdc36e0cd1cb21737ecbffde9d25",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/capa.svg",
+      "sha256": "ef3e4413d960e7961e819532f81d38c42a64846c7ae734ee67ee75661e052b5c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/config.js",
+      "sha256": "1377ed22cb3be877dc1945ec11723de9fbf43e44a018e916cf2383061a4fac8c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/countries.js",
+      "sha256": "96f2d213ed7fcde0f0d8914bf5e5379080fcfdc84fb2b119645e6746628e582f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/flags.css",
+      "sha256": "52cfcfa0101ebca3467cd30a2eeb187fb76beb31b92b48128f8f421c90f8cb23",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/game.js",
+      "sha256": "c14a08ffbfd7cc5042d370cb10f85dfdd721d854f67001fbe03f96e5aeb1e499",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/index.html",
+      "sha256": "458f614a703ec2cf6eeceea84f94fca75d914ab5920a7a4ede19332e9e5791ff",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ad.svg",
+      "sha256": "26452a8b8520a9b252ca33cdde7dadfce211e056d927e4b660598e3dfc521968",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ae.svg",
+      "sha256": "5b3b425a507665de5f6f2979eb5b378f5c87b9649849400c015c76923f891c13",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/af.svg",
+      "sha256": "4dae1da7fe31d3f552b69150f5c18b872cc6c16ae43c29223a83af1ea69e46bf",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ag.svg",
+      "sha256": "79ce59de4be92a5b1b01f787140b696e4a0161b5dc487ea0cc757191ea5075f1",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/al.svg",
+      "sha256": "9aec448a493096c8ee1ca97322438134c64c127ddf0f5684f1b7c3ec267df7c1",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/am.svg",
+      "sha256": "1f79c0c8f10e557b3d74d04b8b7dc753195765b7aa9ab32b42f9741b9d62e227",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ao.svg",
+      "sha256": "7b94fd73669134a87b343bd628da7d00dd1a622d31c281c71be5a0018c2d5085",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ar.svg",
+      "sha256": "e8da4890a6505436cceca6c38ec28f3d09b63b6ce00f399ebce1b89b0c9a191d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/at.svg",
+      "sha256": "324ea9f6753494457c15224d0cfa2653472e642db1f1875f745a1b60d68d000a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/au.svg",
+      "sha256": "7163526c6b38c18c4b122ca86e0e88684a8cd9a144361c1366127a8c6cb49edf",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/az.svg",
+      "sha256": "da0c4ba457a6f694d6d800e09a9a878e97f6453f05f23c7cd770e5d34b353648",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ba.svg",
+      "sha256": "49d20264c6aead3010ccaf37466b6a09f2012e113af961c3849fbcd5d7882c77",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bb.svg",
+      "sha256": "aa7a4870d769d1edb5aead1182046c3abbce3a4860fdad3726e0cf141fa8bde2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bd.svg",
+      "sha256": "46a2c27f23a0e13a625cc48cf697b294d42cdcf6eb9c87cc61c2010cbb0d7c55",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/be.svg",
+      "sha256": "be7d6dd1194ff713abafc3e91bf953e16d9f27e129a0feff45f3fb858ff22773",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bf.svg",
+      "sha256": "0182acdecb4c08bc32483c042746dfcfaf8f036de03e47c608c68162c789a1fa",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bg.svg",
+      "sha256": "34f575951ee40c20a15eff07912a084e04f5cf8a0f73430b65e36f8995e8b70c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bh.svg",
+      "sha256": "f2cc868c778954e8ffffe427b1ae349948fbab987b08c1b309b160f5687dfdf7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bi.svg",
+      "sha256": "0ef04e21ca6eccfa8cfbb1196f55fddec9c5f8d0a252eda4012c7184712ce370",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bj.svg",
+      "sha256": "b3ac304ab34f300209b53a3e1741ecebd540c39826e2cd11295547ac991a750f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bn.svg",
+      "sha256": "de1d4c5e4add3ba06f2dad1fa73a49f1745d26176bda809933156d7624d10487",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bo.svg",
+      "sha256": "5a83d7b27abaa5ea6326fe9e665baf6cb4026e4cb8a1ca1047bad906b88de6d4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/br.svg",
+      "sha256": "48d6d9aaf1bebfaa66f870d395bbd412a942c79c7cde0b9506189e50fb34535b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bs.svg",
+      "sha256": "14f11317706ee196de86d1bdb96522ae890be3c5ac5392db773e187c3dc77443",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bt.svg",
+      "sha256": "ca5686af10d7d5cf77eacc2825acfb53a00a2fa3a24606b9d01f8f4fda12e6fe",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bw.svg",
+      "sha256": "f0933fd3d6fb151f933942da30a7e58609dfa4a5b3f0c692ac01892d0ad93183",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/by.svg",
+      "sha256": "2c63c237f568a75f8a110dbaf261e81c8c23cbd38995854156d1a8177a96de5b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/bz.svg",
+      "sha256": "18d77a7d3177c2cea5e864f3113a79baf9ba3f90c58b53de8f306a031f1f1bb6",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ca.svg",
+      "sha256": "f1caffe88019326a741d58ff56ddca66235677de9aea98201ff440472785a0de",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cd.svg",
+      "sha256": "e2afc5db96a2e3171183dd2639fa3dbdac91014a36552536ed83dbe433f64cd4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cf.svg",
+      "sha256": "4826c059861f10bc8b9c0826155ee0c024196284a0b8f9027a6d203b8daa687f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cg.svg",
+      "sha256": "fe1dc1fc17e58f238e13ed919cbce8293c5c410503a3e8668cbb1836564d421d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ch.svg",
+      "sha256": "7df0095554885f4f0b07b17779cc977749870d25adf836a28efe7e3ea4aef244",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ci.svg",
+      "sha256": "8206797d5af809f528deaede46396671e0f77405ac31e14950c35946ab0645b8",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cl.svg",
+      "sha256": "f2762bdaf566ba1509387f6561b3fde95a15a478df420a261c80cf470fc7eb2f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cm.svg",
+      "sha256": "32320b126eeb6ab1fc96700e1fe41a1b954b5266519e55f26aec3590470c48e4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cn.svg",
+      "sha256": "e78d6905465df84c6e62db332ef9f2e11240ddec08d5faa523614674816b6244",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/co.svg",
+      "sha256": "473ca3dc3fdadf2266cc6223f36a4ab8814884e8ecc78a5f8ef06423642a387d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cr.svg",
+      "sha256": "057f9f10420aca532982d31ba5f5cf4248c54558388e20ace9e832a049214ef4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cu.svg",
+      "sha256": "9204bd11cbe365bbc45ade93d3633e07c211cd7efd738fd2a0c8d3d0a22fc623",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cv.svg",
+      "sha256": "e08797fae8fa799fc4ac30551ab6b1bae2edac7b7c3912f67a18f72553928c14",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cy.svg",
+      "sha256": "ca6305fc9f084c8b179c10c4323015d92a9265182e950d4a18f0a1ce5789e798",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/cz.svg",
+      "sha256": "fe491857e39827970a7d22607f50b3159638a7ed0baa8503a732681afb3ba6c8",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/de.svg",
+      "sha256": "b5f809de2410bcece709f687ef78f6941a97677684b75c9d183cf306b0d08407",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/dj.svg",
+      "sha256": "8ffeb682917c667034272e6fa5a27ab7872d91d580802e087ce293d203a1d29d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/dk.svg",
+      "sha256": "f27a6c46f44f7283fd056ca30790cc5fc06799bda43d544169c1244aebee978a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/dm.svg",
+      "sha256": "ca2baad44a4dcf7c1fa9a87b363137236ab5763c921417815ab72b52f90692fc",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/do.svg",
+      "sha256": "afef3ebb6de53465fa76c353d41bd0088803c0add0ff21b71a0aa8e52c4555ba",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/dz.svg",
+      "sha256": "45f0e3bca66142a060718c9c36d8d6f05e68c9183c7259713af3c7a2e9c9b736",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ec.svg",
+      "sha256": "80aa5a809b9be36908b394da50201c5a46f44d852556485ee761e7be9b2f70e2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ee.svg",
+      "sha256": "776d038905533e1132c10250b1b6f9c2eeacb07eb8ee794dd8c6dc3bc6814e5e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/eg.svg",
+      "sha256": "43fde432dec7f5dac7bdd3be62610b91392f0df2e9a229d9c3e9485c65e38154",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/er.svg",
+      "sha256": "e879fe5f3a63ad7b076f8a86d063cca68ed1a505db487e7c67d500db485cc614",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/es.svg",
+      "sha256": "c181e482b528345669983b57ad9f28b30619b4d15cc107d1556c061a77186b8e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/et.svg",
+      "sha256": "d577c4aab40bc43564580a435f1c8bd1d26042557c258e388b1d134c96704aa4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/fi.svg",
+      "sha256": "f47f914e79c2e238e2df7161f91b3bb91d543cd505cfa5cee1f338a4efa090ea",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/fj.svg",
+      "sha256": "3c96195a05064f65b39228af3cea6b246792b53024abf986c6cdb2690b19cce5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/fm.svg",
+      "sha256": "3e4bf5a9608a53d5e786a751f04b873a08b1c2b8c6f2b7d3852406af6e7ed6f2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/fr.svg",
+      "sha256": "5593d3298ef4b209e2240014bbb89a510e3894016fd4b82cfc535a98b522f8af",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ga.svg",
+      "sha256": "54ff33f5497674127dc709fb33350100f5a45b6ba26f5880e4dedd43f0b2255f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gb.svg",
+      "sha256": "67f9f2eaa7b38f6a8fde1aa47a3ae97d6f3a8ac2f274f5c94de22a212bc62d41",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gd.svg",
+      "sha256": "86044a4e3d53d02e90808320ce696a7cc7e38516d81c9b1362a9820eb6f6b2fc",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ge.svg",
+      "sha256": "86132e773b23d6dffe5bba3df497daa8fcdf39b5e5b707979d88a7863772032a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gh.svg",
+      "sha256": "8f062447959edce87d12e7dc0c36bc7348cea80768dcf26abd513f1293d3791c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gm.svg",
+      "sha256": "1c3e0872f6434c546916c4309a6a71098d08b23fd7f61a495ac6e9fa0f128cf4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gn.svg",
+      "sha256": "22d5d7b682b92f46980b751a2ed5832da45b9661fbe9fd9352928276458c8b16",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gq.svg",
+      "sha256": "514e1f227d34639c5f396b527e6c2b9f955c509d89eddd8992e8a4ace8b11b62",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gr.svg",
+      "sha256": "cac03f317e9b0d7538b0bd9b4bf0bdfa64c43d5cc386e616d702bc4f5b391637",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gt.svg",
+      "sha256": "7964bf92ed51f3517a593687262f2d5957cd67a0f18e460d9d54820065067fb4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gw.svg",
+      "sha256": "738d013e51dde19baa2039eb46d283b09ebd4dd823143fb7899de898fe77666b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/gy.svg",
+      "sha256": "29ec0a17e220061aa10698f167bf3794c2e8a9b693f8d644645b40b0e844d071",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/hn.svg",
+      "sha256": "8e1fd3da85f7b553a5775fbb638a72556c5f72dd0ef14531ed5f57e206493971",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/hr.svg",
+      "sha256": "e1b2c26031ce8cc05b44d7d60e74ee38ad30891a967980d20986755ae9347e9f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ht.svg",
+      "sha256": "892418ac1b3f8a2bc76e0e482f4127f77029b7662e0c3a023958d3085db4e97f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/hu.svg",
+      "sha256": "cd9ace4002835c48d250caecf487b0ef7d10744619a7d638c02aa0e715710677",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/id.svg",
+      "sha256": "257ca2836796fea72495e802748009a5c7486c72b5e158056bc633f99163e271",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ie.svg",
+      "sha256": "8611372a3a627f048e648b2d6beb26ac61554a9fc7940c5b0ff6827cdb8fdd01",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/il.svg",
+      "sha256": "7b01f29b3fa81fc2c91ccb040ca0073745173c442038f06f2fc7e1929635ee1e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/in.svg",
+      "sha256": "b823e636c78f7c61d887b183154e6180579b4a6472523b79879b4348292b208f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/iq.svg",
+      "sha256": "fcab8c0c0af32a1ae26c5edf0e13e4ef4f3bdc72566bd252abfd97f19c25b1b3",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ir.svg",
+      "sha256": "331ab518bdafd2926e53b5a221569fd4b81a8b8b9074109ccc6a688f8b563a9b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/is.svg",
+      "sha256": "a294e8281b55c4ccf3346854a6d17cf6de4e8dd4ade7ffb6efe0982e0ce4fc6b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/it.svg",
+      "sha256": "598aad2328d6fd18a537cac1c35e6d5164e4aa3621464004c511ef32bb1d1847",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/jm.svg",
+      "sha256": "86137e4dc121e67529d5266412e7183cf8df5fb681038949886b8d89ebbefc84",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/jo.svg",
+      "sha256": "61fb0794b1f1412594a1b062f5adcb80ec2ae610c364d9bd9d212a1fb5f0e73b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/jp.svg",
+      "sha256": "a5dc053ece14ce20d0f161013abc603ad4f25f9c0f258a946a4e10cb1bcdfd26",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ke.svg",
+      "sha256": "a5400080a2288f7321fa8e8c86549ca0bc3fd4b277d862fa74d7f184454b8b35",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/kg.svg",
+      "sha256": "902b07f7d7e6f2b7d274e986853268a457de6387962b1c45b0ab35ff992592c6",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/kh.svg",
+      "sha256": "c7499e439e2c58c93996a4e564416f4d462c47c8d32de35f8087246a76ed8fbc",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ki.svg",
+      "sha256": "6a6e32357a89b657ce2334e2d3cf8278e7f5c34fcb2c2b7c8201ebce6add1c4e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/km.svg",
+      "sha256": "8d62af4c80c6c5fdad37f4853fb3a3063d02318aa221480d6756c296ae6cc672",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/kn.svg",
+      "sha256": "bc6fea14386a0d1326c4438d2d489f85e32815f9dab9c90472ae8bdee826aaae",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/kp.svg",
+      "sha256": "8a78f3be82b367b381d798f5e42317e56086e4dc25225022b051e001af93becb",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/kr.svg",
+      "sha256": "8365b7431120a907d5176c6d6ade60dd90dd91137a33544e5f414a31403d8b37",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/kw.svg",
+      "sha256": "96d907e3d9b336abf6e5530fafa03ddddc8652054e4d44c26d5fc742a9658202",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/kz.svg",
+      "sha256": "f1d5d45bb9d01eea49ebece046bfdc5cb8005e82f13a18cd0d79920a1d943836",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/la.svg",
+      "sha256": "941d7b553f9776ac4427cc7a351fd204d0b744bf1608bc7bb6e3a6f68d658ef1",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/lb.svg",
+      "sha256": "727556ebfdc731e869a45f782f1b5f9cf25912fe3ceb549b29df6214d24cd5ca",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/lc.svg",
+      "sha256": "1a5161ef9a692d584f8253cbb59dc2f553d20be7154ecfe89702f62ed9dffcab",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/li.svg",
+      "sha256": "9e7fcf5a15f73f08c314efaf5fee4deb3bbad89d71030c7ba9c9a0de020187b9",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/lk.svg",
+      "sha256": "b46b08c8163a02ea0faf15a802d6807075670e197aad74bd9e04f47cf42ab7f9",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/lr.svg",
+      "sha256": "b3b46a80bc3a54b2328d85fa49d0a3330fbe2c78fa576872fcc0b607193ca2fd",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ls.svg",
+      "sha256": "c7043c93d3f27c2917d214abd7267457092973661bff6b373f313b93e6059e2c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/lt.svg",
+      "sha256": "29b4ad4f94118c6a4b16f9ed0c61fd11f4e6727c3f33e51fecf61d8a9ac5cbb5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/lu.svg",
+      "sha256": "3ff052176d52c4cb60ba7e08f27eb09b0d5e6aeb653ce41857c517997e04270d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/lv.svg",
+      "sha256": "b4b701bdc8f7b0c29ad380728b1e4610619e393764c2ae57337d376577519b54",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ly.svg",
+      "sha256": "7be7d53a7625a068da066b7035c733c1b8988702abccc5b539583a12c3f39636",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ma.svg",
+      "sha256": "c67c2a1549b4bc030cbfa30cbec26d558dff7de36f740caf7dda16b0b304327f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mc.svg",
+      "sha256": "f846f2cf42f21f58ff53b72bfaf79256f3a1b4e28e37302f4186b081268a108c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/md.svg",
+      "sha256": "3197bd41cd7a78271fbb04b06eac9ce1c59dc0af6c9f4726d0430cecdfbb242d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/me.svg",
+      "sha256": "c007b3273c6e3db45aea20dcf2729c762954808db55470bb6930f1d9f93f88e7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mg.svg",
+      "sha256": "b4c0f9a19b48be8c170b7b81cddcae6046f0ab8d8b75554b9fae63f0f43332de",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mh.svg",
+      "sha256": "d9da16de8aec57faaa27184d190d474114e3622db4ccc0fa88e0ce34cc339685",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mk.svg",
+      "sha256": "bd78ff9c3c3212a2e5a4e42945c9dd588cccb75a7bc6dd17f164c455bf14736b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ml.svg",
+      "sha256": "8356264f710b69ec782a85a4701257b168a3f99417c21ee45a5430685967e7c0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mm.svg",
+      "sha256": "e86b305912d67753dc1358c57ad68fb33041631e8a9f8e7b79756fc4fe6b27a4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mn.svg",
+      "sha256": "cd3e59f95b5449b91be99bff0c5140eb0880d24165af61778151c61254cd8ea9",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mr.svg",
+      "sha256": "df7a3a103abb974cdcfe9f09a2cc47d711d513a92d70778889eb60ec64c3a7d9",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mt.svg",
+      "sha256": "870e6d2a9d3c2c0bf52437996e0669df53fafa6f114c5179da47e974068284bc",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mu.svg",
+      "sha256": "258bb224bb16bcc8ef55c7780dbdb93c2c171223f243a91372e551924191ea2f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mv.svg",
+      "sha256": "31b644dc9ce445097e31d3a70fd51dd3b65fe516bf5ea9dde39ad4a33bbdd9c2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mw.svg",
+      "sha256": "f51e89840038de4a38498475e8fd0a6ec8f217a99c92d54301cbb76114246711",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mx.svg",
+      "sha256": "a0e8a3f5d4e9e8a522ebb9e3f326020aa38ed1dbb4e1cb02553300efbfd9679e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/my.svg",
+      "sha256": "c3e1b6aa9a703ac6731d8b2ed33b9c7f7c19cfc6c607ec5dc81283b97e29542f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/mz.svg",
+      "sha256": "351688c365a5f5deff4af8069a70aa3d7394b261242d2f38113cfe5f130630bd",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/na.svg",
+      "sha256": "b88c1a00eee19d025f46b7e7b22ea5f3b90eda42fdc4c8f809f1ee2978c5c649",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ne.svg",
+      "sha256": "d4faf9e3a3f6f7623f3282bee5840fe928bfb21c13d93974192efc28d6eb0b23",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ng.svg",
+      "sha256": "33d091b567b4d9ac022f10880c7f061cffcf6b295e0acb284b56e86948fc86d0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ni.svg",
+      "sha256": "577ffc0c4fdbf73375614be13e7c7b0d65b6add23ee6003a90f24eff4ec53fda",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/nl.svg",
+      "sha256": "75b013c5580993aa4070054a53012093d8672b7d574d88b08c57a0ac37b17101",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/no.svg",
+      "sha256": "dd9cd03f24788e705822157a5a8040d5b6b933223d9bc2204e4a36194eec5390",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/np.svg",
+      "sha256": "88035c15118f9c0e6c32d43f00220d4afab2fbd27c6bca74b5ed05417b31634f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/nr.svg",
+      "sha256": "3be65f9416a77cfc87be92b9cfef5924f6f8f76802826b24e162f975aa68de5b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/nz.svg",
+      "sha256": "b8f7d8361d6adc00a5a8b83e29200ef23eedcb7b7d79375dedd2a7fbabbcb540",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/om.svg",
+      "sha256": "14d0441e6ff79afdd4ee88859bc9ef7b6794acb519a49cad0ad76823da5817d1",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/pa.svg",
+      "sha256": "24f53630c7afbc4f715eb0153a3ab21b63b24042a9febdd706a63ded0b6bd2e4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/pe.svg",
+      "sha256": "cdae6d2d97c8651fd86f53756c80f3504cd8d0e53790aa9aeae6f492936792b8",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/pg.svg",
+      "sha256": "db452a979128e0b9c8ce02dbf816c55125499ab9d26a7e5e2fc289c26fdb8198",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ph.svg",
+      "sha256": "bee365c65288027896fbc060fdb76d351c9464e048c2b15582a52a8a4cbabde3",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/pk.svg",
+      "sha256": "62134a510c0b958475000e63867287cae7d2f5005d18c8efa736f756bc0ea743",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/pl.svg",
+      "sha256": "bdab0918cb11dde783c526aa10a96d4219e74122f0c845338e12ea8dc94e0162",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ps.svg",
+      "sha256": "4c31c8fcd0d67584a5355299521af287aa18863bae92608fcd6bd5d636552907",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/pt.svg",
+      "sha256": "8b207f7a0281d2d5131f9ee57f061ab4203ba24486b325d35d103b7269924d52",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/pw.svg",
+      "sha256": "d2671fda4911bb2e5e2439c7ccaaab1735b9e5c61bc0fc567542af5d2cc703f7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/py.svg",
+      "sha256": "fca72b25012567fc1394578c6cf3c82f103103f009a6ed1a2c6d0bc2197258dd",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/qa.svg",
+      "sha256": "e4570098c16a9f0d2810b716688d8169854b80b9da1bb520b7247adee2206562",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ro.svg",
+      "sha256": "f4f69de53a4407614e300b45edccf390c2287d46844a7fd7dbc726e1d42b904c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/rs.svg",
+      "sha256": "cddb7d19b71c035cada320f6d5ae815d49cf304ee241dc4d6790419274eb72aa",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ru.svg",
+      "sha256": "307aafe448f1cee6fcf5f3c210313459ce497c000c38690c2249cd979341451e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/rw.svg",
+      "sha256": "cad58bb7d68942c9654fe3b3b7b7737132fc62aefdae70fdc4ac5b5dac29737b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sa.svg",
+      "sha256": "18725093f191c077892a60ec2f674d9bbed236ca791046db5ebb28772652f031",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sb.svg",
+      "sha256": "22bf4498ecd492f267bdc7f8a75c3f29c5977ab6f41089a3f6e585426d57a26f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sc.svg",
+      "sha256": "30100845a392316f723b98c74f2ed113b276cca778e6e16bf1733443a5930bfe",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sd.svg",
+      "sha256": "0fbc1384e32086421ad5ca91de066618ab01cb899f10c57b6d90863acf51830c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/se.svg",
+      "sha256": "2f1e521b66c5f18cfa6cd11075bcdf3e70c73bd96ebd0f441a27e7502e58c4a7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sg.svg",
+      "sha256": "daf671d18da1284e03f90a1a42af9b6d548459afe8bfbe6df7de0ba8a74b0099",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/si.svg",
+      "sha256": "0230ef32b28316f9bedaf37b904909156aa9bb57bdfdbfb348859af16d66ec49",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sk.svg",
+      "sha256": "82805d84500da460f84ea27a53ea403b945b76a25d727ebc3c3550363558d75f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sl.svg",
+      "sha256": "bd55c36c5e7c0b7df9625cebf202ec7f02e90a531d70be16355c837b0b48fde2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sm.svg",
+      "sha256": "bdc95daada7692749eaf0118b6b2f07a590df5823f3cb41c7d1cdec545e3eaad",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sn.svg",
+      "sha256": "2d4fc243a9476afcd0dc795a972f54c37e5b53fba98b83ca6a814113b96c707c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/so.svg",
+      "sha256": "293912f091e0ac8cd6293b8d86b4d683e730f272483e22ab4e5a7dc6e551b778",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sr.svg",
+      "sha256": "5c750543ebb76782150dcf77a7d608c85eb2a18bdb9a685f2f7066968f4f5316",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ss.svg",
+      "sha256": "58c8f65974d3c3b746e3725b8d4a0057a0b289a2880c848a8ed231e62e7a8afb",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/st.svg",
+      "sha256": "a2c8506d7ffeb1f313d835ba4ec2d3b1c3562f419bb8429f7d9bdf32c25feaae",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sv.svg",
+      "sha256": "6b5195daa21c55690c86f6f6bdec44983c4f129adcbd807e27220d874cd0aabe",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sy.svg",
+      "sha256": "74d352d6e315b0b223f59994f3de697b28bccbbde4188a48b686d3a48435c284",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/sz.svg",
+      "sha256": "ffd67266bb5f906eb91a1ddc805d1b5ee16ad134460555d861db585bf155c248",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/td.svg",
+      "sha256": "ce68f1628b2dcc319164f6f3fb2d83f4d68ff8eb70f50c116d966de970b7485d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tg.svg",
+      "sha256": "1bec145594151ffbcb1e2a1319fe6e1a490181b7fbac3135e7859bcbfd008512",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/th.svg",
+      "sha256": "a378c93fefefcdf08b91da13777d640112e35ec9a7752517fd921d6c71a3f62b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tj.svg",
+      "sha256": "d2aa7fbafc7b87f392a00e3853f5f366aaa91e77b8e8f5d584aa61719751a7cb",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tl.svg",
+      "sha256": "fcf61a8ff7c25f32e60322ad9f348121baf83a00a53530b2515d8411179158fa",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tm.svg",
+      "sha256": "62be0d8c67c6a775d0f12869f80692a240f134279800a5b1cae49470bce2ac3b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tn.svg",
+      "sha256": "f81796df431908f0cb9ac6469690a984229bc3307f7c6c6aaacbfc4dec430120",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/to.svg",
+      "sha256": "a174a77dc2ae09d5be704080206b302fd6b08fe380687cb1232242952d9d33e7",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tr.svg",
+      "sha256": "87d88fba02d635d7a0da1046c1cf4bf50b586218e12cccda3fe041ca030a82e5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tt.svg",
+      "sha256": "3d0bbb8de1b3bcc98fbf8ef72ae32a86fe66d80193b9965367859890a7810b2f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tv.svg",
+      "sha256": "3b2b6dee134d051ee8b523eafe832f537d0e2cd919f5201335041d8f1add62a0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/tz.svg",
+      "sha256": "731f19af5e9957a22a6a7529e1822623378a9094dfcea76f1288bf747dd4a881",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ua.svg",
+      "sha256": "c2d9d30f5e1aa6af8c607a7fc80d0da353f225c2b82e90796b63aaf0ce82ebec",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ug.svg",
+      "sha256": "334a01b62a6a7802bd87576325e9095d5d27a931b02ce78eb86900aadcbb7d7f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/us.svg",
+      "sha256": "3b379ba911350788a78e4789f60089fcc9488f8dc78b59fca6f66258d4782614",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/uy.svg",
+      "sha256": "b59805acf6f1c1ea02c30d15b13849ec7d4db5ef62d7ef5134e2586787d81941",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/uz.svg",
+      "sha256": "8631f72ab67933aaa713146f68eea9a5183c489f63ae2209ba650673939b2b77",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/va.svg",
+      "sha256": "bddd311750dc96b9e8570db4fda6b5541fee4c705d67eef7be9fbdfb9a53137c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/vc.svg",
+      "sha256": "675d0fcf7318dd539e12e6370b5b508bea4e301c71b4a4e6aae6b31473012ba4",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ve.svg",
+      "sha256": "17fb281cd9b10454b2a5eb3784d2bfa9f468ca83159651e255f30a242727cd28",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/vn.svg",
+      "sha256": "437e01369680bc36dde3b572b305b8933560d8ff696e0f93ecb38e8f4e043b36",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/vu.svg",
+      "sha256": "cee8e17f2d3fca0ff5d992786b36394dc94399a629f749510e83fc1592061335",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ws.svg",
+      "sha256": "8a729ae5143db017393b4520d412489d2e88b7315168c6bf8b50c43099cdb2eb",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/ye.svg",
+      "sha256": "50c36da9ce9aff5ff4bcb1150410cbf20ffb504b8d1981671e9cb18ef7053ec5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/za.svg",
+      "sha256": "8f9f04b89b5e538e939bb3a217ac65bf862fe8fe525a2e6efa1454c3b7f2b45c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/zm.svg",
+      "sha256": "010cd9d3714cb30e51773e4aaa9acb2ae1c03f4e06f0aab8697987165950f7ff",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/maps/zw.svg",
+      "sha256": "902c181ebeaf5f9e8ae5fc8e61d676b9cb42ecdc11cf5477b5eac08e3af30988",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-maps/revisao.html",
+      "sha256": "66ae2f5de80f54be6929ad2c9be766cc24d9109c4ccb8c2f40788a8894bd4b42",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-penalty/cabeca.webp",
+      "sha256": "1e4c73c15721d26b0c1baa0b8f84fd7750e69798f4f20f6b109b45c8422d12c1",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "jogos/gappy-penalty/capa.webp",
+      "sha256": "c9b4c609e2996a3a06249adaf3b0d4336550698b97aa26811cbf7c06463769ca",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "jogos/gappy-penalty/config.js",
+      "sha256": "1377ed22cb3be877dc1945ec11723de9fbf43e44a018e916cf2383061a4fac8c",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-penalty/game.js",
+      "sha256": "28c85be9ba7c116ca1bfa3b5a3909f82ecf257994ca91497688c78332d9e78fa",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-penalty/index.html",
+      "sha256": "fe2401025d08ccfaad3be9fe119753874ee236f17433f4a42b72eb0478f44f06",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/gappy-penalty/keeper.webp",
+      "sha256": "4fa3fec785ff907486751cb4569de88245a642e1a1bb4b222be9c7669d007e0b",
+      "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "jogos/index.html",
+      "sha256": "3697f0e4242c548a52cfca3563302e089ab98b0631c75d359155fc6b074260f0",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/play-fit.css",
+      "sha256": "f908d4a04e2dbd9ba6a5b43b1bab75472ad92b9b9247fb7d83258d9e7cbf7b25",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/records.js",
+      "sha256": "22ca2a92494ca23d808286b0dee5e1955f73b8f1727747918d85442e14aa4503",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "jogos/style.css",
+      "sha256": "ff4d8716b1897aa60eb532b4cae56fc486b073ff91301de9b1ac9c31348c6e82",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/analytics.js",
+      "sha256": "00d8ef983508f0bbf0eaafde12e65795433387444f6a7ce5d397178a3950ed0e",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/aniversarios.js",
+      "sha256": "24997988466f39f77f4a2821885482d806181d2ee0d90ea36e50250ec8419f35",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/app.js",
+      "sha256": "c5079d1866aec652f9ad6dcb393128d01cd153de929536cfbae775c1084e0775",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/artista.js",
+      "sha256": "08fe758e384314b2f4e9dacad4010eb3d64f6c938281a7b19a7aa3ede5f0c22f",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/novidades.js",
+      "sha256": "65c59e2b8e6b2bbd0584dc3a9d1dfcc7cbdf164685a81eb18757aea6fa15af87",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/perfil-extra.js",
+      "sha256": "7650df418a87ad5e31886a44a32338e9a07952326486cbc27bcd0396251451ec",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/util.js",
+      "sha256": "6bd42bf9e19ab58422ab683b263770a599c078c52dbbe4a0a1d4dafc17642d59",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "montar.js",
+      "sha256": "2d732f7225d9027337842b758d543e16fb946cf1381a6f5c936b956fe3b3012a",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "privacidade/index.html",
+      "sha256": "0b0420931de5a53df0a5b7634da57c8978d89fa1ad37e0baa064d3e66376a76d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "reclamar-perfil/index.html",
+      "sha256": "f0319fa8a2e9483828b97ad91a9effd7ba2474063a30523a52fdab4769151f2d",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "robots.txt",
+      "sha256": "23cf0a71bd3dd6bfe633cc3adaa434f2d2823af2c41269ac18c188b197300318",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "seo.js",
+      "sha256": "77d0b140d4b160e1f3f21e600afd8e1079ffc27168cfe5ba8aad3451291693fc",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "sitemap.xml",
+      "sha256": "1a2d8cfa93b18dc274f62665d4653e3677ee6ab93b39db34e906b826cc097b63",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "testes-areas.js",
+      "sha256": "77c0be168be5be28311a16b45796a5de7d790d731d40d7d96a13493e013785c2",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "testes.js",
+      "sha256": "6b1a58f6099d5fb51cc2d55cd8444e0fbd68d36bebd5b121eec63c765981d139",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "youtube.js",
+      "sha256": "e8d4dbaebc87bb485118e596a595aaeecef8b918226cd9db59ce055487e54e03",
+      "assinatura": "interna"
+    }
+  ]
+}

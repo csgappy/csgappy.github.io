@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 // Shared record queue. No final request for scores already confirmed.
 window.GappyRecords=(()=>{
  const game=location.pathname.split('/').filter(Boolean).pop(), key='gappy-pending-v3-'+game, ck='gappy-confirmed-'+game;

@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 'use strict';
 const $=id=>document.getElementById(id), c=$('game'), ctx=c.getContext('2d'), W=360,H=480;
 const sprite=new Image();sprite.src='keeper.webp';

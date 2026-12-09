@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 (() => {
   'use strict';
   const id = 'G-30ZSHVQ1NH', key = 'csg-analytics-v1';

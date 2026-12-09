@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 'use strict';
 const $=id=>document.getElementById(id), countries=window.COUNTRIES, codes=Object.keys(countries), endpoint=window.GAPPY_SCORE_URL;
 let id,best=0;try{id=localStorage.getItem('gappy-player')||crypto.randomUUID();localStorage.setItem('gappy-player',id);best=Number(localStorage.getItem('gappy-flags-best'))||0}catch{id=crypto.randomUUID()}

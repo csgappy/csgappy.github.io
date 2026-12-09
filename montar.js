@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 const fs = require('fs'), path = require('path');
 const R = __dirname, OUT = path.resolve(process.argv[2] || path.join(R, '_site'));
 

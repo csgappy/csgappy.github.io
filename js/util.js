@@ -1,3 +1,4 @@
+/* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 (function(r){
 function idade(n,h){h=h||new Date();var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(n||'');if(!m)return null;var a=h.getFullYear()-(+m[1]),mm=h.getMonth()+1;if(mm<+m[2]||(mm===+m[2]&&h.getDate()<+m[3]))a--;return a>=0?a:null}
 function norm(t){return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
