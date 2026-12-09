@@ -1,0 +1,19 @@
+/* Layout exclusivo do quiz, independente da proporção dos jogos Canvas. */
+.flags-stage{box-sizing:border-box;width:100%;max-width:none;aspect-ratio:auto;min-height:0;background:var(--bg2,#080f20) url(/img/paisley.svg) repeat;overflow:hidden}
+.flags-stage #quiz{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(8px,1.5vh,16px);padding:60px clamp(12px,3vw,24px) 20px;text-align:center;align-content:center;min-height: min(660px,78dvh)}
+.quiz-score{font-size:1.2rem;font-variant-numeric:tabular-nums}#timer{width:100%;height:10px;accent-color:#75b9f5}#quiz h2{font-size:clamp(1.05rem,2.5vw,1.6rem);margin:0}
+.flags-stage .flag-frame{position:relative;box-sizing:border-box;height:clamp(140px,34dvh,340px);min-width:0;overflow:hidden;background:#040d1f;border-radius:12px}
+.flags-stage .flag-frame img{position:absolute;inset:8px;display:block;width:calc(100% - 16px);height:calc(100% - 16px);max-width:none;max-height:none;object-fit:contain;object-position:center;margin:0}
+.flags-stage #answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;min-width:0}.flags-stage .answer{background:#123866;color:white;border:1px solid #75b9f5;border-radius:12px;min-height:56px;padding:10px;min-width:0;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation}.flags-stage .answer.correct{background:#16743b}.flags-stage .answer.wrong{background:#b91c2c}#feedback{min-height:1.2em;margin:0}
+.arcade-immersive .flags-stage{position:fixed;inset:0;width:100%;max-width:none;height:100dvh;max-height:100dvh;min-height:0;overflow:auto;box-sizing:border-box;border-radius:0}
+.arcade-immersive .flags-stage #quiz{width:min(100%,1000px);min-height:100%;margin:auto;padding: max(60px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.arcade-immersive .flags-stage .flag-frame{height:clamp(140px,43dvh,460px)}
+.flags-stage > .overlay{box-sizing:border-box;width:100%;height:100%;max-width:none;margin:0;inset:0}
+.arcade-immersive .flags-stage{margin:0;box-shadow:none;background:var(--bg2,#080f20) url(/img/paisley.svg) repeat}
+.arcade-immersive .flags-stage > .overlay{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding: max(60px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:rgba(4,13,31,.85);align-items:center}
+.arcade-immersive .flags-stage > .overlay > *{width:min(100%,720px);box-sizing:border-box;flex-shrink:0}
+.arcade-immersive .flags-stage > .overlay > h2{width:min(100%,900px)}
+@media(max-width:760px){.flags-stage #quiz{min-height:0;padding:60px 10px 12px}.flags-stage .flag-frame{height:clamp(120px,32dvh,280px)}.arcade-immersive .flags-stage .flag-frame{height:clamp(120px,36dvh,320px)}.flags-stage .answer{min-height:52px}}
+@media(max-height:500px){.flags-stage #quiz,.arcade-immersive .flags-stage #quiz{padding-top:48px;gap:5px;min-height:0}.flags-stage .flag-frame,.arcade-immersive .flags-stage .flag-frame{height:clamp(64px,25dvh,120px)}.flags-stage .answer{min-height:40px;padding:5px}#feedback{min-height:0}}
+
+.flags-stage .flag-frame img[hidden]{display:none}
