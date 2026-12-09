@@ -5,7 +5,7 @@
   "ficheiros": [
     {
       "ficheiro": ".github/workflows/gerar.yml",
-      "sha256": "ce424f2f98d246d3b7aa89ffc03586f412ed1787c6a57c6f5f4561713f645d81",
+      "sha256": "f0f3f161ae4bfacaa9a4bdb23475860c69c65198876b82e1981117f262aadc42",
       "assinatura": "interna"
     },
     {
@@ -99,6 +99,11 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "css/letras.css",
+      "sha256": "e759d2241193a79939d1d372b20835f746066573d2964042c1b7fc0a28cd6fe9",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "css/style.css",
       "sha256": "6273d77a3ca300d35c842efbd91090006b81fcf7a790784c0a6fc590de83a0a4",
       "assinatura": "interna"
@@ -112,6 +117,11 @@
       "ficheiro": "dados/artistas.json",
       "sha256": "d21f0f7a3c2ef0562e17144c1bf66e12ccdbcb0f0b107082ae939bb067c59146",
       "assinatura": "inventário do projeto; autoria original preservada"
+    },
+    {
+      "ficheiro": "dados/letras.json",
+      "sha256": "1f69c8195e2c849e7753bd11fc82e589734a2a017844f400e40d15d54bf18858",
+      "assinatura": "inventário"
     },
     {
       "ficheiro": "data/artistas.json",
@@ -355,7 +365,7 @@
     },
     {
       "ficheiro": "gerar.js",
-      "sha256": "a3a704df239bd4cd37a67401814c6f5dfa8db5e5f456305766bf8135fe056eb7",
+      "sha256": "1027e3ff1386c8982798b0cf8f8e266316e54ff1442ead6b274acfb508288249",
       "assinatura": "interna"
     },
     {
@@ -680,7 +690,7 @@
     },
     {
       "ficheiro": "index.html",
-      "sha256": "62f0e940c2bdd608017a8924528d6be062402725e07663ee3b9d9094b722946a",
+      "sha256": "a7c856dc6eb581f89c0e7a5551d78be23aa93897f378db6a89e63b2e2c0d9e51",
       "assinatura": "interna"
     },
     {
@@ -1834,6 +1844,16 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "js/letra-pagina.js",
+      "sha256": "bceddfaa093b0d8a86f083eca6de743cb344f8cb310ea0392525507a1917e78b",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "js/letras.js",
+      "sha256": "86bca7c39c552f6088beb2c5cdaa56266a950596a68356df05137d43f08bceff",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "js/novidades.js",
       "sha256": "65c59e2b8e6b2bbd0584dc3a9d1dfcc7cbdf164685a81eb18757aea6fa15af87",
       "assinatura": "interna"
@@ -1849,8 +1869,13 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "letras-build.js",
+      "sha256": "141e69df8502d7f7ea522e69bba9d774e63f5b93ee2aeac49ebbfe2496b796c3",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "montar.js",
-      "sha256": "2d732f7225d9027337842b758d543e16fb946cf1381a6f5c936b956fe3b3012a",
+      "sha256": "7e988d2060b73b90ec0f65aa57ff6b78b512ebc3f3847f2379628154f670375b",
       "assinatura": "interna"
     },
     {
@@ -1884,8 +1909,13 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "testes-letras.js",
+      "sha256": "61afc0eb2c467beb5964d1a1a353aa15a5c6aea4924cc656aee03c27d560593e",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "testes.js",
-      "sha256": "6b1a58f6099d5fb51cc2d55cd8444e0fbd68d36bebd5b121eec63c765981d139",
+      "sha256": "14cf4cd44bbf31b44324da17a76403c52052523fc19cb255ee7081f666e713bc",
       "assinatura": "interna"
     },
     {

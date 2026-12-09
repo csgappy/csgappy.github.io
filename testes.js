@@ -44,7 +44,7 @@ t('SEO: catálogo com nove ilhas, ligações HTML, sitemap e metadados consisten
     const esperados=dados.artistas.filter(a=>!a.demo&&(a.generos||[]).some(v=>normalizarGenero(v)===normalizarGenero(g.label))).map(a=>a.id).sort();
     A.deepStrictEqual(g.artists.map(a=>a.id).sort(),esperados,g.label);
   }
-  const routes=['/','/jogos/','/jogos/flappy-gappy/','/aniversarios/','/privacidade/','/adicionar-artista/','/ilhas/','/generos/',
+  const routes=['/','/letras/',...JSON.parse(rd(R+'/dados/letras.json')).letras.map(s=>'/letras/'+s.id+'/'),'/jogos/','/jogos/flappy-gappy/','/aniversarios/','/privacidade/','/adicionar-artista/','/ilhas/','/generos/',
     ...c.islands.map(g=>g.route),...c.genres.map(g=>g.route),...dados.artistas.map(a=>'/personalidades/'+a.id+'/')];
   const sm=rd(R+'/sitemap.xml');
   const locs=[...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);

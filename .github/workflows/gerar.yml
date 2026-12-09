@@ -4,7 +4,7 @@ name: Gerar e publicar o site
 on:
   push:
     branches: [main]
-    paths: ['jogos/**','aniversarios/**','adicionar-artista/**','reclamar-perfil/**','gestao/**','privacidade/**','dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','seo.js','youtube.js','montar.js','indexnow.js','testes.js','testes-areas.js','.github/workflows/gerar.yml']
+    paths: ['jogos/**','aniversarios/**','adicionar-artista/**','reclamar-perfil/**','gestao/**','privacidade/**','dados/**','img/**','css/**','js/**','index.html','artista.html','favicon.svg','robots.txt','gerar.js','letras-build.js','seo.js','youtube.js','montar.js','indexnow.js','testes.js','testes-areas.js','testes-letras.js','.github/workflows/gerar.yml']
   workflow_dispatch:
   schedule:
     - cron: "17 * * * *"
@@ -35,7 +35,7 @@ jobs:
         run: node gerar.js
 
       - name: Testes (se falharem, nada é publicado)
-        run: node testes.js && node testes-areas.js
+        run: node testes.js && node testes-areas.js && node testes-letras.js
 
       - name: Atualizar novidades do YouTube
         run: node youtube.js
