@@ -99,6 +99,11 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "candidatura-ao-diretorio/index.html",
+      "sha256": "f18a6e27a04948fc9540416def5635d5847fe3cf5eaf72f6c44bda21c82d82c0",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "css/analytics.css",
       "sha256": "cfba909df3725b21834ec855cdd6e7d76b4679d9b060b0a925d73d7d10d47c24",
       "assinatura": "interna"
@@ -120,17 +125,22 @@
     },
     {
       "ficheiro": "css/letras.css",
-      "sha256": "d9e0ec418601a3e16d690e8277c90a578d05319f4ca4da3cca8d2475b4269df6",
+      "sha256": "88f5a02ab60c2a14a17d6c5c22510082ed74c8e268dd5a59a4d61e8ade481dfe",
       "assinatura": "interna"
     },
     {
       "ficheiro": "css/navegacao.css",
-      "sha256": "b1b4096ec9d8ff06c50f67f0105b1a5ad3cebce7663110c11f590e3cf9e70426",
+      "sha256": "8ba178221e414bdc0c307a444626e810555dd55aef4be581c5168297c6a81321",
       "assinatura": "interna"
     },
     {
       "ficheiro": "css/style.css",
-      "sha256": "fd1bc5616074f3c95395b5b6c84f1be191976d807daee12c029d6add6c7ce71f",
+      "sha256": "df9ea9e070cd5cdb46d969c4c7d7acf78cfdd6c173ff79255d536bdc0e136254",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "css/submissao.css",
+      "sha256": "62a7f1eb30e85edc588b94b91bca57437ed8d449a4f4d6c3e6acf21b60388691",
       "assinatura": "interna"
     },
     {
@@ -390,7 +400,7 @@
     },
     {
       "ficheiro": "gerar.js",
-      "sha256": "1b9d109a1a5bc0b4ecbc7e8e48bc29f47ea7379e179654c21e6697fa6e391ce5",
+      "sha256": "5598f7b2bf7a8342021656bb76c08324578accc2edfcafbc08567bdb9594bc84",
       "assinatura": "interna"
     },
     {
@@ -1885,7 +1895,7 @@
     },
     {
       "ficheiro": "js/navegacao.js",
-      "sha256": "3aa8eb2b14663bb30aa39bdfabf1a8eda95a86f6d712cae42522af22bbd0eef2",
+      "sha256": "db4e4a740e02b2a6a35eee2eefd9b0f8be2cdffc0d0ee4e35c9e235b7ce14a47",
       "assinatura": "interna"
     },
     {
@@ -1899,23 +1909,28 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "js/submissao-artistas.js",
+      "sha256": "110c8099d903a4e054a03c7cfdd4c428e4f0d57cd715bbcd82540e04c12730b1",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "js/util.js",
       "sha256": "6bd42bf9e19ab58422ab683b263770a599c078c52dbbe4a0a1d4dafc17642d59",
       "assinatura": "interna"
     },
     {
       "ficheiro": "letras-build.js",
-      "sha256": "a0ae4b7525fba7155774cac6e5fd86d2b5ee5a8df48f19952258095efad5d8ba",
+      "sha256": "55d50160567ae040b14b6b245e94fd7678d6068fcffd320083578ff60ffca889",
       "assinatura": "interna"
     },
     {
       "ficheiro": "montar.js",
-      "sha256": "50dd6464a889b70413e897b58a712b6a6a855fe8cf41045c5d6ab1b4aef5c155",
+      "sha256": "47af29fc89592d9ba13e265421d04f42b93a1e6aef2304d445aabeaaf050e9f1",
       "assinatura": "interna"
     },
     {
       "ficheiro": "navegacao.js",
-      "sha256": "1e9cc30282c288f457882fdca19612e2e8a3239f1ebe83f637947dc31e53de46",
+      "sha256": "7ebc901058cd8afbd8620af6d5123753c22ac65c242ab347471705113618897d",
       "assinatura": "interna"
     },
     {
@@ -1951,6 +1966,11 @@
     {
       "ficheiro": "sobre/index.html",
       "sha256": "dec4ad4cb67b9eb02190e39d615daafd7f409c4130687d4b7a57c6a061eae4b5",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "submeter-uma-letra/index.html",
+      "sha256": "2f7378fb7d189ccf12a77ce225c191d7fd96cebfe9f74a2125e9592c4b918da3",
       "assinatura": "interna"
     },
     {

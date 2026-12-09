@@ -1,0 +1,740 @@
+
+<!doctype html><!-- CS GAPPY | Candidatura nativa -->
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{font:16px system-ui;color:#071b3b;max-width:760px;margin:24px auto;padding:16px}
+label{display:block;margin:12px 0}
+input:not([type=checkbox]),select,textarea{display:block;width:100%;box-sizing:border-box;padding:10px;border:1px solid #aab8ca;border-radius:6px}
+button{background:#1769d2;color:white;border:0;padding:12px;border-radius:6px}
+fieldset{margin:16px 0;border:1px solid #ccd5e2}
+.genres{columns:2}
+textarea{min-height:80px}
+.erro{color:#b42318;font-size:14px;display:block;margin:5px 0}
+.invalido{outline:2px solid #b42318}
+input,select,textarea,button{font-size:16px}
+button{cursor:pointer}
+button:disabled{opacity:.6}
+@media(max-width:480px){.genres{columns:1}}
+*{box-sizing:border-box}
+body{width:100%;margin:0 auto;padding:24px 16px;overflow-wrap:anywhere}
+fieldset{min-width:0;padding:12px;border-radius:8px}
+input,select,textarea{min-width:0;max-width:100%}
+input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin:4px 6px 4px 0}
+label{line-height:1.5}
+button{min-height:44px}
+.genres label{break-inside:avoid;margin:6px 0}
+.cf-turnstile{max-width:100%}
+h1{font-size:clamp(23px,5vw,32px)}
+[hidden]{display:none!important}
+@media(max-width:600px){
+body{padding:16px 12px}
+.genres{columns:1}
+#send{width:100%}
+input:not([type=checkbox]),select,textarea{min-height:44px}
+fieldset{margin-inline:0}
+}
+[hidden]{display:none!important}
+.field-help{display:block;color:#b9cce5;font-size:12px;margin:5px 0 10px;line-height:1.45}#professionalFields details{margin:12px 0}#professionalFields section{padding:10px 0;border:0}</style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<title>Candidatura ao diretório | CS GAPPY</title><meta name="robots" content="noindex"><script src="/adicionar-artista/config.js"></script><link rel="stylesheet" href="/css/style.css?v=4"><link rel="stylesheet" href="/gestao/gestao.css"><style>
+:root{color-scheme:dark;--panel:#0d192b;--border:#42658c;--muted:#c5d5ec}
+body{max-width:none;width:100%;margin:0;padding:0;background-color:#040d1f;background-image:url('/img/paisley.svg');background-repeat:repeat;color:white;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+main.wrap{max-width:820px;padding:0 20px;width:100%;margin:auto}
+.login-panel{max-width:760px;margin:48px auto;padding:24px;background:#0d192b;border:1px solid #28446b;border-radius:20px;overflow-wrap:anywhere}
+.login-panel h1{font-size:clamp(28px,6vw,42px);margin:0 0 16px;line-height:1.15}
+.login-panel p{color:#c5d5ec;margin:12px 0}
+.login-panel form{display:block;background:transparent;border:0;padding:0;margin-top:24px}
+.login-panel label{display:block;margin:16px 0;font-weight:600;line-height:1.5}
+.login-panel input:not([type=checkbox]),.login-panel select,.login-panel textarea{display:block;width:100%;min-width:0;min-height:48px;padding:12px;margin-top:8px;background:#07101f;color:white;border:1px solid #42658c;border-radius:8px;font:inherit}
+.login-panel textarea{min-height:110px;resize:vertical}
+.login-panel input[type=checkbox]{width:20px;height:20px;accent-color:#1769d2;vertical-align:middle;flex-shrink:0}
+.login-panel fieldset{min-width:0;border:1px solid #28446b;border-radius:12px;padding:14px;margin:20px 0}
+.login-panel legend{padding:0 8px;color:#dbe8fa;font-weight:700}
+.login-panel .genres{columns:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.login-panel .genres label{display:flex;align-items:center;gap:8px;margin:0;padding:9px;border:1px solid #28446b;border-radius:8px;background:#07101f;font-size:14px;cursor:pointer}
+.login-panel .genres label:has(input:checked){background:#17365b;border-color:#75b9f5}
+.login-panel button{font:inherit;font-weight:700;min-height:44px;border-radius:99px;background:#1769d2;color:white;border:1px solid #1769d2;padding:12px 20px;cursor:pointer}
+.login-panel #send{width:100%;margin-top:20px;background:linear-gradient(135deg,#1769d2,#2a86f0)}
+.login-panel button:disabled{opacity:.5;cursor:not-allowed}
+.login-panel .erro{color:#ffaaaa}.login-panel .invalido{outline:2px solid #ffaaaa}
+.login-panel #emailConfirm{padding:16px}.login-panel #emailConfirm h2{font-size:20px}
+.login-panel [hidden]{display:none!important}
+@media(max-width:600px){main.wrap{padding:0 12px}.login-panel{margin:20px auto;padding:16px}.login-panel .genres{grid-template-columns:1fr}.login-panel input,.login-panel select,.login-panel textarea{font-size:16px}}
+
+.login-panel #areaBox{width:100%;max-width:none;box-sizing:border-box}
+.login-panel #areaBox .area-help{font-size:14px;margin:6px 0 14px;color:#c5d5ec}
+.login-panel #areaBox .area-extra{border:1px solid #28446b;border-radius:10px;padding:12px;margin:16px 0}
+.login-panel #areaBox summary{cursor:pointer;font-weight:700;line-height:1.5;padding:4px 0}
+.login-panel #areaBox .area-section{border-top:1px solid #28446b;padding-top:14px;margin-top:16px}
+.login-panel #areaBox h3{font-size:16px;margin:0 0 8px}
+.login-panel #areaBox .genres label{min-width:0;overflow-wrap:anywhere}
+select,select option,select optgroup{color:#fff!important;background-color:#07101f!important;color-scheme:dark}
+
+/* Layout local: neutraliza o limite global de 560px dos formulários. */
+body > main.wrap{display:block;width:100%;max-width:820px;margin-inline:auto;box-sizing:border-box;float:none}
+body > main.wrap > section.login-panel{display:block;width:100%;max-width:760px;margin-inline:auto;box-sizing:border-box;float:none}
+.login-panel form#f{display:block;width:100%;max-width:none;margin-inline:auto;box-sizing:border-box}
+.login-panel form#f fieldset{width:100%;max-width:none;min-width:0;box-sizing:border-box}
+</style></head>
+<body><header><div class="wrap nav"><a class="logo" href="/"><img src="/img/marca/logo-menu.webp" alt="CS GAPPY" width="190" height="42"></a><a class="btn s" href="/">Diretório</a></div></header>
+
+<main class="wrap"><section class="login-panel"><h1>Candidatura ao diretório</h1>
+
+<p>A candidatura será avaliada. Não garante publicação. Nesta versão apenas são aceites projetos compostos por adultos. Os campos biográficos preenchidos destinam-se à publicação; os contactos são privados.</p>
+
+<p>Antes de enviar, consulta a política de privacidade disponibilizada pelo responsável do projeto.</p>
+
+<p>Consulta a <a href="/privacidade/" target="_blank" rel="noopener">informação de privacidade</a>. Candidaturas de menores não são aceites nesta fase.</p>
+
+<form id="f" novalidate><fieldset id="areaBox"><legend>Área de atividade</legend><label>Área principal (obrigatória)<select name="areaPrincipal" required></select></label><p class="area-help">Escolhe a atividade principal. Esta determina o selo do perfil.</p><details class="area-extra"><summary>Áreas secundárias (opcional) <span id="secCount"></span></summary><p class="area-help">Seleciona outras atividades que também exerces.</p><div id="secAreas" class="genres"></div></details></fieldset>
+
+<label>Tipo de perfil (obrigatório)
+<select name="type" required>
+<option value="">Selecionar</option>
+<option value="Artista a solo">Individual</option>
+<option>Duo</option>
+<option value="Banda/Grupo">Grupo / Coletivo</option>
+
+
+<option value="Outro projeto artístico">Outro projeto</option>
+</select>
+</label>
+
+<label>
+<span id="nameLabel">Qual é o teu nome público?</span>
+<input name="name" type="text" required maxlength="500">
+</label>
+
+<p id="nameStatus" role="status"></p>
+
+<label>
+<span id="islandLabel">De que ilha és?</span>
+<select name="island" required>
+<option value="">Selecionar</option>
+<option>Santa Maria</option>
+<option>São Miguel</option>
+<option>Terceira</option>
+<option>Graciosa</option>
+<option>São Jorge</option>
+<option>Pico</option>
+<option>Faial</option>
+<option>Flores</option>
+<option>Corvo</option>
+<option>Várias ilhas</option>
+</select>
+</label>
+
+<fieldset id="musicGenres">
+<legend><span id="genresLabel">Que estilos de música fazes?</span> (opcional)</legend>
+<div class="genres">
+<label><input type="checkbox" name="genres" value="Afrobeat / Afrobeats"> Afrobeat / Afrobeats</label>
+<label><input type="checkbox" name="genres" value="Alternativo"> Alternativo</label>
+<label><input type="checkbox" name="genres" value="Blues"> Blues</label>
+<label><input type="checkbox" name="genres" value="Bossa Nova"> Bossa Nova</label>
+<label><input type="checkbox" name="genres" value="Clássica"> Clássica</label>
+<label><input type="checkbox" name="genres" value="Country"> Country</label>
+<label><input type="checkbox" name="genres" value="Dance"> Dance</label>
+<label><input type="checkbox" name="genres" value="Dancehall"> Dancehall</label>
+<label><input type="checkbox" name="genres" value="Disco"> Disco</label>
+<label><input type="checkbox" name="genres" value="Drill"> Drill</label>
+<label><input type="checkbox" name="genres" value="Drum and Bass"> Drum and Bass</label>
+<label><input type="checkbox" name="genres" value="Dubstep"> Dubstep</label>
+<label><input type="checkbox" name="genres" value="Eletrónica"> Eletrónica</label>
+<label><input type="checkbox" name="genres" value="Experimental"> Experimental</label>
+<label><input type="checkbox" name="genres" value="Fado"> Fado</label>
+<label><input type="checkbox" name="genres" value="Folk"> Folk</label>
+<label><input type="checkbox" name="genres" value="Funk"> Funk</label>
+<label><input type="checkbox" name="genres" value="Funk Brasileiro"> Funk Brasileiro</label>
+<label><input type="checkbox" name="genres" value="Gospel"> Gospel</label>
+<label><input type="checkbox" name="genres" value="House"> House</label>
+<label><input type="checkbox" name="genres" value="Indie"> Indie</label>
+<label><input type="checkbox" name="genres" value="Instrumental"> Instrumental</label>
+<label><input type="checkbox" name="genres" value="Jazz"> Jazz</label>
+<label><input type="checkbox" name="genres" value="Kizomba"> Kizomba</label>
+<label><input type="checkbox" name="genres" value="Lo-fi"> Lo-fi</label>
+<label><input type="checkbox" name="genres" value="Metal"> Metal</label>
+<label><input type="checkbox" name="genres" value="Música Ambiente"> Música Ambiente</label>
+<label><input type="checkbox" name="genres" value="Música Popular Portuguesa"> Música Popular Portuguesa</label>
+<label><input type="checkbox" name="genres" value="Música Regional Açoriana"> Música Regional Açoriana</label>
+<label><input type="checkbox" name="genres" value="Música Tradicional"> Música Tradicional</label>
+<label><input type="checkbox" name="genres" value="Pop"> Pop</label>
+<label><input type="checkbox" name="genres" value="Punk"> Punk</label>
+<label><input type="checkbox" name="genres" value="R&amp;B"> R&amp;B</label>
+<label><input type="checkbox" name="genres" value="Rap / Hip-Hop"> Rap / Hip-Hop</label>
+<label><input type="checkbox" name="genres" value="Reggae"> Reggae</label>
+<label><input type="checkbox" name="genres" value="Reggaeton"> Reggaeton</label>
+<label><input type="checkbox" name="genres" value="Rock"> Rock</label>
+<label><input type="checkbox" name="genres" value="Soul"> Soul</label>
+<label><input type="checkbox" name="genres" value="Techno"> Techno</label>
+<label><input type="checkbox" name="genres" value="Trance"> Trance</label>
+<label><input type="checkbox" name="genres" value="Trap"> Trap</label>
+<label><input type="checkbox" name="genres" value="World Music"> World Music</label>
+<label><input type="checkbox" name="genres" value="Zouk"> Zouk</label>
+<label><input type="checkbox" name="genres" value="Outros"> Outros</label>
+</div>
+</fieldset>
+
+<label>
+<span id="yearLabel">Ano de início (opcional)</span>
+<input name="year" type="number">
+</label>
+
+<label>Qual é o teu nome verdadeiro? (opcional; podes indicar Anónimo)
+<input name="registered" type="text">
+</label>
+
+<label>Quando nasceste? (opcional)
+<input name="birth" type="date">
+</label>
+
+<label>
+<span id="introLabel">Como te apresentas numa frase?</span> (opcional)
+<textarea name="intro"></textarea>
+</label>
+
+<label>
+<span id="bioLabel">Conta-nos um pouco sobre ti.</span>
+<textarea name="bio" required></textarea>
+</label>
+
+<label><span data-platform="YouTube">Tens uma ligação para YouTube?</span> (opcional)
+<input name="youtube" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="Spotify">Tens uma ligação para Spotify?</span> (opcional)
+<input name="spotify" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="Apple Music">Tens uma ligação para Apple Music?</span> (opcional)
+<input name="applemusic" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="SoundCloud">Tens uma ligação para SoundCloud?</span> (opcional)
+<input name="soundcloud" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="Bandcamp">Tens uma ligação para Bandcamp?</span> (opcional)
+<input name="bandcamp" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="Instagram">Tens uma ligação para Instagram?</span> (opcional)
+<input name="instagram" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="TikTok">Tens uma ligação para TikTok?</span> (opcional)
+<input name="tiktok" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="Facebook">Tens uma ligação para Facebook?</span> (opcional)
+<input name="facebook" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="site oficial">Tens uma ligação para site oficial?</span> (opcional)
+<input name="website" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label><span data-platform="X">Tens uma ligação para X?</span> (opcional)
+<input name="x" placeholder="Ligação (opcional)" type="text" inputmode="url">
+</label>
+
+<label>Tens outras ligações? (opcional, uma por linha)
+<textarea name="other"></textarea>
+</label>
+
+<fieldset>
+<legend>Quem são os membros do projeto? (opcional)</legend>
+<div id="members"></div>
+<button type="button" id="add">Adicionar membro</button>
+</fieldset>
+
+<label>
+<span id="photoLabel">Que fotografia queres ter no teu perfil?</span> (opcional, JPEG/PNG, até 20 MB; reduzida automaticamente se necessário)
+<input type="file" id="photo" accept="image/jpeg,image/png">
+</label>
+
+<label>
+<input type="checkbox" name="rights">
+Tenho autorização para disponibilizar a fotografia e permitir a sua utilização no perfil.
+</label>
+
+<label>Qual é o teu e-mail de contacto? (privado)
+<input name="email" type="email" required>
+</label>
+
+<label>O projeto inclui menores de 18 anos?
+<select name="minor" required>
+<option value="">Selecionar</option>
+<option>Não</option>
+<option>Sim</option>
+</select>
+</label>
+
+<label>
+<input type="checkbox" name="declaration" required>
+Confirmo que os dados são verdadeiros, que os campos biográficos preenchidos se destinam à publicação, que tenho autorização dos restantes membros e que posso pedir correção ou remoção.
+</label>
+
+<input name="honey" tabindex="-1" autocomplete="off" style="display:none">
+
+<p>Usamos o Cloudflare Turnstile para prevenir spam. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacidade do Cloudflare</a>.</p>
+
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAGiT-DRT_VdmrtGv" data-action="candidatura" data-size="flexible" data-theme="dark"></div>
+
+<button type="button" id="previewPublic">Pré-visualizar informações públicas</button><section id="publicSummary" hidden aria-live="polite"></section><button id="send">Enviar candidatura</button>
+<p id="status" role="status"></p>
+</form></section></main>
+
+<script>
+function normalizarLigacao(v,k='website'){
+ v=String(v||'').trim();
+ if(!v)return '';
+
+ const handles={
+ youtube:'https://www.youtube.com/@',
+ instagram:'https://www.instagram.com/',
+ tiktok:'https://www.tiktok.com/@',
+ x:'https://x.com/',
+ facebook:'https://www.facebook.com/',
+ soundcloud:'https://soundcloud.com/'
+ };
+
+ const domains={
+ youtube:['youtube.com','youtu.be'],
+ spotify:['spotify.com'],
+ applemusic:['music.apple.com'],
+ soundcloud:['soundcloud.com'],
+ bandcamp:['bandcamp.com'],
+ instagram:['instagram.com'],
+ tiktok:['tiktok.com'],
+ facebook:['facebook.com','fb.com','fb.me'],
+ x:['x.com','twitter.com']
+ };
+
+ const names={
+ youtube:'YouTube',
+ spotify:'Spotify',
+ applemusic:'Apple Music',
+ soundcloud:'SoundCloud',
+ bandcamp:'Bandcamp',
+ instagram:'Instagram',
+ tiktok:'TikTok',
+ facebook:'Facebook',
+ x:'X',
+ website:'Website',
+ other:'Outras ligações'
+ };
+
+ const fail=()=>{
+ throw Error('CAMPO:'+k+': Introduz uma ligação válida'+(names[k]?' de '+names[k]:'')+'.');
+ };
+
+ if(handles[k]&&/^@[a-zA-Z0-9_.-]+$/.test(v))
+ v=handles[k]+v.slice(1);
+
+ if(/^http:\/\//i.test(v))
+ v='https://'+v.slice(7);
+ else if(!/^[a-z][a-z0-9+.-]*:/i.test(v))
+ v='https://'+v;
+
+ const m=v.match(/^https:\/\/([a-z0-9.-]+)(\/[^\s<>"\\]*|\?[^\s<>"\\]*|#[^\s<>"\\]*)?$/i);
+
+ if(!m||v.length>2000||!/^([a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/i.test(m[1]))
+ fail();
+
+ const host=m[1].toLowerCase();
+
+ if(domains[k]&&!domains[k].some(d=>host===d||host.endsWith('.'+d)))
+ fail();
+
+ if(domains[k]&&(!m[2]||!/^\/[^/?#]/.test(m[2]))&&!(k==='bandcamp'&&host!=='bandcamp.com'&&host!=='www.bandcamp.com'))
+ fail();
+
+ return v;
+}
+
+const f=document.querySelector('#f');
+const statusEl=document.querySelector('#status');
+
+document.querySelector('#add').onclick=()=>{
+ const d=document.createElement('div');
+
+ d.innerHTML='<label>Qual é o nome público do membro?<input class="mn" required></label><label>Qual é a sua função? (opcional)<input class="mr"></label><label><input type="checkbox" class="mm"> Menor de 18 anos</label><button type="button">Remover</button>';
+
+ d.querySelector('button').onclick=()=>d.remove();
+ document.querySelector('#members').append(d);
+};
+
+let challenge="";
+
+function renovar(){ challenge='native'; }
+renovar();
+const nameInput=f.elements.name;
+const nameStatus=document.querySelector('#nameStatus');
+nameInput.addEventListener('input',()=>{nameStatus.textContent='O nome será verificado durante o envio.';});
+let pendingNonce='', responseTimer;
+function nativeSend(p,success,failure){
+ const frame=document.getElementById('csg-response'),form=document.getElementById('csg-transport');
+ pendingNonce=crypto.randomUUID();form.action=window.CSG_FORM_URL;form.elements.nonce.value=pendingNonce;form.elements.payload.value=JSON.stringify(p);
+ const handler=e=>{if(!pendingNonce||!/^https:\/\/(?:script\.google\.com|[a-z0-9-]+\.googleusercontent\.com)$/.test(e.origin)||e.data?.type!=='csg-candidatura-result'||e.data.nonce!==pendingNonce)return;cleanup();if(e.data.ok)success(e.data.id);else failure({message:e.data.message||''});};
+ function cleanup(){clearTimeout(responseTimer);window.removeEventListener('message',handler);pendingNonce='';form.elements.payload.value='';}
+ window.addEventListener('message',handler);responseTimer=setTimeout(()=>{cleanup();failure({message:'Não foi possível confirmar a receção.'});},90000);form.submit();
+}
+const linkFields=[
+'youtube','spotify','applemusic','soundcloud',
+'bandcamp','instagram','tiktok','facebook',
+'website','x','other'
+];
+
+function field(k){
+ return k==='photo'
+ ?document.querySelector('#photo')
+ :k==='genres'
+ ?f.querySelector('[name=genres]').closest('fieldset')
+ :f.elements[k];
+}
+
+function clearError(el){
+ if(!el)return;
+ el.classList.remove('invalido');
+ el.removeAttribute('aria-invalid');
+ const n=el._error;
+ if(n)n.remove();
+ el._error=null;
+}
+
+function error(el,msg){
+ if(!el)return;
+ clearError(el);
+ el.classList.add('invalido');
+ el.setAttribute('aria-invalid','true');
+
+ const n=document.createElement('span');
+ n.className='erro';
+ n.setAttribute('role','alert');
+ n.textContent=msg;
+ el.after(n);
+ el._error=n;
+}
+
+function checkLink(k){
+ const el=field(k);
+ if(el.disabled)return true;
+ clearError(el);
+
+ try{
+ el.value=['other'].includes(k)
+ ?el.value.split(/\n/).map(v=>normalizarLigacao(v,k)).filter(Boolean).join('\n')
+ :normalizarLigacao(el.value,k);
+ return true;
+ }catch(e){
+ error(el,e.message.split(': ').pop());
+ return false;
+ }
+}
+
+for(const k of linkFields)
+ field(k).addEventListener('blur',()=>checkLink(k));
+
+f.addEventListener('input',e=>clearError(e.target));
+
+function validate(){
+ f.querySelectorAll('.invalido').forEach(clearError);
+
+ let ok=true;
+
+ const bad=(el,msg)=>{
+ error(el,msg);
+ ok=false;
+ };
+
+ for(const el of f.querySelectorAll('[required]:not(:disabled)'))
+ if(!el.checkValidity()||(!['checkbox','file'].includes(el.type)&&!el.value.trim()))
+ bad(el,el.type==='email'?'Introduz um email válido.':'Preenche ou confirma este campo.');
+
+ for(const k of linkFields)
+ if(!checkLink(k))ok=false;
+
+
+
+ if(f.elements.minor.value==='Sim')
+ bad(f.elements.minor,'Nesta fase não aceitamos candidaturas com menores.');
+
+ for(const el of f.querySelectorAll('.mm:checked:not(:disabled)'))
+ bad(el,'Nesta fase não aceitamos candidaturas com menores.');
+
+ const y=f.elements.year;
+ const end=f.elements.anoFim;if(!end.disabled&&end.value&&(!/^\d{4}$/.test(end.value)||+end.value>new Date().getFullYear()||(y.value&&+end.value<+y.value)))bad(end,'Indica um ano de fim válido, posterior ou igual ao início.');
+
+ if(y.value&&(!/^\d{4}$/.test(y.value)||+y.value<1900||+y.value>new Date().getFullYear()))
+ bad(y,'Introduz um ano válido.');
+
+ const b=f.elements.birth;
+ const limit=new Date();
+ limit.setFullYear(limit.getFullYear()-18);
+
+ if(!b.disabled&&b.value&&new Date(b.value+'T00:00:00')>limit)
+ bad(b,'Nesta fase apenas são aceites adultos.');
+
+ const photo=field('photo').files[0];
+
+ if(photo&&(!['image/jpeg','image/png'].includes(photo.type)||photo.size>20971520))
+ bad(field('photo'),'Escolhe uma imagem JPEG ou PNG até 20 MB.');
+
+ if(photo&&!f.elements.rights.checked)
+ bad(f.elements.rights,'Confirma a autorização da fotografia.');
+
+ if(!ok){
+ statusEl.textContent='Corrige os campos assinalados.';
+ const first=f.querySelector('.invalido');
+ first.scrollIntoView({block:'center'});
+ first.focus();
+ }
+
+ return ok;
+}
+
+const preview=document.createElement('img');
+preview.alt='Pré-visualização da fotografia';
+preview.style='display:none;max-width:180px;max-height:180px;margin:10px 0';
+
+field('photo').after(preview);
+
+let previewUrl;
+
+field('photo').addEventListener('change',()=>{
+ if(previewUrl)URL.revokeObjectURL(previewUrl);
+
+ const file=field('photo').files[0];
+ preview.style.display='none';
+
+ if(file&&['image/jpeg','image/png'].includes(file.type)){
+ previewUrl=URL.createObjectURL(file);
+ preview.src=previewUrl;
+ preview.style.display='block';
+ }
+});
+
+function ajustarTipo(){
+
+ const grupo=['Duo','Banda/Grupo'].includes(f.elements.type.value);
+
+ const textos={
+ nameLabel:grupo?'Qual é o nome do vosso projeto?':'Qual é o teu nome público?',
+ islandLabel:grupo?'De que ilha é o vosso projeto?':'De que ilha és?',
+ genresLabel:grupo?'Que estilos de música fazem?':'Que estilos de música fazes?',
+ introLabel:grupo?'Como apresentam o projeto numa frase?':'Como te apresentas numa frase?',
+ bioLabel:grupo?'Contem-nos um pouco sobre o vosso projeto.':'Conta-nos um pouco sobre ti.',
+ photoLabel:grupo?'Que fotografia querem ter no perfil do projeto?':'Que fotografia queres ter no teu perfil?'
+ };
+
+ for(const [id,t] of Object.entries(textos))
+ document.getElementById(id).textContent=t;
+
+ for(const el of f.querySelectorAll('[data-platform]'))
+ el.textContent=(grupo?'Têm uma ligação para ':'Tens uma ligação para ')+el.dataset.platform+'?';
+
+ document.querySelector('#yearLabel').textContent=grupo
+ ?'Em que ano foi criado o projeto? (opcional)'
+ :'Em que ano começaste a exercer esta atividade? (opcional)';
+
+ for(const k of ['registered','birth']){
+ const el=field(k);
+ el.closest('label').hidden=grupo;
+ el.disabled=grupo;
+ }
+
+ const fs=document.querySelector('#members').closest('fieldset');
+ fs.hidden=!grupo;
+
+ for(const el of fs.querySelectorAll('input,button'))
+ el.disabled=!grupo;
+}
+
+f.elements.type.addEventListener('change',ajustarTipo);
+
+ajustarTipo();
+
+async function reduzirFoto(file){
+
+ if(file.size<=2097152)return file;
+
+ const img=new Image();
+ const url=URL.createObjectURL(file);
+
+ try{
+ await new Promise((ok,no)=>{
+ img.onload=ok;
+ img.onerror=no;
+ img.src=url;
+ });
+
+ const c=document.createElement('canvas');
+
+ let scale=Math.min(1,1600/Math.max(img.width,img.height));
+
+ for(let i=0;i<5;i++){
+
+ c.width=Math.max(1,Math.round(img.width*scale));
+ c.height=Math.max(1,Math.round(img.height*scale));
+
+ const ctx=c.getContext('2d');
+ ctx.fillStyle='#fff';
+ ctx.fillRect(0,0,c.width,c.height);
+ ctx.drawImage(img,0,0,c.width,c.height);
+
+ const b=await new Promise(ok=>c.toBlob(ok,'image/jpeg',.82));
+
+ if(b&&b.size<=2097152)return b;
+
+ scale*=.7;
+ }
+
+ throw Error('Imagem demasiado grande.');
+
+ }finally{
+ URL.revokeObjectURL(url);
+ }
+}
+
+f.onsubmit=async e=>{
+
+ e.preventDefault();
+
+ if(document.querySelector('#send').disabled||!validate())return;
+
+ const fd=new FormData(f);
+ const p=Object.fromEntries(fd); delete p.photo;
+
+ p.challenge=challenge;
+ p.turnstile=fd.get("cf-turnstile-response")||"";
+
+ if(!p.turnstile){
+ statusEl.textContent="Conclui a verificação de segurança.";
+ return;
+ }
+
+ if(!challenge){
+ statusEl.textContent="Aguarda a preparação do formulário.";
+ return;
+ }
+
+ p.genres=fd.getAll('genres');p.areasSecundarias=fd.getAll('areasSecundarias');p.especialidades=[];p.camposArea=window.csgCampos();
+
+ p.members=[...document.querySelectorAll('#members>div')]
+ .filter(d=>!d.querySelector('.mn').disabled)
+ .map(d=>({
+ name:d.querySelector('.mn').value,
+ role:d.querySelector('.mr').value,
+ minor:d.querySelector('.mm').checked?'Sim':'Não'
+ }));
+
+ let photo=document.querySelector('#photo').files[0];
+
+ document.querySelector('#send').disabled=true;
+
+ if(photo){
+
+ try{
+ photo=await reduzirFoto(photo);
+ }catch(e){
+ error(field('photo'),'Não foi possível preparar a imagem. Escolhe outra fotografia.');
+ document.querySelector('#send').disabled=false;
+ return;
+ }
+
+ p.photo={
+ type:photo.type,
+ data:await new Promise((resolve,reject)=>{
+ const r=new FileReader();
+ r.onload=()=>resolve(r.result.split(',')[1]);
+ r.onerror=reject;
+ r.readAsDataURL(photo);
+ }).catch(()=>null)
+ };
+
+ if(!p.photo.data){
+ error(field('photo'),'Não foi possível ler a fotografia.');
+ document.querySelector('#send').disabled=false;
+ return;
+ }
+ }
+
+ document.querySelector('#send').disabled=true;
+ statusEl.textContent='A enviar…';
+
+ nativeSend(p,id=>{
+
+ renovar();
+ f.reset();
+ window.csgResetFields();
+ ajustarTipo();
+
+ preview.style.display='none';
+
+ if(previewUrl)URL.revokeObjectURL(previewUrl);
+ if(window.turnstile)turnstile.reset();
+
+ document.querySelector('#members').replaceChildren();
+
+ statusEl.textContent='Candidatura recebida e em avaliação. Referência: '+id;
+
+ document.querySelector('#send').disabled=false;
+
+ },err=>{
+
+ renovar();
+
+ if(window.turnstile)turnstile.reset();
+
+ const msg=String(err.message||'');
+ const match=msg.match(/CAMPO:([a-z]+): (.*)/);
+
+ if(match){
+
+ const el=field(match[1]);
+ error(el,match[2]);
+
+ if(el){
+ el.scrollIntoView({block:'center'});
+ el.focus();
+ }
+
+ }else if(/Nome artístico já registado/.test(msg)){
+
+ error(field('name'),'Nome já registado. Contacta o CS GAPPY.');
+ field('name').scrollIntoView({block:'center'});
+
+ }
+
+ statusEl.textContent=match
+ ?'Corrige o campo assinalado.'
+ :/Nome artístico já registado|Limite temporário|Verificação de segurança|Atualiza o formulário/.test(msg)
+ ?msg
+ :'Não foi possível enviar. Confirma os dados ou contacta o CS GAPPY.';
+
+ document.querySelector('#send').disabled=false;
+
+ });
+};
+</script>
+<script>(function(){const areas=[{"id":"musica","nome":"Música","cor":"#1689ff","selo":"/img/selos/musica.svg","especialidades":["Cantor","Banda","Rapper","DJ","Produtor musical","Compositor","Instrumentista","Maestro","Letrista","Vocalista","Beatmaker","Engenheiro de som","Arranjador","Pianista","Guitarrista","Baterista","Baixista","Coralista","Topliner","Outra especialidade"],"campos":["Instrumentos","Editora","Discografia","Função musical"],"filtros":["Instrumentos"],"plataformas":["website","instagram","youtube","spotify","applemusic","soundcloud","bandcamp","tiktok","facebook","x"],"ajudaCampos":{"Instrumentos":"Voz, piano, guitarra ou outros instrumentos.","Editora":"Nome da editora, se existir.","Discografia":"Álbuns, EPs ou singles de destaque.","Função musical":"Ex.: cantor, produtor, compositor ou DJ."},"plataformasAdicionais":["Deezer","Tidal","MusicBrainz"]},{"id":"cinema-e-audiovisual","nome":"Cinema e audiovisual","cor":"#7545ed","selo":"/img/selos/cinema-e-audiovisual.svg","especialidades":["Ator","Realizador","Argumentista","Produtor","Dobrador","Editor de vídeo","Documentarista","Diretor de fotografia","Montador","Animador","Sonoplasta","Guionista","Operador de câmara","Outra especialidade"],"campos":["Filmografia","Formatos audiovisuais","Produtora","Função audiovisual"],"filtros":["Formatos audiovisuais"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Filmografia":"Filmes, séries ou documentários em que participaste.","Formatos audiovisuais":"Indica formatos audiovisuais relevantes para esta atividade. Deixa em branco se não se aplicar.","Produtora":"Indica produtora relevantes para esta atividade. Deixa em branco se não se aplicar.","Função audiovisual":"Ex.: ator, realizador ou argumentista."},"plataformasAdicionais":["IMDb"]},{"id":"comedia-e-humor","nome":"Comédia e humor","cor":"#e58b13","selo":"/img/selos/comedia-e-humor.svg","especialidades":["Comediante","Humorista","Imitador","Stand-up","Guionista de humor","Criador de sketches","Improvisador","Caricaturista","Outra especialidade"],"campos":["Formato de humor","Espetáculos","Função no humor"],"filtros":["Formato de humor"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Formato de humor":"Indica formato de humor relevantes para esta atividade. Deixa em branco se não se aplicar.","Espetáculos":"Nomes dos espetáculos em que participaste.","Função no humor":"Ex.: comediante, imitador ou guionista."},"plataformasAdicionais":[]},{"id":"teatro","nome":"Teatro","cor":"#db315d","selo":"/img/selos/teatro.svg","especialidades":["Ator de teatro","Encenador","Dramaturgo","Cenógrafo","Figurinista","Técnico de luz","Produtor teatral","Marionetista","Outra especialidade"],"campos":["Companhia","Repertório","Estilo teatral","Função teatral"],"filtros":["Companhia","Estilo teatral"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Companhia":"Nome da companhia atual ou anterior.","Repertório":"Indica repertório relevantes para esta atividade. Deixa em branco se não se aplicar.","Estilo teatral":"Indica estilo teatral relevantes para esta atividade. Deixa em branco se não se aplicar.","Função teatral":"Ex.: ator, encenador ou dramaturgo."},"plataformasAdicionais":[]},{"id":"artes-plasticas-e-visuais","nome":"Artes plásticas e visuais","cor":"#13a45b","selo":"/img/selos/artes-plasticas-e-visuais.svg","especialidades":["Pintor","Escultor","Ilustrador","Artista digital","Muralista","Tatuador","Gravador","Ceramista","Artista conceptual","Artista de instalação","Artista de banda desenhada","Outra especialidade"],"campos":["Técnicas","Exposições","Portefólio"],"filtros":["Técnicas"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Técnicas":"Indica técnicas relevantes para esta atividade. Deixa em branco se não se aplicar.","Exposições":"Indica exposições relevantes para esta atividade. Deixa em branco se não se aplicar.","Portefólio":"Obras ou séries de destaque; coloca endereços na secção de ligações."},"plataformasAdicionais":["Behance"]},{"id":"fotografia","nome":"Fotografia","cor":"#3858c9","selo":"/img/selos/fotografia.svg","especialidades":["Fotógrafo","Fotojornalista","Artista fotográfico","Fotógrafo documental","Fotógrafo de natureza","Fotógrafo de retrato","Fotógrafo de eventos","Outra especialidade"],"campos":["Especialização fotográfica","Exposições","Portefólio"],"filtros":["Especialização fotográfica"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Especialização fotográfica":"Indica especialização fotográfica relevantes para esta atividade. Deixa em branco se não se aplicar.","Exposições":"Indica exposições relevantes para esta atividade. Deixa em branco se não se aplicar.","Portefólio":"Obras ou séries de destaque; coloca endereços na secção de ligações."},"plataformasAdicionais":["Flickr","500px"]},{"id":"literatura","nome":"Literatura","cor":"#a47a32","selo":"/img/selos/literatura.svg","especialidades":["Escritor","Poeta","Romancista","Cronista","Autor","Contista","Ensaísta","Tradutor literário","Dramaturgo","Editor literário","Outra especialidade"],"campos":["Obras","Géneros literários","Editora"],"filtros":["Géneros literários"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Obras":"Livros ou trabalhos publicados, com ano se conhecido.","Géneros literários":"Indica géneros literários relevantes para esta atividade. Deixa em branco se não se aplicar.","Editora":"Nome da editora, se existir."},"plataformasAdicionais":["Goodreads","WOOK"]},{"id":"danca","nome":"Dança","cor":"#c83bc5","selo":"/img/selos/danca.svg","especialidades":["Bailarino","Coreógrafo","Professor de dança","Dançarino","Intérprete","Diretor artístico","Professor de ballet","Outra especialidade"],"campos":["Estilos de dança","Companhia","Espetáculos"],"filtros":["Estilos de dança"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Estilos de dança":"Indica estilos de dança relevantes para esta atividade. Deixa em branco se não se aplicar.","Companhia":"Nome da companhia atual ou anterior.","Espetáculos":"Nomes dos espetáculos em que participaste."},"plataformasAdicionais":[]},{"id":"comunicacao-e-media","nome":"Comunicação e Media","cor":"#089da9","selo":"/img/selos/comunicacao-e-media.svg","especialidades":["Apresentador","Locutor","Jornalista","Repórter","Comentador","Entrevistador","Radialista","Podcaster","Editor","Pivô","Comunicador","Correspondente","Outra especialidade"],"campos":["Meio de comunicação","Programas","Temas"],"filtros":["Meio de comunicação","Temas"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Meio de comunicação":"Indica meio de comunicação relevantes para esta atividade. Deixa em branco se não se aplicar.","Programas":"Programas ou rubricas em que participaste.","Temas":"Assuntos que abordas publicamente."},"plataformasAdicionais":[]},{"id":"desporto","nome":"Desporto","cor":"#80b51c","selo":"/img/selos/desporto.svg","especialidades":["Atleta","Futebolista","Treinador","Árbitro","Nadador","Ciclista","Corredor","Basquetebolista","Voleibolista","Andebolista","Surfista","Piloto","Ginasta","Dirigente desportivo","Outra especialidade"],"campos":["Modalidade","Clube","Posição","Palmarés","Seleção nacional","Função desportiva"],"filtros":["Modalidade","Clube","Posição"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Modalidade":"Ex.: futebol, natação ou atletismo.","Clube":"Clubes atuais ou anteriores, se aplicável.","Posição":"Ex.: avançado, guarda-redes; deixa vazio se não se aplicar.","Palmarés":"Títulos ou resultados relevantes, com ano quando conhecido.","Seleção nacional":"Seleção que representaste, se aplicável.","Função desportiva":"Ex.: atleta, treinador ou árbitro."},"plataformasAdicionais":["Zerozero","Transfermarkt","Federação"]},{"id":"criacao-de-conteudo-digital","nome":"Criação de conteúdo digital","cor":"#ff795e","selo":"/img/selos/criacao-de-conteudo-digital.svg","especialidades":["YouTuber","TikToker","Streamer","Influenciador","Blogger","Vlogger","Criador de gaming","Podcaster","Criador educativo","Criador de vídeos","Criador de animação","Outra especialidade"],"campos":["Plataformas principais","Temas","Projetos"],"filtros":["Plataformas principais","Temas"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Plataformas principais":"Indica plataformas principais relevantes para esta atividade. Deixa em branco se não se aplicar.","Temas":"Assuntos que abordas publicamente.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":["Twitch","Patreon"]},{"id":"moda-e-beleza","nome":"Moda e beleza","cor":"#c989aa","selo":"/img/selos/moda-e-beleza.svg","especialidades":["Modelo","Estilista","Designer de moda","Maquilhador","Cabeleireiro","Barbeiro","Consultor de imagem","Fotógrafo de moda","Outra especialidade"],"campos":["Especialização","Marcas","Portefólio"],"filtros":["Especialização"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Especialização":"Indica especialização relevantes para esta atividade. Deixa em branco se não se aplicar.","Marcas":"Indica marcas relevantes para esta atividade. Deixa em branco se não se aplicar.","Portefólio":"Obras ou séries de destaque; coloca endereços na secção de ligações."},"plataformasAdicionais":[]},{"id":"gastronomia","nome":"Gastronomia","cor":"#a85c32","selo":"/img/selos/gastronomia.svg","especialidades":["Chef","Pasteleiro","Cozinheiro","Divulgador gastronómico","Padeiro","Sommelier","Chocolateiro","Autor gastronómico","Outra especialidade"],"campos":["Especialização culinária","Restaurante","Projetos"],"filtros":["Especialização culinária"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Especialização culinária":"Indica especialização culinária relevantes para esta atividade. Deixa em branco se não se aplicar.","Restaurante":"Indica restaurante relevantes para esta atividade. Deixa em branco se não se aplicar.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":[]},{"id":"ciencia-e-investigacao","nome":"Ciência e investigação","cor":"#b4c9f0","selo":"/img/selos/ciencia-e-investigacao.svg","especialidades":["Cientista","Investigador","Inventor","Divulgador científico","Biólogo","Físico","Químico","Matemático","Geólogo","Astrónomo","Investigador social","Outra especialidade"],"campos":["Domínio científico","Instituição","Publicações"],"filtros":["Domínio científico","Instituição"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Domínio científico":"Indica domínio científico relevantes para esta atividade. Deixa em branco se não se aplicar.","Instituição":"Instituições com que trabalhaste, quando publicamente conhecidas.","Publicações":"Indica publicações relevantes para esta atividade. Deixa em branco se não se aplicar."},"plataformasAdicionais":["ORCID","Google Scholar"]},{"id":"empreendedorismo","nome":"Empreendedorismo","cor":"#596b3a","selo":"/img/selos/empreendedorismo.svg","especialidades":["Empresário","Empreendedor","Fundador","Gestor","Cofundador","Empreendedor social","Investidor","Outra especialidade"],"campos":["Setor","Empresa","Projetos"],"filtros":["Setor"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Setor":"Indica setor relevantes para esta atividade. Deixa em branco se não se aplicar.","Empresa":"Indica empresa relevantes para esta atividade. Deixa em branco se não se aplicar.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":[]},{"id":"tecnologia-e-inovacao","nome":"Tecnologia e inovação","cor":"#007d75","selo":"/img/selos/tecnologia-e-inovacao.svg","especialidades":["Programador","Criador de videojogos","Engenheiro","Inovador","Engenheiro de software","Designer de videojogos","Especialista em robótica","Investigador tecnológico","Desenvolvedor web","Outra especialidade"],"campos":["Domínio tecnológico","Organização","Projetos"],"filtros":["Domínio tecnológico"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Domínio tecnológico":"Indica domínio tecnológico relevantes para esta atividade. Deixa em branco se não se aplicar.","Organização":"Organizações com que colaboraste publicamente.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":["GitHub"]},{"id":"arquitetura-e-design","nome":"Arquitetura e design","cor":"#9d8273","selo":"/img/selos/arquitetura-e-design.svg","especialidades":["Arquiteto","Designer gráfico","Designer de interiores","Designer de produto","Urbanista","Paisagista","Designer industrial","Designer UX/UI","Designer de comunicação","Outra especialidade"],"campos":["Especialização","Atelier","Projetos"],"filtros":["Especialização"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Especialização":"Indica especialização relevantes para esta atividade. Deixa em branco se não se aplicar.","Atelier":"Indica atelier relevantes para esta atividade. Deixa em branco se não se aplicar.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":[]},{"id":"tradicao-e-patrimonio","nome":"Tradição e património","cor":"#873c25","selo":"/img/selos/tradicao-e-patrimonio.svg","especialidades":["Artesão","Folclorista","Historiador","Divulgador cultural","Etnógrafo","Mestre artesão","Conservador","Museólogo","Investigador cultural","Outra especialidade"],"campos":["Tradição ou técnica","Instituição","Projetos"],"filtros":["Tradição ou técnica"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Tradição ou técnica":"Indica tradição ou técnica relevantes para esta atividade. Deixa em branco se não se aplicar.","Instituição":"Instituições com que trabalhaste, quando publicamente conhecidas.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":[]},{"id":"educacao","nome":"Educação","cor":"#6865a1","selo":"/img/selos/educacao.svg","especialidades":["Professor","Educador","Académico","Divulgador educativo","Formador","Investigador em educação","Pedagogo","Professor universitário","Outra especialidade"],"campos":["Área de ensino","Instituição","Projetos"],"filtros":["Área de ensino"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Área de ensino":"Indica área de ensino relevantes para esta atividade. Deixa em branco se não se aplicar.","Instituição":"Instituições com que trabalhaste, quando publicamente conhecidas.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":[]},{"id":"sociedade-e-causas-sociais","nome":"Sociedade e causas sociais","cor":"#eaa4c1","selo":"/img/selos/sociedade-e-causas-sociais.svg","especialidades":["Ativista","Humanitário","Voluntário","Mediador comunitário","Dirigente associativo","Promotor de inclusão","Outra especialidade"],"campos":["Projetos públicos","Organização pública"],"filtros":[],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Projetos públicos":"Indica projetos públicos relevantes para esta atividade. Deixa em branco se não se aplicar.","Organização pública":"Indica organização pública relevantes para esta atividade. Deixa em branco se não se aplicar."},"plataformasAdicionais":[]},{"id":"politica-e-servico-publico","nome":"Política e serviço público","cor":"#597d96","selo":"/img/selos/politica-e-servico-publico.svg","especialidades":["Político","Diplomata","Servidor público","Autarca","Deputado","Governante","Administrador público","Outra especialidade"],"campos":["Cargo público","Instituição pública","Mandato"],"filtros":["Cargo público","Instituição pública"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Cargo público":"Indica cargo público relevantes para esta atividade. Deixa em branco se não se aplicar.","Instituição pública":"Indica instituição pública relevantes para esta atividade. Deixa em branco se não se aplicar.","Mandato":"Período do cargo público (ex.: 2010–2014)."},"plataformasAdicionais":[]},{"id":"entretenimento-e-espetaculos","nome":"Entretenimento e espetáculos","cor":"#a04fdc","selo":"/img/selos/entretenimento-e-espetaculos.svg","especialidades":["Mágico","Ilusionista","Artista circense","Animador","Apresentador de eventos","Animador cultural","Performer","Produtor de espetáculos","Ventríloquo","Outra especialidade"],"campos":["Formato de espetáculo","Projetos","Companhia"],"filtros":["Formato de espetáculo"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Formato de espetáculo":"Indica formato de espetáculo relevantes para esta atividade. Deixa em branco se não se aplicar.","Projetos":"Nomes de projetos públicos relevantes.","Companhia":"Nome da companhia atual ou anterior."},"plataformasAdicionais":[]},{"id":"natureza-e-ambiente","nome":"Natureza e ambiente","cor":"#386b30","selo":"/img/selos/natureza-e-ambiente.svg","especialidades":["Ambientalista","Naturalista","Explorador","Divulgador ambiental","Conservacionista","Guia de natureza","Ecólogo","Investigador ambiental","Outra especialidade"],"campos":["Domínio ambiental","Projetos","Organização"],"filtros":["Domínio ambiental"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Domínio ambiental":"Indica domínio ambiental relevantes para esta atividade. Deixa em branco se não se aplicar.","Projetos":"Nomes de projetos públicos relevantes.","Organização":"Organizações com que colaboraste publicamente."},"plataformasAdicionais":[]},{"id":"outras-atividades","nome":"Outras atividades","cor":"#69788e","selo":"/img/selos/outras-atividades.svg","especialidades":["Outra atividade","Profissional independente","Divulgador","Personalidade cultural","Outra especialidade"],"campos":["Atividade","Projetos"],"filtros":["Atividade"],"plataformas":["website","instagram","youtube","tiktok","facebook","x"],"ajudaCampos":{"Atividade":"Indica atividade relevantes para esta atividade. Deixa em branco se não se aplicar.","Projetos":"Nomes de projetos públicos relevantes."},"plataformasAdicionais":[]}];const f=document.getElementById('f'),sel=f.elements.areaPrincipal;for(const a of areas)sel.add(new Option(a.nome,a.id));function checks(id,items,name){const root=document.getElementById(id);root.replaceChildren();for(const [v,t] of items){const l=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.name=name;i.value=v;l.append(i,document.createTextNode(t));root.append(l);}}function countSecondary(){document.getElementById('secCount').textContent='('+f.querySelectorAll('[name=areasSecundarias]:checked').length+' selecionadas)';}function updateTypes(){const t=f.elements.type;const music=sel.value==='musica';for(const o of t.options){if(['DJ','Produtor'].includes(o.value)){o.hidden=!music;o.disabled=!music;if(!music&&o.selected)t.value='Artista a solo';}}}function update(){const previous=new Set([...f.querySelectorAll('[name=areasSecundarias]:checked')].map(i=>i.value));const a=areas.find(x=>x.id===sel.value);checks('secAreas',areas.filter(x=>x.id!==a.id).map(x=>[x.id,x.nome]),'areasSecundarias');for(const i of f.querySelectorAll('[name=areasSecundarias]'))i.checked=previous.has(i.value);countSecondary();updateTypes();renderFields();}
+const fieldCache=new Map();const prof=document.createElement('div');prof.id='professionalFields';document.getElementById('areaBox').append(prof);
+const fieldHelp={name:'Nome pelo qual a personalidade é conhecida publicamente.',type:'Individual para uma pessoa; Duo ou Grupo / Coletivo para vários membros.',island:'Indica a ilha com que existe uma ligação relevante.',year:'Ano em que começaste esta atividade ou em que o grupo foi criado. Deixa vazio se não souberes.',registered:'Nome civil público e autorizado; deixa vazio para preservar anonimato.',birth:'Data de nascimento pública e autorizada. Deixa vazio se desconhecida.',intro:'Uma frase breve sobre a atividade da personalidade.',bio:'Descreve o percurso, experiência e principais projetos. Não incluas dados privados.',other:'Uma ligação HTTPS pública por linha. Não é necessário preencher todas as plataformas.',email:'Usado apenas para contacto sobre a candidatura; não será publicado.',minor:'Indica se há participantes menores. Nesta fase não são aceites candidaturas de menores.',rights:'Confirma que tens direitos ou autorização para publicar esta fotografia.',declaration:'Lê e confirma a declaração antes de submeter.',adults:'Confirma que o perfil é elegível para publicação e os dados públicos estão autorizados.',photo:'Escolhe uma imagem autorizada, sem dados privados. Será otimizada automaticamente.'};
+function help(label,txt){if(!txt||!label||label.querySelector('.field-help'))return;const p=document.createElement('small');p.className='field-help';p.textContent=txt;label.append(p);}
+function addField(root,label,name,tip,type='text'){const l=document.createElement('label'),i=document.createElement(type==='textarea'?'textarea':'input');l.append(document.createTextNode(label+' (opcional) '));i.name=name;if(type!=='textarea')i.type=type;i.maxLength=type==='textarea'?4000:500;l.append(i);help(l,tip);root.append(l);return i;}
+const common=document.createElement('fieldset');common.innerHTML='<legend>Percurso e informação adicional</legend>';f.elements.year.closest('label').after(common);
+const st=document.createElement('label');st.append(document.createTextNode('Estado da atividade principal (opcional)'));const status=document.createElement('select');status.name='situacao';for(const s of ['','Em atividade','Em pausa','Retirado / Reformado','Atividade encerrada'])status.add(new Option(s||'Não especificado',s));st.append(status);help(st,'Indica se a atividade principal continua. Se ainda estiveres em atividade, não precisas de indicar ano de fim.');common.append(st);
+const end=addField(common,'Ano de fim da atividade','anoFim','Só para uma atividade terminada. Deixa vazio se não souberes.');end.inputMode='numeric';end.pattern='[0-9]{4}';
+
+for(const [k,t,h] of [['nomesAlternativos','Outros nomes públicos','Pseudónimos ou nomes profissionais anteriores, separados por vírgula.'],['percurso','Etapas do percurso','Uma etapa por linha: ano ou período — instituição, clube, função ou projeto.'],['obras','Obras e projetos de destaque','Uma obra ou projeto por linha; inclui o ano se conhecido.'],['distincoes','Prémios e distinções','Uma distinção por linha; inclui o ano e entidade se conhecidos.'],['referencias','Referências públicas','Uma ligação HTTPS por linha que permita confirmar a informação.']])addField(common,t,k,h,'textarea');
+function updateStatus(){const group=['Duo','Banda/Grupo'].includes(f.elements.type.value);const deathOpt=[...status.options].find(o=>o.value==='Falecido');if(deathOpt){deathOpt.disabled=group;deathOpt.hidden=group;if(group&&status.value==='Falecido')status.value='';}const closed=['Retirado / Reformado','Atividade encerrada','Falecido'].includes(status.value);end.closest('label').hidden=!closed;end.disabled=!closed;}status.addEventListener('change',updateStatus);f.elements.type.addEventListener('change',updateStatus);updateStatus();
+function renderProfessional(ids){for(const i of prof.querySelectorAll('[data-prof]'))fieldCache.set(i.dataset.prof,i.value);prof.replaceChildren();for(const id of ids){const ar=areas.find(x=>x.id===id);if(!ar)continue;const d=document.createElement(id===ids[0]?'section':'details');const h=document.createElement(id===ids[0]?'h3':'summary');h.textContent=ar.nome+' — informações profissionais opcionais';d.append(h);for(const k of ar.campos){const key=id+'::'+k,i=addField(d,k,'prof_'+key,ar.ajudaCampos[k]);i.dataset.prof=key;i.value=fieldCache.get(key)||'';}if(ar.plataformasAdicionais.length){const p=document.createElement('p');p.className='field-help';p.textContent='Podes acrescentar ligações para '+ar.plataformasAdicionais.join(', ')+' em Outras ligações.';d.append(p);}prof.append(d);}for(const k of ['spotify','applemusic','soundcloud','bandcamp']){const i=f.elements[k];if(i){i.disabled=!ids.includes('musica');i.closest('label').hidden=i.disabled;}}for(const l of f.querySelectorAll('label')){const i=l.querySelector('input,select,textarea');if(i&&!['genres','areasSecundarias','areaPrincipal'].includes(i.name)&&!i.dataset.prof)help(l,fieldHelp[i.name]||(i.name&&['youtube','spotify','applemusic','soundcloud','bandcamp','instagram','tiktok','facebook','website','x'].includes(i.name)?'Coloca a ligação pública oficial, se existir.':''));}}
+document.getElementById('previewPublic').onclick=()=>{const box=document.getElementById('publicSummary');box.hidden=false;box.replaceChildren();const h=document.createElement('h2');h.textContent=f.elements.name.value||'Nome público';box.append(h);const data=new FormData(f),rows=[['Área principal',areas.find(x=>x.id===sel.value)?.nome],['Áreas secundárias',data.getAll('areasSecundarias').map(id=>areas.find(x=>x.id===id)?.nome).join(', ')],['Ilha',data.get('island')],['Nome de registo',data.get('registered')],['Nascimento',data.get('birth')],['Géneros',data.getAll('genres').join(', ')],['Ano de início',data.get('year')],['Estado',data.get('situacao')],['Ano de fim',data.get('anoFim')],...Object.entries(window.csgCampos()),['Apresentação',data.get('intro')],['Biografia',data.get('bio')],['Percurso',data.get('percurso')],['Obras',data.get('obras')],['Distinções',data.get('distincoes')]];for(const [k,v] of rows){if(!v)continue;const p=document.createElement('p');p.textContent=k+': '+v;box.append(p);}box.scrollIntoView({block:'start'});};
+window.csgResetFields=function(){fieldCache.clear();for(const i of prof.querySelectorAll('[data-prof]'))i.value='';update();updateStatus();};
+window.csgCampos=function(){const out={};for(const i of prof.querySelectorAll('[data-prof]'))if(i.value.trim()){const key=i.dataset.prof;out[key.startsWith(sel.value+'::')?key.split('::')[1]:key]=i.value.trim();}return out;};
+
+function renderFields(){const ids=[sel.value,...Array.from(f.querySelectorAll('[name=areasSecundarias]:checked'),i=>i.value)];const music=ids.includes('musica');document.getElementById('musicGenres').hidden=!music;for(const i of f.querySelectorAll('[name=genres]')){i.disabled=!music;if(!music)i.checked=false;}renderProfessional(ids);}document.getElementById('secAreas').addEventListener('change',()=>{countSecondary();renderFields();});sel.onchange=update;update();})();</script><form id="csg-transport" method="post" target="csg-response" hidden><input name="acao" value="candidatura-native"><input name="nonce"><input name="payload"></form><iframe id="csg-response" name="csg-response" title="Resposta da candidatura" hidden></iframe></body>
+</html>

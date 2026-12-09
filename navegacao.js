@@ -3,7 +3,7 @@ const fs=require('fs'),path=require('path');
 module.exports=function integrarNavegacao(out){
  const home=fs.readFileSync(path.join(out,'index.html'),'utf8');
  const absolute=s=>s.replace(/\b(href|src)="(?!https?:|\/|mailto:)([^" ]+)"/g,(_,k,v)=>`${k}="/${v}"`);
- const header=absolute(home.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)[0]).replace('<header>','<header class="site-header">');
+ const header=absolute(home.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)[0]).replace(/href="\/adicionar-artista\/"/g,'href="/candidatura-ao-diretorio/"').replace('<header>','<header class="site-header">').replace(/<a[^>]*href="\/areas\/"[^>]*>Áreas<\/a>/g,'').replace(/(<a[^>]*>Candidatura ao diretório<\/a>)/,'$1<a href="/submeter-uma-letra/">Submeter uma letra</a>');
  const footer=absolute(home.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/i)[0]).replace('<footer>','<footer class="site-footer">');
  let count=0;
  function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory()){walk(f);continue;}if(!e.name.endsWith('.html'))continue;
@@ -18,6 +18,6 @@ module.exports=function integrarNavegacao(out){
  if(/<footer\b/i.test(h))h=h.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/i,()=>footer);else h=h.replace(/<\/main>/i,'</main>'+footer);
  if(rel.startsWith('letras/'))h=h.replace(/<button\b[^>]*data-fullscreen[^>]*>[\s\S]*?<\/button>/gi,'');
  h=h.replace(/<\/head>/i,'<link rel="stylesheet" href="/css/navegacao.css"><script defer src="/js/navegacao.js"></script></head>');
- fs.writeFileSync(f,h);count++;
+ h=h.replace(/href="(?:\.\.\/)*\/?adicionar-artista\/"/g,'href="/candidatura-ao-diretorio/"');fs.writeFileSync(f,h);count++;
  }}walk(out);return count;
 };

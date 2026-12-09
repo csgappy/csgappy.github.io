@@ -95,7 +95,7 @@ function rotulo(v){
   }
 }
 
-const letras=require("./letras-build.js")(ROOT,src.artistas,w,SITE,E,OUT);
+const letras=require("./letras-build.js")(ROOT,src.artistas,w,SITE,E,OUT,ICON);
 const catalogo=SEO.catalog(src.artistas,src.generos);
 
 function pagina(a){
@@ -275,7 +275,7 @@ ${bio||'<p class="meta">Biografia ainda não disponível.</p>'}
 
 ${[['Percurso profissional','percurso'],['Obras e projetos','obras'],['Prémios e distinções','distincoes'],['Referências','referencias']].map(([label,key])=>{const lines=String(a[key]||'').split(/\n/).map(x=>x.trim()).filter(Boolean);if(!lines.length)return '';return `<h2>${label}</h2><div class="bio"><ul>${lines.map(x=>`<li>${key==='referencias'&&/^https:\/\//.test(x)?`<a href="${E(x)}" target="_blank" rel="noopener noreferrer">${E(rotulo(x))}</a>`:E(x)}</li>`).join('')}</ul></div>`;}).join('')}
 ${catalogo.links(a)}
-${letras.perfil(a.id)}
+
 
 <div class="perfil-acoes">
 <button class="btn s" id="partilhar">Partilhar perfil</button>
