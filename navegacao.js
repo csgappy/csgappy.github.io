@@ -1,0 +1,22 @@
+/* CS GAPPY | https://csgappy.github.io/ | Navegação pública centralizada. */
+const fs=require('fs'),path=require('path');
+module.exports=function integrarNavegacao(out){
+ const home=fs.readFileSync(path.join(out,'index.html'),'utf8');
+ const absolute=s=>s.replace(/\b(href|src)="(?!https?:|\/|mailto:)([^" ]+)"/g,(_,k,v)=>`${k}="/${v}"`);
+ const header=absolute(home.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)[0]).replace('<header>','<header class="site-header">');
+ const footer=absolute(home.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/i)[0]).replace('<footer>','<footer class="site-footer">');
+ let count=0;
+ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory()){walk(f);continue;}if(!e.name.endsWith('.html'))continue;
+ const rel=path.relative(out,f).split(path.sep).join('/');
+ if(rel.startsWith('artistas/')||rel.startsWith('gestao/')||rel.startsWith('reclamar-perfil/')||rel==='artista.html'||rel.endsWith('revisao.html'))continue;
+ let h=fs.readFileSync(f,'utf8');if(!/<header\b/i.test(h)||!/<main\b/i.test(h)||!/<\/head>/i.test(h))continue;
+ const active=rel.startsWith('jogos/')?'/jogos/':rel.startsWith('letras/')?'/letras/':rel.startsWith('aniversarios/')?'/aniversarios/':rel.startsWith('personalidades/')||rel.startsWith('ilhas/')||rel.startsWith('generos/')?'/#diretorio':rel==='index.html'?'/#inicio':null;
+ const nav=active?header.replace(`href="${active}"`,`href="${active}" aria-current="${rel==='index.html'?'location':'page'}"`):header;
+ const old=h.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)[0];
+ const full=old.match(/<button\b[^>]*data-fullscreen[^>]*>[\s\S]*?<\/button>/i);
+ h=h.replace(old,()=>nav);if(full)h=h.replace(/<main\b[^>]*>/i,m=>m+'<div class="site-full-tools">'+full[0]+'</div>');
+ if(/<footer\b/i.test(h))h=h.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/i,()=>footer);else h=h.replace(/<\/main>/i,'</main>'+footer);
+ h=h.replace(/<\/head>/i,'<link rel="stylesheet" href="/css/navegacao.css"><script defer src="/js/navegacao.js"></script></head>');
+ fs.writeFileSync(f,h);count++;
+ }}walk(out);return count;
+};

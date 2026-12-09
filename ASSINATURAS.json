@@ -119,6 +119,11 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "css/navegacao.css",
+      "sha256": "e1be8d9394abce97d1b74ac6c1b7f75b9607bab689b8115f99ba4c13cc20edda",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "css/style.css",
       "sha256": "fd1bc5616074f3c95395b5b6c84f1be191976d807daee12c029d6add6c7ce71f",
       "assinatura": "interna"
@@ -1874,6 +1879,11 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "js/navegacao.js",
+      "sha256": "d7d0003f316f0e8bf393f74a23b993ec873319e1b57181527739b89848c683c8",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "js/novidades.js",
       "sha256": "65c59e2b8e6b2bbd0584dc3a9d1dfcc7cbdf164685a81eb18757aea6fa15af87",
       "assinatura": "interna"
@@ -1895,7 +1905,12 @@
     },
     {
       "ficheiro": "montar.js",
-      "sha256": "7e988d2060b73b90ec0f65aa57ff6b78b512ebc3f3847f2379628154f670375b",
+      "sha256": "91d784f0b9c89de78db21398aad6026b9775a74896adbba765dc8efad9c9c4ae",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "navegacao.js",
+      "sha256": "674f808abf8f270d900fdb630605763dbd80fe6b4bfd5288636094e76a2d0dc6",
       "assinatura": "interna"
     },
     {

@@ -44,6 +44,7 @@ function integrarAnalytics(dir) {
         }
     }
 }
+console.log("Navegação uniforme: " + require("./navegacao")(OUT) + " páginas");
 integrarAnalytics(OUT);
 
 console.log('OK: site público montado em ' + OUT);
