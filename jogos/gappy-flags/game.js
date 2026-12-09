@@ -17,3 +17,5 @@ function finish(reason){state='ended';cancelAnimationFrame(raf);const newBest=sc
 function qualify(result){return GappyRecords.qualify({result,api,refresh:values=>{rows=values;rank()},active:()=>result.run===run&&state==='ended'})}
 $('entry').onsubmit=async e=>{e.preventDefault();const result=ended;if(!result)return;await GappyRecords.save({...{result,api,refresh:values=>{rows=values;rank()},active:()=>result.run===run&&state==='ended'},name:$('nick').value.trim()})};
 $('exitRound').onclick=()=>{run++;state='idle';ended=null;immersive(false);$('message').textContent='Gappy Flags';$('start').textContent='Jogar';$('roundStats').hidden=true;$('entry').hidden=true;$('exitRound').hidden=true;$('notice').textContent='';$('answers').replaceChildren();$('flag').hidden=true;$('points').textContent=0};$('start').onclick=start;document.addEventListener('visibilitychange',()=>{if(!document.hidden&&state==='question')tick()});rank();refresh();
+
+GappyRecords.init({api,refresh:values=>{rows=values;rank()},active:()=>false});

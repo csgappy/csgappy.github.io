@@ -1,16 +1,14 @@
-// A fila pertence ao jogo, nunca ao ecrã de uma ronda.
-window.GappyRecords = (()=>{
- let queue=Promise.resolve(), pending=null;
- const name=()=>{try{return localStorage.getItem('gappy-nick')||''}catch{return ''}};
- const remember=n=>{try{localStorage.setItem('gappy-nick',n)}catch{}};
- const entry=()=>document.getElementById('entry');
- const notice=()=>document.getElementById('notice');
- const enqueue=fn=>{const task=queue.then(fn);queue=task.catch(()=>{});return task};
- function offer(active){if(active()&&pending){entry().hidden=false;entry().querySelector('button').disabled=false;document.getElementById('nick').value=name();notice().textContent='Regista o recorde de '+pending.result.score+' pontos.'}}
- function retain(o){if(!pending||o.result.score>=pending.result.score)pending=o}
- async function submit(o,n,automatic){try{const r=await o.api('save',{token:o.result.token,score:o.result.score,name:n});remember(n);o.refresh(r.rows);if(pending&&pending.result.score<=o.result.score)pending=null;if(o.active()){entry().hidden=true;notice().textContent=automatic?'Recorde atualizado automaticamente!':'Recorde registado!'}}catch(e){retain(o);if(o.active()){offer(o.active);notice().textContent='Não foi possível registar: '+e.message+' Podes tentar novamente.'}}}
- return {name,remember,offer,
- qualify(o){offer(o.active);if(!o.result.score)return;return enqueue(async()=>{try{const token=await o.result.session;if(!token)throw Error('Ranking indisponível.');o.result.token=token;const r=await o.api('check',{token,score:o.result.score});o.refresh(r.rows);if(!r.eligible)return;if(o.active())document.getElementById('message').textContent='Novo recorde para o Top 10!';const n=name();if(n)await submit(o,n,true);else{retain(o);offer(o.active)}}catch(e){if(o.active())notice().textContent=e.message}})},
- save(o){const candidate=pending;if(!candidate||!o.name)return;pending=null;entry().hidden=true;return enqueue(()=>submit({...candidate,active:o.active},o.name,false))}
- };
+// Shared record queue. No final request for scores already confirmed.
+window.GappyRecords=(()=>{
+ const game=location.pathname.split('/').filter(Boolean).pop(), key='gappy-pending-v3-'+game, ck='gappy-confirmed-'+game;
+ const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}, put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+ const name=()=>{try{return localStorage.getItem('gappy-nick')||''}catch{return ''}},remember=n=>{try{localStorage.setItem('gappy-nick',n)}catch{}};
+ let pending=get(key,null), confirmed=get(ck,0), busy=false, timer, delay=5000, context=null;
+ const el=id=>document.getElementById(id), active=()=>context&&context.active();
+ function offer(){if(active()&&pending&&!name()){el('entry').hidden=false;el('entry').querySelector('button').disabled=false;el('nick').value='';el('notice').textContent='Regista o recorde de '+pending.score+' pontos.'}}
+ function retain(p){if(!pending||p.score>pending.score){pending=p;put(key,pending)}}
+ function clear(p){if(pending&&pending.token===p.token){pending=null;put(key,null)}}
+ function retry(){clearTimeout(timer);timer=setTimeout(drain,delay+Math.random()*3000);delay=Math.min(delay*2,120000)}
+ async function drain(){if(busy||!pending||!context)return;const p=pending,n=name();if(!n){offer();return}busy=true;try{const r=await context.api('save',{token:p.token,score:p.score,name:n});context.refresh(r.rows);confirmed=Math.max(confirmed,r.confirmed||0);put(ck,confirmed);if(r.invalidName){remember('');offer();return}clear(p);delay=5000;if(active()){el('entry').hidden=true;el('notice').textContent=r.saved?'Recorde atualizado automaticamente!':r.expired?'Sessão expirada; recorde pessoal mantido.':'Classificação atualizada.'}}catch(e){if(active())el('notice').textContent='Recorde pendente. Nova tentativa automática.';retry();return}finally{busy=false}if(pending)drain()}
+ return {name,remember,offer,init(o){context=o;drain()},async qualify(o){context=o;offer();if(!o.result.score||o.result.score<=confirmed||o.result.score<=(pending?.score||0))return;const token=await o.result.session;if(!token){if(o.active())el('notice').textContent='Sessão indisponível; recorde pessoal mantido.';return}if(o.result.score<=confirmed)return;retain({token,score:o.result.score});if(name())drain();else offer()},save(o){const n=o.name;if(!/^[\p{L}\p{N} _.-]{1,16}$/u.test(n)||/^[. -]/.test(n)){el('notice').textContent='Usa 1 a 16 letras, números ou espaços.';return}remember(n);el('entry').hidden=true;drain()}};
 })();
