@@ -5,3 +5,18 @@
 .site-full-tools{display:flex;justify-content:flex-end;margin-bottom:12px}.site-full-tools button{font-size:.85rem;min-height:36px;padding:6px 12px}
 html:fullscreen .site-header,html:fullscreen .site-footer,.letras-expanded .site-header,.letras-expanded .site-footer,.arcade-immersive .site-header,.arcade-immersive .site-footer{display:none}
 @media(max-width:1100px){.site-header .burger{display:block}.site-header nav ul{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg2);padding:12px 20px;max-height:calc(100dvh - 66px);overflow:auto;border-bottom:1px solid var(--line)}.site-header nav ul.open{display:flex}.site-header nav a{display:block;padding:10px 14px}.site-header nav{flex:0 0 0}.site-header .burger{margin-left:auto}}
+/* CS GAPPY — cartões e navegação responsiva */
+#lista.grid{grid-template-columns:repeat(5,minmax(0,1fr))}#destaque.grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#lista .card .info{padding-right:12px}#lista .go{display:none}
+@media(max-width:1050px){#lista.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:800px){#lista.grid,#destaque.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){#lista.grid,#destaque.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools>*{min-width:0;max-width:100%}.tools input{flex-basis:100%}}
+select{color-scheme:dark}select option{background:#14243c;color:#fff}
+.birthday-card,.song-card,.game-card,.novidade,.related-songs a{position:relative;isolation:isolate;overflow:hidden;border-radius:18px;transition:transform .25s,border-color .25s,box-shadow .25s}
+@media(hover:hover) and (pointer:fine){.birthday-card:hover,.song-card:hover,.game-card:hover,.novidade:hover,.related-songs a:hover{transform:translateY(-4px);border-color:var(--sky);box-shadow:0 12px 35px #1769d255}.birthday-card:after,.song-card:after,.game-card:after,.novidade:after,.related-songs a:after{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;z-index:2;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0),rgba(117,185,245,.22),transparent);transition:opacity .25s}.birthday-card:hover:after,.song-card:hover:after,.game-card:hover:after,.novidade:hover:after,.related-songs a:hover:after{opacity:1}}
+.mobile-dock{display:none}
+@media(max-width:760px){body{padding-bottom:calc(86px + env(safe-area-inset-bottom))}.site-header .burger{display:none}.mobile-dock{display:flex;position:fixed;z-index:150;bottom:calc(8px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(96%,520px);justify-content:space-around;align-items:center;padding:8px 3px;border:1px solid #ffffff25;border-radius:24px;background:#0a1426dd;backdrop-filter:blur(18px);box-shadow:0 8px 30px #0006}.mobile-dock a,.mobile-dock button{display:flex;flex-direction:column;align-items:center;gap:3px;color:#c5d5ec;background:none;border:0;font:inherit;font-size:10px;padding:4px 2px;min-height:44px;text-decoration:none}.mobile-dock svg{width:22px;height:22px}.mobile-dock [aria-current]{color:#75b9f5}.site-header nav ul.open{position:fixed;top:auto;bottom:calc(82px + env(safe-area-inset-bottom));left:12px;right:12px;border-radius:20px;max-height:65dvh}.site-header .nav{height:56px;min-height:56px}html:fullscreen .mobile-dock,.arcade-immersive .mobile-dock{display:none}}
+@media(prefers-reduced-motion:reduce){.card,.birthday-card,.song-card,.game-card{transition:none!important;transform:none!important}}
+
+/* CS GAPPY — filtros consistentes */
+.tools select,.birthday-controls select,.letras-filtros select,.letras-search input{border-radius:24px!important;min-height:44px}.tools #cont[hidden]{display:none!important}.site-header~main [hidden]{display:none!important}

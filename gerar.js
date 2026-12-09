@@ -401,11 +401,21 @@ w('data/artistas.json',JSON.stringify({
 },null,1));
 
 w('index.html', SEO.home(fs.readFileSync(path.join(__dirname,'index.html'),'utf8'),catalogo));
+const home=fs.readFileSync(path.join(OUT,'index.html'),'utf8');
+ // Criar páginas independentes a partir das secções existentes, mantendo o HTML SEO.
+ const sections={personalidades:['diretorio'],areas:['areas'],sobre:['sobre','contacto']};
+ for(const [route,ids] of Object.entries(sections)){
+  const h=home.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,m=>{const keep=ids.map(id=>m.match(new RegExp('<section\\b[^>]*id="'+id+'"[^>]*>[\\s\\S]*?<\\/section>','i'))?.[0]||'').join('');return '<main>'+keep+'<div hidden aria-hidden="true">'+m.replace(/^<main[^>]*>|<\/main>$/gi,'').replace(new RegExp('<section\\b[^>]*id="(?:'+ids.join('|')+')"[^>]*>[\\s\\S]*?<\\/section>','gi'),'')+'</div></main>'});
+  // Os elementos auxiliares do app ficam ocultos; as secções visíveis são únicas.
+  const fixed=h.replace(/<title>[^<]*<\/title>/,`<title>${route==='sobre'?'Sobre':route==='areas'?'Áreas':'Personalidades'} | CS GAPPY</title>`).replace(/(<link[^>]*rel="canonical"[^>]*href=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/(<meta property="og:url" content=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/\b(href|src)="(?!https?:|\/|mailto:|#)([^" ]+)"/g,'$1="/$2"');
+  fs.mkdirSync(path.join(OUT,route),{recursive:true});w(route+'/index.html',fixed);
+ }
+
 const categorias=SEO.render(catalogo,w,OUT);
 
 const urls=[
   SITE+'/',
-  SITE+'/aniversarios/',
+  SITE+'/aniversarios/', SITE+'/personalidades/', SITE+'/areas/', SITE+'/sobre/',
   SITE+'/jogos/',
   SITE+'/jogos/flappy-gappy/',
   SITE+'/privacidade/',

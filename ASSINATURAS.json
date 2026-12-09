@@ -59,6 +59,11 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "areas/index.html",
+      "sha256": "1325fbe07aab2cb7a341ff73cc975ebea6418b50cd08b381c2e380319ef070c8",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "artista.html",
       "sha256": "0fe88d5ff71b012590af1f29a99aa882b32855569fa444e3b2a46c0e44820efd",
       "assinatura": "interna"
@@ -120,7 +125,7 @@
     },
     {
       "ficheiro": "css/navegacao.css",
-      "sha256": "e1be8d9394abce97d1b74ac6c1b7f75b9607bab689b8115f99ba4c13cc20edda",
+      "sha256": "b1b4096ec9d8ff06c50f67f0105b1a5ad3cebce7663110c11f590e3cf9e70426",
       "assinatura": "interna"
     },
     {
@@ -385,7 +390,7 @@
     },
     {
       "ficheiro": "gerar.js",
-      "sha256": "1027e3ff1386c8982798b0cf8f8e266316e54ff1442ead6b274acfb508288249",
+      "sha256": "1b9d109a1a5bc0b4ecbc7e8e48bc29f47ea7379e179654c21e6697fa6e391ce5",
       "assinatura": "interna"
     },
     {
@@ -710,7 +715,7 @@
     },
     {
       "ficheiro": "index.html",
-      "sha256": "a7c856dc6eb581f89c0e7a5551d78be23aa93897f378db6a89e63b2e2c0d9e51",
+      "sha256": "96db39d07142184323d658203eb9786bc4bdef3d918eb57248fe9b7718a4ba21",
       "assinatura": "interna"
     },
     {
@@ -1855,7 +1860,7 @@
     },
     {
       "ficheiro": "js/app.js",
-      "sha256": "c5079d1866aec652f9ad6dcb393128d01cd153de929536cfbae775c1084e0775",
+      "sha256": "d164030ffb04723b96e8c7d494a704328bb395d26b03f58096eed7d1688180ee",
       "assinatura": "interna"
     },
     {
@@ -1880,7 +1885,7 @@
     },
     {
       "ficheiro": "js/navegacao.js",
-      "sha256": "d7d0003f316f0e8bf393f74a23b993ec873319e1b57181527739b89848c683c8",
+      "sha256": "3aa8eb2b14663bb30aa39bdfabf1a8eda95a86f6d712cae42522af22bbd0eef2",
       "assinatura": "interna"
     },
     {
@@ -1905,12 +1910,17 @@
     },
     {
       "ficheiro": "montar.js",
-      "sha256": "91d784f0b9c89de78db21398aad6026b9775a74896adbba765dc8efad9c9c4ae",
+      "sha256": "50dd6464a889b70413e897b58a712b6a6a855fe8cf41045c5d6ab1b4aef5c155",
       "assinatura": "interna"
     },
     {
       "ficheiro": "navegacao.js",
-      "sha256": "674f808abf8f270d900fdb630605763dbd80fe6b4bfd5288636094e76a2d0dc6",
+      "sha256": "1e9cc30282c288f457882fdca19612e2e8a3239f1ebe83f637947dc31e53de46",
+      "assinatura": "interna"
+    },
+    {
+      "ficheiro": "personalidades/index.html",
+      "sha256": "0eb529ee6ee0cfc48123fe8c825cceb8a1dcb38a13861a8f99034216567786cf",
       "assinatura": "interna"
     },
     {
@@ -1935,7 +1945,12 @@
     },
     {
       "ficheiro": "sitemap.xml",
-      "sha256": "1a2d8cfa93b18dc274f62665d4653e3677ee6ab93b39db34e906b826cc097b63",
+      "sha256": "3168af31dc36e0782298d5358147aaed57390fb23a8f8557df449b7f8ff96e8c",
+      "assinatura": "inventário"
+    },
+    {
+      "ficheiro": "sobre/index.html",
+      "sha256": "dec4ad4cb67b9eb02190e39d615daafd7f409c4130687d4b7a57c6a061eae4b5",
       "assinatura": "interna"
     },
     {
@@ -1950,7 +1965,7 @@
     },
     {
       "ficheiro": "testes.js",
-      "sha256": "a7857156798cc3a9cbce0315f9be0713b965fa3f9b63a56ba5f683c889b86fb9",
+      "sha256": "3edba2721e4c975c415f58ff6138bd77df3971822195ea130ea68c2c6b955982",
       "assinatura": "interna"
     },
     {

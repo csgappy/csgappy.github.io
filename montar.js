@@ -4,7 +4,7 @@ const R = __dirname, OUT = path.resolve(process.argv[2] || path.join(R, '_site')
 
 const OBRIGATORIOS = ['index.html', 'sitemap.xml', 'robots.txt', 'css', 'js', 'data', 'artistas', 'personalidades', 'ilhas', 'generos'];
 
-const OPCIONAIS = ['artista.html', '404.html', 'favicon.svg', 'img', 'adicionar-artista', 'reclamar-perfil', 'gestao', 'privacidade', 'aniversarios', 'jogos', 'letras', 'google881f308692600ead.html'];
+const OPCIONAIS = ['artista.html', '404.html', 'favicon.svg', 'img', 'adicionar-artista', 'reclamar-perfil', 'gestao', 'privacidade', 'aniversarios', 'areas', 'sobre', 'jogos', 'letras', 'google881f308692600ead.html'];
 
 const INDEXNOW = '34ed40b0f4724123ad803ff56ada9143';
 

@@ -4,8 +4,8 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const ILHAS=['Santa Maria','São Miguel','Terceira','Graciosa','São Jorge','Pico','Faial','Flores','Corvo','Várias ilhas'];
 let D={generos:[],artistas:[]},base=[],gen='';
 function card(a,i){
-  const img=a.foto?`<img src="${esc(a.foto)}" alt="Foto de ${esc(a.nome)}" loading="lazy">`:`<b>${esc([...a.nome][0])}</b>`;
-  return `<a class="card" style="--h:${190+i*37}" href="personalidades/${encodeURIComponent(a.id)}/"><div class="ph"><span class="num">${String(i+1).padStart(2,'0')}</span>${a.ilha?`<span class="isl">${esc(a.ilha)}</span>`:''}${img}</div><div class="info"><h3>${esc(a.nome)}${CSG.selo(a)}</h3><span class="tag">${esc(D.areas.find(x=>x.id===a.areaPrincipal)?.nome||'Música')}</span>${a.demo?'<span class="tag demo">DEMO</span>':''}<span class="go" aria-hidden="true">→</span></div></a>`;
+  const img=a.foto?`<img src="${esc(a.foto.startsWith('http')?a.foto:'/'+a.foto)}" alt="Foto de ${esc(a.nome)}" loading="lazy">`:`<b>${esc([...a.nome][0])}</b>`;
+  return `<a class="card" style="--h:${190+i*37}" href="/personalidades/${encodeURIComponent(a.id)}/"><div class="ph"><span class="num">${String(i+1).padStart(2,'0')}</span>${a.ilha?`<span class="isl">${esc(a.ilha)}</span>`:''}${img}</div><div class="info"><h3>${esc(a.nome)}${CSG.selo(a)}</h3><span class="tag">${esc(D.areas.find(x=>x.id===a.areaPrincipal)?.nome||'Música')}</span>${a.demo?'<span class="tag demo">DEMO</span>':''}<span class="go" aria-hidden="true">→</span></div></a>`;
 }
 function render(){
   const r=filtrar(base,{q:$('#q').value,gen:$('#gen').value,area:$('#area').value,esp:$('#esp').value,ilha:$('#ilha').value,campos:Object.fromEntries([...$('#filtros-area').querySelectorAll('select')].map(x=>[x.dataset.campo,x.value]))});
@@ -13,20 +13,20 @@ function render(){
   $('#cont').textContent=r.length+' personalidade(s)';
   document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.g===gen));
 }
-function ordem(){const m=$('#ordem').value;base=ordenar(D.artistas,m);$('#baralhar').hidden=m!=='aleatorios';render()}
-fetch('data/artistas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+function ordem(){const m=$('#ordem').value;base=ordenar(D.artistas,m);render()}
+fetch('/data/artistas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   d.artistas=d.artistas.filter(x=>x&&x.id&&x.nome&&!x.demo);D=d;$('#n1').textContent=d.artistas.length;$('#n2').textContent=d.areas.length;CSGBirthday.home(d.artistas);
-  $('#destaque').innerHTML=baralhar(d.artistas).slice(0,5).map(card).join('');
-  const ilhas=ILHAS.filter(i=>d.artistas.some(a=>a.ilha===i));
+  $('#destaque').innerHTML=baralhar(d.artistas).slice(0,8).map(card).join('');
+  const ilhas=ILHAS;
   $('#ilha').innerHTML='<option value="">Todas as ilhas</option>'+ilhas.map(i=>`<option>${esc(i)}</option>`).join('');
   $('#area').replaceChildren(new Option('Todas as áreas',''),...d.areas.map(x=>new Option(x.nome,x.id)));
   function areaChange(){const a=d.areas.find(x=>x.id===$('#area').value);$('#esp').replaceChildren(new Option('Todas as especialidades',''),...(a?.especialidades||[]).map(x=>new Option(x,x)));$('#esp').hidden=true;$('#gen').replaceChildren(new Option('Todos os géneros',''),...d.generos.map(x=>new Option(x,x)));$('#gen').hidden=a?.id!=='musica';gen=a?.id||'';const box=$('#filtros-area');box.replaceChildren();for(const k of a?.filtros||[]){const sel=document.createElement('select');sel.dataset.campo=k;sel.setAttribute('aria-label',k);const vals=[...new Set(d.artistas.filter(p=>p.areaPrincipal===a.id||(p.areasSecundarias||[]).includes(a.id)).map(p=>(p.areaPrincipal===a.id?p.camposArea:p.camposSecundarios?.[a.id])?.[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt'));sel.replaceChildren(new Option(k+' — todos',''),...vals.map(v=>new Option(v,v)));sel.onchange=render;box.append(sel);}render()}
   $('#area').onchange=areaChange;$('#esp').onchange=render;$('#gen').onchange=render;
-  $('#chips').innerHTML=`<button class="chip" data-g="" aria-pressed="true">Todos</button>`+d.areas.map(g=>`<button class="chip" data-g="${esc(g.id)}" aria-pressed="false"><img width="24" height="24" alt="" src="${esc(g.selo)}"> ${esc(g.nome)}</button>`).join('');
-  $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;gen=b.dataset.g;$('#area').value=gen;areaChange();$('#diretorio').scrollIntoView()};
-  $('#q').oninput=render;$('#ilha').onchange=render;$('#ordem').onchange=ordem;$('#baralhar').onclick=ordem;
-  const rb=$('#rnd');rb.disabled=false;rb.onclick=()=>{let u='';try{u=sessionStorage.getItem('csg-ult')||''}catch(e){}const a=outro(d.artistas,u);if(!a)return;try{sessionStorage.setItem('csg-ult',a.id)}catch(e){}location.href='personalidades/'+encodeURIComponent(a.id)+'/'};
-  areaChange();ordem();
+  $('#chips').innerHTML=`<button class="chip" data-g="" aria-pressed="true">Todos</button>`+d.areas.map(g=>`<button class="chip" data-g="${esc(g.id)}" aria-pressed="false"><img width="24" height="24" alt="" src="${esc(g.selo.startsWith('/')?g.selo:'/'+g.selo)}"> ${esc(g.nome)}</button>`).join('');
+  $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;gen=b.dataset.g;$('#area').value=gen;areaChange();location.href='/personalidades/?area='+encodeURIComponent(gen)};
+  $('#q').oninput=render;$('#ilha').onchange=render;$('#ordem').onchange=ordem;$('#baralhar').onclick=()=>{$('#ordem').value='aleatorios';ordem()};
+  const rb=$('#rnd');rb.disabled=false;rb.onclick=()=>{let u='';try{u=sessionStorage.getItem('csg-ult')||''}catch(e){}const a=outro(d.artistas,u);if(!a)return;try{sessionStorage.setItem('csg-ult',a.id)}catch(e){}location.href='/personalidades/'+encodeURIComponent(a.id)+'/'};
+  const requested=new URLSearchParams(location.search).get('area');if(requested&&d.areas.some(a=>a.id===requested))$('#area').value=requested;areaChange();ordem();
 }).catch(()=>{$('#lista').innerHTML='<p class="empty">Não foi possível carregar as personalidades. Usa o GitHub Pages ou um servidor local.</p>'});
 $('.burger').onclick=e=>{const o=$('#menu').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
 $('#menu').onclick=e=>{if(e.target.tagName==='A')$('#menu').classList.remove('open')};
