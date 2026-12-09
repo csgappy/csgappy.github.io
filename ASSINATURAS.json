@@ -99,13 +99,28 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "css/fonts/OFL.txt",
+      "sha256": "72d8278fffbdae01b669a161ca4a4709d16e80cf681841b0e9ee574e7dc9752f",
+      "assinatura": "recurso de terceiros — OFL"
+    },
+    {
+      "ficheiro": "css/fonts/dm-sans-italic.woff2",
+      "sha256": "263ef0ce7a336e6104f61f986a6ed2931873968eaa77a4632b95a62e37fa7511",
+      "assinatura": "recurso de terceiros — OFL"
+    },
+    {
+      "ficheiro": "css/fonts/dm-sans.woff2",
+      "sha256": "e73678b84d2df18a99874a96a600c621e06034a00481deeeb86090cd5075182c",
+      "assinatura": "recurso de terceiros — OFL"
+    },
+    {
       "ficheiro": "css/letras.css",
-      "sha256": "987a52c1dd6dd48da94a687a806c17ec4e052c1060c4a3349aac99a2e00aa2f6",
+      "sha256": "d9e0ec418601a3e16d690e8277c90a578d05319f4ca4da3cca8d2475b4269df6",
       "assinatura": "interna"
     },
     {
       "ficheiro": "css/style.css",
-      "sha256": "6273d77a3ca300d35c842efbd91090006b81fcf7a790784c0a6fc590de83a0a4",
+      "sha256": "fd1bc5616074f3c95395b5b6c84f1be191976d807daee12c029d6add6c7ce71f",
       "assinatura": "interna"
     },
     {
@@ -1855,7 +1870,7 @@
     },
     {
       "ficheiro": "js/letras.js",
-      "sha256": "86bca7c39c552f6088beb2c5cdaa56266a950596a68356df05137d43f08bceff",
+      "sha256": "7ae3f18ea8b1a0e50b68f27e45db8ccc5a5e3838e9bbd8950315ef5ec2564183",
       "assinatura": "interna"
     },
     {
@@ -1875,7 +1890,7 @@
     },
     {
       "ficheiro": "letras-build.js",
-      "sha256": "4ad9dd85d00a6d6cc01db5d6e577d0da508ebafb1442c68cbfe4636350bcbac9",
+      "sha256": "a0ae4b7525fba7155774cac6e5fd86d2b5ee5a8df48f19952258095efad5d8ba",
       "assinatura": "interna"
     },
     {
