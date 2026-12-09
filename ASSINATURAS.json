@@ -100,7 +100,7 @@
     },
     {
       "ficheiro": "css/letras.css",
-      "sha256": "e759d2241193a79939d1d372b20835f746066573d2964042c1b7fc0a28cd6fe9",
+      "sha256": "987a52c1dd6dd48da94a687a806c17ec4e052c1060c4a3349aac99a2e00aa2f6",
       "assinatura": "interna"
     },
     {
@@ -1849,6 +1849,11 @@
       "assinatura": "interna"
     },
     {
+      "ficheiro": "js/letras-full.js",
+      "sha256": "dbee7f6821a5bb9a4bbd37919b2d05e23bef2f85d8ef7738c3a3836444dc2013",
+      "assinatura": "interna"
+    },
+    {
       "ficheiro": "js/letras.js",
       "sha256": "86bca7c39c552f6088beb2c5cdaa56266a950596a68356df05137d43f08bceff",
       "assinatura": "interna"
@@ -1870,7 +1875,7 @@
     },
     {
       "ficheiro": "letras-build.js",
-      "sha256": "141e69df8502d7f7ea522e69bba9d774e63f5b93ee2aeac49ebbfe2496b796c3",
+      "sha256": "4ad9dd85d00a6d6cc01db5d6e577d0da508ebafb1442c68cbfe4636350bcbac9",
       "assinatura": "interna"
     },
     {
@@ -1910,7 +1915,7 @@
     },
     {
       "ficheiro": "testes-letras.js",
-      "sha256": "61afc0eb2c467beb5964d1a1a353aa15a5c6aea4924cc656aee03c27d560593e",
+      "sha256": "8b95748d44fb20f96324a3b225401f139b9eba96d9b065f3075abc2db0f8e8cf",
       "assinatura": "interna"
     },
     {
