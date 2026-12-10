@@ -238,6 +238,23 @@
       }
     },
     {
+      "id": "UCqNmUpKWDSRBMs9rSYw-J3Q",
+      "name": "DOCE SINFONIA",
+      "profiles": [],
+      "video": {
+        "video": "KYZKf8oNax8",
+        "title": "DOCE SINFONIA-5 DE DEZEMBRO-AUTORIA PEDRO CARREIRO",
+        "published": "2026-12-10T02:09:41Z",
+        "thumbnail": "https://i.ytimg.com/vi/KYZKf8oNax8/hqdefault.jpg"
+      },
+      "short": {
+        "video": "eh2JOAN7JM8",
+        "title": "ESTÚDIO DE GRAVAÇÃO STUDIO SONG DO PRODUTOR JOSÉ CARLOS MONTEIRO",
+        "published": "2026-11-29T11:17:54Z",
+        "thumbnail": "https://i.ytimg.com/vi/eh2JOAN7JM8/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UCqo-EqB68UCSsz2IJhsDYHw",
       "name": "𝐇𝐄𝐋𝐃𝐄𝐑 𝐂𝐔𝐍𝐇𝐀 ",
       "profiles": [],
@@ -396,5 +413,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:14:33.602Z"
+  "updatedAt": "2026-12-10T11:15:02.366Z"
 }
