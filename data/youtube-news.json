@@ -359,6 +359,18 @@
       }
     },
     {
+      "id": "UCtoF6iECUy4HjAFYBR_QOgg",
+      "name": "Xirita",
+      "profiles": [],
+      "video": {
+        "video": "ZxKIDM6PNFg",
+        "title": "Xirita- Veneno 🦠",
+        "published": "2021-08-21T18:19:54Z",
+        "thumbnail": "https://i.ytimg.com/vi/ZxKIDM6PNFg/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
       "id": "UCTXWk72QvFuxUmqogcXKLIw",
       "name": "Ryo Mindel",
       "profiles": [
@@ -471,5 +483,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:18:32.339Z"
+  "updatedAt": "2026-12-10T11:19:02.718Z"
 }
