@@ -46,5 +46,20 @@ function integrarAnalytics(dir) {
 }
 console.log("Navegação uniforme: " + require("./navegacao")(OUT) + " páginas");
 integrarAnalytics(OUT);
+// CS GAPPY — favicon oficial em todas as páginas, incluindo as geradas futuramente.
+function integrarFavicon(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const file = path.join(dir, entry.name);
+        if (entry.isDirectory()) integrarFavicon(file);
+        else if (entry.name.endsWith('.html')) {
+            const html = fs.readFileSync(file, 'utf8');
+            if (!/<\/head\s*>/i.test(html)) continue; // preservar ficheiros de validação Google
+            const clean = html.replace(/<link\b[^>]*\brel\s*=\s*["'](?:shortcut icon|icon|apple-touch-icon(?:-precomposed)?)["'][^>]*>/gi, '');
+            fs.writeFileSync(file, clean.replace(/<\/head\s*>/i, '<link rel="icon" href="/img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/marca/favicon.png"></head>'));
+        }
+    }
+}
+integrarFavicon(OUT);
+
 
 console.log('OK: site público montado em ' + OUT);
