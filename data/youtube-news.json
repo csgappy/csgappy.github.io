@@ -2,6 +2,18 @@
   "project": "CS GAPPY",
   "channels": [
     {
+      "id": "UC24eU4RZOIsX5RSVVeeRfCA",
+      "name": "Young JJ",
+      "profiles": [],
+      "video": {
+        "video": "sL6yQcmnB34",
+        "title": "Young JJ - CAICOS",
+        "published": "2026-08-08T04:13:16Z",
+        "thumbnail": "https://i.ytimg.com/vi/sL6yQcmnB34/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
       "id": "UC5DMRwiH6Q7KKB_LRB5tFCg",
       "name": "Valério",
       "profiles": [],
@@ -495,5 +507,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:20:18.290Z"
+  "updatedAt": "2026-12-10T11:20:36.709Z"
 }
