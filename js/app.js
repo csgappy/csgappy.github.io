@@ -17,19 +17,22 @@ function render(){
 }
 function ordem(){const m=$('#ordem').value;base=ordenar(D.artistas,m);render()}
 fetch('/data/artistas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  d.artistas=d.artistas.filter(x=>x&&x.id&&x.nome&&!x.demo);D=d;$('#n1').textContent=d.artistas.length;$('#n2').textContent=d.areas.length;CSGBirthday.home(d.artistas);
-  $('#destaque').innerHTML=baralhar(d.artistas).slice(0,8).map(card).join('');
+  d.artistas=d.artistas.filter(x=>x&&x.id&&x.nome&&!x.demo);D=d;if($('#n1'))$('#n1').textContent=d.artistas.length;if($('#n2'))$('#n2').textContent=d.areas.length;CSGBirthday.home(d.artistas);
+  if($('#destaque'))$('#destaque').innerHTML=baralhar(d.artistas).slice(0,10).map(card).join('');
+  const rb=$('#rnd');if(rb){rb.disabled=false;rb.onclick=()=>{let u='';try{u=sessionStorage.getItem('csg-ult')||''}catch(e){}const a=outro(d.artistas,u);if(!a)return;try{sessionStorage.setItem('csg-ult',a.id)}catch(e){}location.href='/personalidades/'+encodeURIComponent(a.id)+'/'}};
+  if($('#chips')){
+  $('#chips').innerHTML=`<button class="chip" data-g="" aria-pressed="true">Todos</button>`+d.areas.map(g=>`<button class="chip" data-g="${esc(g.id)}" aria-pressed="false"><img width="24" height="24" alt="" src="${esc(g.selo.startsWith('/')?g.selo:'/'+g.selo)}"> ${esc(g.nome)}</button>`).join('');
+  $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;location.href='/personalidades/?area='+encodeURIComponent(b.dataset.g)};
+  }
+  if(!$('#lista'))return;
   const ilhas=ILHAS;
   $('#ilha').innerHTML='<option value="">Todas as ilhas</option>'+ilhas.map(i=>`<option>${esc(i)}</option>`).join('');
   $('#area').replaceChildren(new Option('Todas as áreas',''),...d.areas.map(x=>new Option(x.nome,x.id)));
   function areaChange(){const a=d.areas.find(x=>x.id===$('#area').value);$('#esp').replaceChildren(new Option('Todas as especialidades',''),...(a?.especialidades||[]).map(x=>new Option(x,x)));$('#esp').hidden=true;$('#gen').replaceChildren(new Option('Todos os géneros',''),...d.generos.map(x=>new Option(x,x)));$('#gen').hidden=a?.id!=='musica';gen=a?.id||'';const box=$('#filtros-area');box.replaceChildren();for(const k of a?.filtros||[]){const sel=document.createElement('select');sel.dataset.campo=k;sel.setAttribute('aria-label',k);const vals=[...new Set(d.artistas.filter(p=>p.areaPrincipal===a.id||(p.areasSecundarias||[]).includes(a.id)).map(p=>(p.areaPrincipal===a.id?p.camposArea:p.camposSecundarios?.[a.id])?.[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt'));sel.replaceChildren(new Option(k+' — todos',''),...vals.map(v=>new Option(v,v)));sel.onchange=render;box.append(sel);}render()}
   $('#area').onchange=areaChange;$('#esp').onchange=render;$('#gen').onchange=render;
-  $('#chips').innerHTML=`<button class="chip" data-g="" aria-pressed="true">Todos</button>`+d.areas.map(g=>`<button class="chip" data-g="${esc(g.id)}" aria-pressed="false"><img width="24" height="24" alt="" src="${esc(g.selo.startsWith('/')?g.selo:'/'+g.selo)}"> ${esc(g.nome)}</button>`).join('');
-  $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;gen=b.dataset.g;$('#area').value=gen;areaChange();location.href='/personalidades/?area='+encodeURIComponent(gen)};
   $('#q').oninput=render;$('#ilha').onchange=render;$('#ordem').onchange=ordem;$('#baralhar').onclick=()=>{$('#ordem').value='aleatorios';ordem()};
-  const rb=$('#rnd');rb.disabled=false;rb.onclick=()=>{let u='';try{u=sessionStorage.getItem('csg-ult')||''}catch(e){}const a=outro(d.artistas,u);if(!a)return;try{sessionStorage.setItem('csg-ult',a.id)}catch(e){}location.href='/personalidades/'+encodeURIComponent(a.id)+'/'};
   const requested=new URLSearchParams(location.search).get('area');if(requested&&d.areas.some(a=>a.id===requested))$('#area').value=requested;areaChange();ordem();
-}).catch(()=>{$('#lista').innerHTML='<p class="empty">Não foi possível carregar as personalidades. Usa o GitHub Pages ou um servidor local.</p>'});
+}).catch(()=>{const target=$('#lista')||$('#destaque')||$('#chips');if(target)target.innerHTML='<p class="empty">Não foi possível carregar as personalidades. Usa o GitHub Pages ou um servidor local.</p>'});
 $('.burger').onclick=e=>{const o=$('#menu').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
 $('#menu').onclick=e=>{if(e.target.tagName==='A')$('#menu').classList.remove('open')};
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});

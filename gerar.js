@@ -315,7 +315,7 @@ const ad=path.join(OUT,dir);
 
 if(fs.existsSync(ad)){
   for(const d of fs.readdirSync(ad)){
-    if(!ids.has(d)){
+    if(d!=='index.html'&&!ids.has(d)){
       fs.rmSync(path.join(ad,d),{
         recursive:true,
         force:true
@@ -402,64 +402,16 @@ w('data/artistas.json',JSON.stringify({
 
 },null,1));
 
-w('index.html', SEO.home(fs.readFileSync(path.join(__dirname,'index.html'),'utf8'),catalogo));
-const home=fs.readFileSync(path.join(OUT,'index.html'),'utf8');
- // Criar páginas independentes a partir das secções existentes, mantendo o HTML SEO.
- const sections={personalidades:['diretorio'],areas:['areas'],sobre:['sobre','contacto']};
- for(const [route,ids] of Object.entries(sections)){
-  const h=home.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,m=>{const keep=ids.map(id=>m.match(new RegExp('<section\\b[^>]*id="'+id+'"[^>]*>[\\s\\S]*?<\\/section>','i'))?.[0]||'').join('');return '<main>'+keep+'<div hidden aria-hidden="true">'+m.replace(/^<main[^>]*>|<\/main>$/gi,'').replace(new RegExp('<section\\b[^>]*id="(?:'+ids.join('|')+')"[^>]*>[\\s\\S]*?<\\/section>','gi'),'')+'</div></main>'});
-  // Os elementos auxiliares do app ficam ocultos; as secções visíveis são únicas.
-  let fixed=h.replace(/<title>[^<]*<\/title>/,`<title>${route==='sobre'?'Sobre':route==='areas'?'Áreas':'Personalidades'} | CS GAPPY</title>`).replace(/(<link[^>]*rel="canonical"[^>]*href=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/(<meta property="og:url" content=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/\b(href|src)="(?!https?:|\/|mailto:|#)([^" ]+)"/g,'$1="/$2"');
-  // CS GAPPY — layout exclusivo do diretório, preservado em cada geração.
-  if(route==='personalidades'){
-    fixed=fixed.replace(/<p class="eyebrow">Diretório<\/p><h2>Todas as personalidades<\/h2><p class="sub">Pesquisa por nome, ilha, área ou especialidade\.<\/p>/,'<h1 class="directory-sr-only">Todas as personalidades</h1>');
-    fixed=fixed.replace('</head>',`<style>/* CS GAPPY — layout do diretório */
-#diretorio.dir{padding:28px 0 48px}
-#diretorio>.wrap{max-width:1600px}
-#diretorio .directory-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-#diretorio #lista.grid{grid-template-columns:repeat(5,minmax(0,1fr))}
-@media(max-width:1199px){#diretorio #lista.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:950px){#diretorio #lista.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){#diretorio #lista.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#diretorio.dir{padding-top:20px}}
-</style></head>`);
-  }
-  // CS GAPPY — página institucional independente, sem alterar a página inicial.
-  if(route==='sobre'){
-    const features=[
-      ['Personalidades','Perfis, biografias, especialidades e ligações oficiais de personalidades açorianas.','/personalidades/'],
-      ['Aniversários','Consulta datas de aniversário e descobre quem celebra o seu dia.','/aniversarios/'],
-      ['Letras','Explora letras de músicas açorianas e contribui para a sua divulgação e preservação.','/letras/'],
-      ['YouTube News','Acompanha os vídeos e Shorts recentes dos canais incluídos na plataforma.','/youtube-news/'],
-      ['Jogos','Experimenta jogos gratuitos e desafios de geografia, bandeiras e futebol.','/jogos/']
-    ];
-    fixed=fixed.replace(/<main>[\s\S]*?<\/main>/i,`<main id="main" class="about-page"><div class="wrap about-wrap">
-      <section class="about-intro"><h1>Sobre o CS GAPPY</h1><p>O CS GAPPY é uma plataforma digital independente e gratuita dedicada à divulgação de personalidades, música e cultura dos Açores.</p><p>O objetivo é reunir informação dispersa, facilitar a descoberta de talentos das nove ilhas e dar visibilidade a diferentes percursos, independentemente da sua notoriedade ou dimensão.</p></section>
-      <section aria-labelledby="about-explore"><h2 id="about-explore">Explora a plataforma</h2><div class="about-features">${features.map(([name,desc,url])=>`<a class="about-feature" href="${url}"><h3>${name}</h3><p>${desc}</p><span aria-hidden="true">Explorar →</span></a>`).join('')}</div></section>
-      <section aria-labelledby="about-join"><h2 id="about-join">Participa no projeto</h2><div class="about-features about-participation"><article class="about-feature"><h3>Candidatura ao diretório</h3><p>Tens ligação aos Açores e desenvolves atividade numa das áreas do diretório? Envia a tua candidatura. As submissões são avaliadas antes da publicação.</p><a class="btn p" href="/candidatura-ao-diretorio/">Enviar candidatura</a></article><article class="about-feature"><h3>Submeter uma letra</h3><p>Contribui com letras de músicas açorianas para avaliação e eventual publicação na plataforma.</p><a class="btn p" href="/submeter-uma-letra/">Enviar letra</a></article></div></section>
-      <section class="about-note"><h2>Informação e privacidade</h2><p>A inclusão no diretório é gratuita. Para informações sobre candidaturas, correção ou remoção de dados, consulta as <a href="/adicionar-artista/">informações sobre candidaturas</a> e a <a href="/privacidade/">política de privacidade</a>.</p></section>
-    </div></main>`);
-    fixed=fixed.replace(/<script\b[^>]*src="\/js\/(?:app|aniversarios|util)\.js[^" ]*"[^>]*><\/script>/g,'');
-    fixed=fixed.replace('</head>',`<style>/* CS GAPPY — Sobre, layout responsivo */
-.about-page .about-wrap{max-width:1600px;padding:32px 24px 48px}
-.about-page section{padding:0;margin:0 0 32px}
-.about-page h1{font-size:clamp(1.8rem,3vw,2.7rem);margin-bottom:16px}
-.about-page h2{font-size:clamp(1.3rem,2vw,1.65rem);margin-bottom:16px}
-.about-page p{color:#d4e3f7;line-height:1.65;overflow-wrap:anywhere}
-.about-intro p{max-width:90ch;margin:0 0 10px}
-.about-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.about-feature{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;padding:22px;border:1px solid var(--line);border-radius:16px;background:rgba(15,28,47,.65);text-decoration:none;color:inherit}
-.about-feature h3{font-size:1.12rem;color:var(--sky)}
-.about-feature span{margin-top:auto;color:var(--sky)}
-a.about-feature:hover,a.about-feature:focus-visible{border-color:var(--sky)}
-.about-participation{grid-template-columns:repeat(2,minmax(0,1fr))}
-.about-feature .btn{margin-top:auto;white-space:normal;text-align:center}
-.about-page .about-note{margin-bottom:0}
-@media(max-width:1000px){.about-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.about-page .about-wrap{padding:24px 16px 32px}.about-features{grid-template-columns:1fr}.about-feature{padding:18px}.about-page section{margin-bottom:24px}}
-</style></head>`);
-  }
-  fs.mkdirSync(path.join(OUT,route),{recursive:true});w(route+'/index.html',fixed);
- }
+// CS GAPPY — páginas independentes; o início não contém cópias ocultas do diretório.
+const homeTemplate=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
+const aboutTemplate=fs.readFileSync(path.join(__dirname,'sobre/index.html'),'utf8');
+const aboutBody=aboutTemplate.match(/<main id="main" class="about-page">([\s\S]*?)<\/main>/)[1].replace('<h1>','<h2 class="home-about-title">').replace('</h1>','</h2>');
+const homeSynced=homeTemplate.replace(/<section id="sobre" class="about-page">[\s\S]*?(?=<\/main>)/,()=>'<section id="sobre" class="about-page">'+aboutBody+'</section>\n');
+w('index.html',SEO.home(homeSynced,catalogo));
+for(const route of ['personalidades','areas','sobre']){
+ const template=fs.readFileSync(path.join(__dirname,route,'index.html'),'utf8');
+ w(route+'/index.html',route==='personalidades'?SEO.home(template,catalogo):template);
+}
 
 const categorias=SEO.render(catalogo,w,OUT);
 
