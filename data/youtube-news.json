@@ -2,6 +2,23 @@
   "project": "CS GAPPY",
   "channels": [
     {
+      "id": "UC-_fps_qCHcYM7D5s2yftRg",
+      "name": "itzjotap ",
+      "profiles": [],
+      "video": {
+        "video": "7EOm1uaKbtQ",
+        "title": "itzjotap - VULGO",
+        "published": "2026-10-30T20:00:33Z",
+        "thumbnail": "https://i.ytimg.com/vi/7EOm1uaKbtQ/hqdefault.jpg"
+      },
+      "short": {
+        "video": "p-J9ZxhJfIU",
+        "title": "itzjotap - amor passageiro (prévia). Lanço essa esta semana? Ou, na próxima? Não seiiii 😭😭",
+        "published": "2026-07-08T22:03:12Z",
+        "thumbnail": "https://i.ytimg.com/vi/p-J9ZxhJfIU/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UC24eU4RZOIsX5RSVVeeRfCA",
       "name": "Young JJ",
       "profiles": [],
@@ -507,5 +524,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:20:36.709Z"
+  "updatedAt": "2026-12-10T11:21:24.223Z"
 }
