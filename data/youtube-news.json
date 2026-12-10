@@ -275,6 +275,23 @@
       }
     },
     {
+      "id": "UCww92RNTNTLnffHzzJ4qU_w",
+      "name": "GUII",
+      "profiles": [],
+      "video": {
+        "video": "vnEY4o8Tvaw",
+        "title": "GUII x DUBOX x SHINY - AirMAX$",
+        "published": "2024-07-22T00:35:52Z",
+        "thumbnail": "https://i.ytimg.com/vi/vnEY4o8Tvaw/hqdefault.jpg"
+      },
+      "short": {
+        "video": "BkVYFAQGW54",
+        "title": "“Passaporte” ft. Jessica Sousa - 9 de março 21h00",
+        "published": "2023-03-04T19:49:35Z",
+        "thumbnail": "https://i.ytimg.com/vi/BkVYFAQGW54/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UCXXBpY-C87veG23ZoZsmtYQ",
       "name": "SHINY",
       "profiles": [
@@ -309,5 +326,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:10:39.006Z"
+  "updatedAt": "2026-12-10T11:11:23.375Z"
 }
