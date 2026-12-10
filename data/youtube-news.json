@@ -2,6 +2,23 @@
   "project": "CS GAPPY",
   "channels": [
     {
+      "id": "UC5DMRwiH6Q7KKB_LRB5tFCg",
+      "name": "Valério",
+      "profiles": [],
+      "video": {
+        "video": "pSXRsRgLEYA",
+        "title": "VALÉRIO - Azeviche",
+        "published": "2026-01-30T19:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/pSXRsRgLEYA/hqdefault.jpg"
+      },
+      "short": {
+        "video": "4JhkW4xb4NQ",
+        "title": "Novo single \"AZ\" já está disponível.            #azores #hiphop",
+        "published": "2024-06-23T11:42:31Z",
+        "thumbnail": "https://i.ytimg.com/vi/4JhkW4xb4NQ/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UC6ex37Vv6pVbyW72vod7xRQ",
       "name": "D6 Mc",
       "profiles": [],
@@ -413,5 +430,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:15:02.366Z"
+  "updatedAt": "2026-12-10T11:15:35.600Z"
 }
