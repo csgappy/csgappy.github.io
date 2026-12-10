@@ -148,6 +148,23 @@
       }
     },
     {
+      "id": "UCLrcZc36nun2OS9pQvyeHKA",
+      "name": "®️ K E B R A D A",
+      "profiles": [],
+      "video": {
+        "video": "CDa4zHPEkw0",
+        "title": "ZERO MISTURAS - CoutoKBD ( prod.Pamp)",
+        "published": "2025-11-29T13:02:24Z",
+        "thumbnail": "https://i.ytimg.com/vi/CDa4zHPEkw0/hqdefault.jpg"
+      },
+      "short": {
+        "video": "8xT6c5CkIdo",
+        "title": "🚨🚨🚨KBD - PSG 🚨🚨🚨",
+        "published": "2024-05-21T15:43:29Z",
+        "thumbnail": "https://i.ytimg.com/vi/8xT6c5CkIdo/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UCmBI8bSlgJXl0AQp6OZS70g",
       "name": "Espama Trincana",
       "profiles": [
@@ -355,5 +372,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:12:08.174Z"
+  "updatedAt": "2026-12-10T11:12:22.981Z"
 }
