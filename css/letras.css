@@ -17,3 +17,16 @@
 
 /* CS GAPPY — mini perfis e ligações musicais */
 .lyric-artists{display:grid;gap:10px}.lyric-artist{display:flex;align-items:center;gap:12px;padding:10px;border:1px solid #28446b;border-radius:14px;color:#fff;text-decoration:none;min-width:0}.lyric-avatar{width:54px;height:54px;flex:none;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:#203c60}.lyric-avatar img{width:100%;height:100%;object-fit:cover}.lyric-artist:hover{border-color:#79baff}.letras-grid aside .links{display:flex;flex-wrap:wrap;gap:8px}.letras-grid aside .plat{border-radius:999px}.lyric-artist span:last-child{overflow-wrap:anywhere}
+
+/* CS GAPPY — catálogo de letras, alinhado com o diretório */
+.letras-main:has(#lista-letras){max-width:1600px;padding-block:28px 48px}
+.letras-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.letras-main .letras-search{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;background:none;border:0;border-radius:0;padding:0;margin:0 0 22px}
+.letras-main .letras-search :is(input,select){background:rgba(255,255,255,.07);border:1px solid var(--line);color:#fff;border-radius:99px;padding:13px 20px;font:inherit;width:100%;min-width:0;max-width:none;margin:0;min-height:44px}
+.letras-main .letras-search select option{color:#000}
+.letras-main #lista-letras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0}
+.letras-main #lista-letras li{margin:0;min-width:0}
+.letras-main #lista-letras .song-card{height:100%;box-sizing:border-box}
+@media(max-width:900px){.letras-main .letras-search{grid-template-columns:repeat(2,minmax(0,1fr))}.letras-main .letras-search input{grid-column:1/-1}}
+@media(max-width:700px){.letras-main:has(#lista-letras){padding-block:20px 32px}.letras-main #lista-letras{grid-template-columns:1fr}}
+@media(max-width:480px){.letras-main .letras-search{grid-template-columns:1fr}}
