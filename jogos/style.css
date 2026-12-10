@@ -15,3 +15,12 @@
 .arcade-catalog .game-card p{margin:0;font-size:.9rem;line-height:1.45}
 @media(max-width:1050px){.arcade-catalog .arcade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.arcade-catalog.wrap{padding-inline:14px}.arcade-catalog .arcade-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* CS GAPPY — centro do jogo independente do ranking. */
+.play-page.arcade > h1:not(.game-heading){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+body:not(.arcade-immersive) .play-page.arcade{max-width:none;width:calc(100% - 24px);box-sizing:border-box}
+body:not(.arcade-immersive) .play-page .arcade-layout{grid-template-columns:minmax(0,1fr) minmax(0,780px) minmax(0,1fr);gap:20px}
+body:not(.arcade-immersive) .play-page .arcade-layout > .game-panel{grid-column:2;grid-row:1}
+body:not(.arcade-immersive) .play-page .arcade-layout > .ranking{grid-column:3;grid-row:1;width:min(300px,100%);box-sizing:border-box;justify-self:start}
+@media (min-width:1101px) and (max-width:1443px){body:not(.arcade-immersive) .play-page .arcade-layout{grid-template-columns:minmax(0,1fr) minmax(0,calc(100% - 600px)) minmax(0,1fr)}}
+@media (max-width:1100px){body:not(.arcade-immersive) .play-page .arcade-layout{grid-template-columns:minmax(0,780px);justify-content:center;gap:12px}body:not(.arcade-immersive) .play-page .arcade-layout > .game-panel,body:not(.arcade-immersive) .play-page .arcade-layout > .ranking{grid-column:1;grid-row:auto;width:100%;box-sizing:border-box}}
