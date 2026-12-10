@@ -8,3 +8,21 @@
 @media(max-width:760px){[data-news=videos] .news-grid{grid-template-columns:1fr}[data-news=shorts] .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}[data-news=shorts] .news-info{padding:8px}.news-actions{flex-wrap:wrap}}
 html.news-playing{overflow:hidden}html.news-playing .mobile-dock,html.news-playing .mobile-more{display:none!important}.news-lightbox{position:fixed;inset:0;margin:auto;padding:0;border:0;background:transparent;color:white;max-width:100%;max-height:100%;overflow:visible}.news-lightbox::backdrop{background:#000c}.news-player-panel{position:relative;width:min(1100px,88vw,calc((100dvh - 110px)*16/9));max-width:100%;background:#101b2c;border-radius:12px;box-shadow:0 12px 50px #0008}.news-player-stage{aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:12px 12px 0 0}.news-player-stage iframe,.news-player-stage>div{display:block;width:100%;height:100%;border:0}.is-short .news-player-panel{width:min(76vw,calc((100dvh - 100px)*9/16))}.is-short .news-player-stage{aspect-ratio:9/16}.news-player-info{padding:8px 12px;font-size:.85rem;max-height:85px;overflow:auto}.news-player-title{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.news-player-channel,.news-player-count{color:#c3d6ee}.news-player-error{color:#ffd2a0}.news-player-close,.news-player-arrows button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #ffffff50;border-radius:50%;background:#182638e0;color:white;font-size:25px;cursor:pointer;padding:0}.news-player-close{position:absolute;top:0;right:-54px}.news-player-arrows{position:absolute;left:calc(100% + 10px);top:40%;display:grid;gap:12px}.news-player-arrows button:disabled{opacity:.3}.news-player-close:focus-visible,.news-player-arrows button:focus-visible{outline:2px solid white}.news-lightbox[open]{animation:news-in .15s ease-out}@keyframes news-in{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.news-lightbox[open]{animation:none}}
 @media(max-width:760px),(pointer:coarse){.news-player-panel{width:min(96vw,calc((100dvh - 100px)*16/9))}.is-short .news-player-panel{width:min(96vw,calc((100dvh - 100px)*9/16))}.news-player-close{top:-46px;right:0;background:#182638b0}.news-player-arrows{left:auto;right:0;top:40%;transform:translateX(65%)}.news-player-arrows button{background:#0005;border-color:#fff3;opacity:.65}.news-player-arrows button:active,.news-player-arrows button:focus-visible{opacity:1}.news-player-info{max-height:50px;padding:5px 8px}.news-player-panel{margin-top:30px}}
+
+/* CS GAPPY — cinema minimalista e contador exterior no desktop. */
+.news-player-close,.news-player-arrows button{border:0;background:#ffffff0d;color:#e2e8f0;transition:background .18s,color .18s;}
+.news-player-close svg,.news-player-arrows button svg{width:24px;height:24px;pointer-events:none}
+.news-player-close:hover,.news-player-arrows button:hover{background:#ffffff24;color:#fff}
+.news-player-side-count{display:none;text-align:center;font-size:.75rem;color:#c3d6ee;white-space:nowrap}
+@media(min-width:761px) and (pointer:fine){
+.news-player-panel{width:min(1100px,88vw,calc((100dvh - 40px)*16/9))}
+.is-short .news-player-panel{width:min(76vw,calc((100dvh - 40px)*9/16))}
+.news-player-stage{border-radius:12px}
+.news-player-info{padding:0;max-height:none;overflow:visible}
+.news-player-title,.news-player-channel,.news-player-count,.news-player-error:empty{display:none}
+.news-player-error:not(:empty){padding:8px 12px}
+.news-player-side-count{display:block}
+.news-player-arrows{top:50%;transform:translateY(-50%);gap:8px}
+}
+@media(max-width:760px),(pointer:coarse){.news-player-close,.news-player-arrows button{background:#0005}}
+@media(prefers-reduced-motion:reduce){.news-player-close,.news-player-arrows button{transition:none}}
