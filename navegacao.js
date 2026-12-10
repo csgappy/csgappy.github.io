@@ -20,7 +20,7 @@ module.exports=function integrarNavegacao(out){
  if(/<footer\b/i.test(h))h=h.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/i,()=>footer);else h=h.replace(/<\/main>/i,'</main>'+footer);
  if(rel.startsWith('letras/'))h=h.replace(/<button\b[^>]*data-fullscreen[^>]*>[\s\S]*?<\/button>/gi,'');
  h=h.replace(/<\/head>/i,'<link rel="stylesheet" href="/css/navegacao.css"><script defer src="/js/navegacao.js"></script></head>');
- h=h.replace(/href="(?:\.\.\/)*\/?adicionar-artista\/"/g,'href="/candidatura-ao-diretorio/"');if(rel==='index.html')h=h.replace(/href="(?:\/)?css\/style\.css(?:\?[^"]*)?"/g,'href="/css/style.css?v=ilhas-25"');fs.writeFileSync(f,candidaturas(h));count++;
+ h=h.replace(/href="(?:\.\.\/)*\/?adicionar-artista\/"/g,'href="/candidatura-ao-diretorio/"');h=h.replace(/href="(?:\.\.\/|\.\/|\/)*css\/style\.css(?:\?[^"]*)?"/g,'href="/css/style.css?v=fundo-26"');fs.writeFileSync(f,candidaturas(h));count++;
  }}walk(out);
  const legacy=path.join(out,'adicionar-artista','index.html');
  if(fs.existsSync(legacy))fs.writeFileSync(legacy,'<!doctype html><!-- CS GAPPY --><html lang="pt-PT"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0;url=/candidatura-ao-diretorio/"><title>Candidatura | CS GAPPY</title></head><body><a href="/candidatura-ao-diretorio/">Candidatura ao diretório</a></body></html>');
