@@ -24,3 +24,6 @@ select{color-scheme:dark}select option{background:#14243c;color:#fff}
 /* CS GAPPY — menu móvel independente do cabeçalho */
 .mobile-more{display:none}.mobile-more[hidden]{display:none!important}
 @media(max-width:760px){.site-header{display:none!important}.mobile-more:not([hidden]){display:flex;flex-direction:column;position:fixed;z-index:151;bottom:calc(82px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(94%,520px);max-height:65dvh;overflow:auto;background:#101d30;border:1px solid #ffffff25;border-radius:20px;padding:12px;box-shadow:0 8px 30px #0008}.mobile-more a{display:block;color:#fff;padding:12px;text-decoration:none;border-radius:12px}.mobile-more a:focus-visible{outline:2px solid #75b9f5}html:fullscreen .mobile-more,.arcade-immersive .mobile-more{display:none!important}}
+
+/* CS GAPPY — seis destinos móveis */
+@media(max-width:760px){.mobile-dock>a,.mobile-dock>button{flex:1;min-width:0}.mobile-dock button[aria-expanded=true]{color:#75b9f5}.mobile-dock{gap:0}}

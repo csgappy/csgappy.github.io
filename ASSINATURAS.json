@@ -185,8 +185,8 @@
     },
     {
       "ficheiro": "css/navegacao.css",
-      "sha256": "8ba178221e414bdc0c307a444626e810555dd55aef4be581c5168297c6a81321",
-      "assinatura": "inventário CS GAPPY; créditos preservados"
+      "sha256": "7e41e065390e64955ef0d7d258f3e2f011181bedc7922c99633c8665c5b24198",
+      "assinatura": "CS GAPPY — revisão de interface; créditos preservados"
     },
     {
       "ficheiro": "css/style.css",
@@ -200,8 +200,8 @@
     },
     {
       "ficheiro": "css/youtube-news.css",
-      "sha256": "e00cc6a5645342ac112d2e9691019f4e145b47782dcc275a98cf6650003d5b0e",
-      "assinatura": "inventário CS GAPPY; créditos preservados"
+      "sha256": "a9d93cbf0ace569fba40327a0162976f596074f0eeb6ad041dd122f0aa9d7807",
+      "assinatura": "CS GAPPY — revisão de interface; créditos preservados"
     },
     {
       "ficheiro": "dados/areas.json",
@@ -319,13 +319,13 @@
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
-      "ficheiro": "generos/funk/index.html",
-      "sha256": "dad39592613eed2ac919d2054fcbb8a00d47ed216b4370a439715fb942eaebc4",
+      "ficheiro": "generos/funk-brasileiro/index.html",
+      "sha256": "d21cf24d525a53692eff945dbfa3d79b97993bea3f2760d6bde8452f54112179",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
-      "ficheiro": "generos/funk-brasileiro/index.html",
-      "sha256": "d21cf24d525a53692eff945dbfa3d79b97993bea3f2760d6bde8452f54112179",
+      "ficheiro": "generos/funk/index.html",
+      "sha256": "dad39592613eed2ac919d2054fcbb8a00d47ed216b4370a439715fb942eaebc4",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -1960,8 +1960,8 @@
     },
     {
       "ficheiro": "js/navegacao.js",
-      "sha256": "db4e4a740e02b2a6a35eee2eefd9b0f8be2cdffc0d0ee4e35c9e235b7ce14a47",
-      "assinatura": "inventário CS GAPPY; créditos preservados"
+      "sha256": "7fb4532a47e8b48886d9c9292e26bb9899f59a5824d3691f67b0482f634c9272",
+      "assinatura": "CS GAPPY — revisão de interface; créditos preservados"
     },
     {
       "ficheiro": "js/novidades.js",
@@ -1985,7 +1985,12 @@
     },
     {
       "ficheiro": "js/youtube-news.js",
-      "sha256": "15b58884a07b934db7e955885ca2d42a04323d37cad5a29a0dcd66c2b14d3875",
+      "sha256": "3bbe4d4665b4a7ecf9340dac1f4a850a9d5e5caaaf6d15271609db3a67f2c93f",
+      "assinatura": "CS GAPPY — revisão de interface; créditos preservados"
+    },
+    {
+      "ficheiro": "letras-build.js",
+      "sha256": "55d50160567ae040b14b6b245e94fd7678d6068fcffd320083578ff60ffca889",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -2001,11 +2006,6 @@
     {
       "ficheiro": "letras/pedrem/eu-nao-vou-chorar/index.html",
       "sha256": "08dc3fc2c8e8556520cf6e9efa7aef77a97cf332a5d6a2a520def22fc2f538ae",
-      "assinatura": "inventário CS GAPPY; créditos preservados"
-    },
-    {
-      "ficheiro": "letras-build.js",
-      "sha256": "55d50160567ae040b14b6b245e94fd7678d6068fcffd320083578ff60ffca889",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -2165,18 +2165,18 @@
     },
     {
       "ficheiro": "youtube-news/index.html",
-      "sha256": "4d45c6152317a216ca5b8aa3cc8f55bd307070930c41794ef94097abab584864",
-      "assinatura": "inventário CS GAPPY; créditos preservados"
+      "sha256": "d033fc65562585905b692ce059aa522163b1d0c1dd33131192a66350fb438cc7",
+      "assinatura": "CS GAPPY — revisão de interface; créditos preservados"
     },
     {
       "ficheiro": "youtube-news/shorts/index.html",
-      "sha256": "8a821d32a517e19548babc8e53252d2a88628d4a0e07a89e151c88511da76f0b",
-      "assinatura": "inventário CS GAPPY; créditos preservados"
+      "sha256": "813d586348fec5986ef586910794872798365fbfa84fe0353459d0513d9a76da",
+      "assinatura": "CS GAPPY — revisão de interface; créditos preservados"
     },
     {
       "ficheiro": "youtube-news/videos/index.html",
-      "sha256": "fb90016e6ba7d148030d53e69207fe7595fed69dd99328e807842bdbaf76a334",
-      "assinatura": "inventário CS GAPPY; créditos preservados"
+      "sha256": "ba0e658fe9fbd365fc554923ae33c7b5056a4f760733f8e1be36cf66fbc94324",
+      "assinatura": "CS GAPPY — revisão de interface; créditos preservados"
     },
     {
       "ficheiro": "youtube.js",
