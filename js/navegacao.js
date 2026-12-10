@@ -5,3 +5,27 @@
 
 /* CS GAPPY — endereços antigos */
 if(location.pathname==='/'){const routes={'#inicio':'/','#diretorio':'/personalidades/','#sobre':'/sobre/','#areas':'/areas/'};if(routes[location.hash])location.replace(routes[location.hash]);}
+
+/* CS GAPPY — cursor luminoso experimental. */
+(()=>{
+ const media=matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+ const root=document.documentElement;
+ const cursor=document.createElement('div');cursor.className='csg-cursor';cursor.setAttribute('aria-hidden','true');
+ const hide=()=>{root.classList.remove('csg-cursor-active');cursor.classList.remove('is-down')};
+ const init=()=>{
+ if(location.pathname.startsWith('/jogos/'))return;
+ document.body.append(cursor);
+ document.addEventListener('pointermove',e=>{
+ const t=e.target;
+ if(!media.matches||e.pointerType!=='mouse'||document.fullscreenElement||!(t instanceof Element)||t.closest('input,textarea,select,[contenteditable],iframe,video,audio,canvas,[role="textbox"],.arcade-immersive')){hide();return;}
+ cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';
+ cursor.classList.toggle('is-link',!!t.closest('a,button,[role="button"],summary,label'));
+ root.classList.add('csg-cursor-active');
+ },{passive:true});
+ document.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&root.classList.contains('csg-cursor-active'))cursor.classList.add('is-down');else hide()});
+ document.addEventListener('pointerup',()=>cursor.classList.remove('is-down'));
+ document.addEventListener('pointercancel',hide);document.addEventListener('pointerout',e=>{if(!e.relatedTarget||e.relatedTarget instanceof HTMLIFrameElement)hide()});
+ document.addEventListener('focusin',e=>{if(e.target.closest?.('input,textarea,select,[contenteditable],iframe'))hide()});
+ document.addEventListener('keydown',hide);window.addEventListener('blur',hide);document.addEventListener('visibilitychange',hide);document.addEventListener('fullscreenchange',hide);media.addEventListener('change',hide);
+ };if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
