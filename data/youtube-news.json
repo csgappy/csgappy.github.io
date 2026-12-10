@@ -116,6 +116,23 @@
       }
     },
     {
+      "id": "UCgB_hKVpIZnApE_wvukc9SQ",
+      "name": "Rapazim",
+      "profiles": [],
+      "video": {
+        "video": "I4bhC8J3R5w",
+        "title": "Rapazim — Coisas, Cenas e Desatinos",
+        "published": "2026-10-21T18:56:53Z",
+        "thumbnail": "https://i.ytimg.com/vi/I4bhC8J3R5w/hqdefault.jpg"
+      },
+      "short": {
+        "video": "k0Q6oEJTU-Q",
+        "title": "Rapazim — Dive into the ocean",
+        "published": "2026-12-06T19:04:25Z",
+        "thumbnail": "https://i.ytimg.com/vi/k0Q6oEJTU-Q/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UCgiyw3PMVwc0uZiKmPiyVJg",
       "name": "Nuno Bettencourt",
       "profiles": [
@@ -442,5 +459,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:15:53.797Z"
+  "updatedAt": "2026-12-10T11:18:10.477Z"
 }
