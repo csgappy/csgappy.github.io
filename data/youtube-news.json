@@ -2,6 +2,18 @@
   "project": "CS GAPPY",
   "channels": [
     {
+      "id": "UC6ex37Vv6pVbyW72vod7xRQ",
+      "name": "D6 Mc",
+      "profiles": [],
+      "video": {
+        "video": "LGVvS5NXbio",
+        "title": "D6 - Cicatrizes",
+        "published": "2026-03-17T10:09:29Z",
+        "thumbnail": "https://i.ytimg.com/vi/LGVvS5NXbio/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
       "id": "UCaBhYXYvBrX-75aCK-u3UTQ",
       "name": "holden",
       "profiles": [
@@ -326,5 +338,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:11:23.375Z"
+  "updatedAt": "2026-12-10T11:11:54.994Z"
 }
