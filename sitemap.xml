@@ -2,6 +2,9 @@
 <!-- CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://csgappy.github.io/</loc></url>
+<url><loc>https://csgappy.github.io/youtube-news/</loc></url>
+<url><loc>https://csgappy.github.io/youtube-news/videos/</loc></url>
+<url><loc>https://csgappy.github.io/youtube-news/shorts/</loc></url>
 <url><loc>https://csgappy.github.io/aniversarios/</loc></url>
 <url><loc>https://csgappy.github.io/personalidades/</loc></url>
 <url><loc>https://csgappy.github.io/areas/</loc></url>
@@ -33,6 +36,7 @@
 <url><loc>https://csgappy.github.io/generos/trap/</loc></url>
 <url><loc>https://csgappy.github.io/letras/</loc></url>
 <url><loc>https://csgappy.github.io/letras/pedrem/eu-nao-vou-chorar/</loc></url>
+<url><loc>https://csgappy.github.io/letras/pedrem/a-minha-pergunta-pedrem-remix/</loc></url>
 <url><loc>https://csgappy.github.io/personalidades/cs-gappy/</loc></url>
 <url><loc>https://csgappy.github.io/personalidades/pedrem/</loc></url>
 <url><loc>https://csgappy.github.io/personalidades/sandro-g/</loc></url>

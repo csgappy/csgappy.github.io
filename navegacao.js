@@ -12,7 +12,7 @@ module.exports=function integrarNavegacao(out){
  const rel=path.relative(out,f).split(path.sep).join('/');
  if(rel.startsWith('artistas/')||rel.startsWith('gestao/')||rel.startsWith('reclamar-perfil/')||rel==='artista.html'||rel.endsWith('revisao.html'))continue;
  let h=fs.readFileSync(f,'utf8');if(!/<header\b/i.test(h)||!/<main\b/i.test(h)||!/<\/head>/i.test(h))continue;
- const active=rel.startsWith('jogos/')?'/jogos/':rel.startsWith('letras/')?'/letras/':rel.startsWith('aniversarios/')?'/aniversarios/':rel.startsWith('personalidades/')||rel.startsWith('ilhas/')||rel.startsWith('generos/')?'/personalidades/':rel.startsWith('areas/')?'/areas/':rel.startsWith('sobre/')?'/sobre/':rel==='index.html'?'/':null;
+ const active=rel.startsWith('youtube-news/')?'/youtube-news/':rel.startsWith('jogos/')?'/jogos/':rel.startsWith('letras/')?'/letras/':rel.startsWith('aniversarios/')?'/aniversarios/':rel.startsWith('personalidades/')||rel.startsWith('ilhas/')||rel.startsWith('generos/')?'/personalidades/':rel.startsWith('areas/')?'/areas/':rel.startsWith('sobre/')?'/sobre/':rel==='index.html'?'/':null;
  const nav=active?header.replace(`href="${active}"`,`href="${active}" aria-current="${rel==='index.html'?'location':'page'}"`):header;
  const old=h.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)[0];
  const full=old.match(/<button\b[^>]*data-fullscreen[^>]*>[\s\S]*?<\/button>/i);

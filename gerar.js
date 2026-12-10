@@ -415,7 +415,7 @@ const categorias=SEO.render(catalogo,w,OUT);
 
 const urls=[
   SITE+'/',
-  SITE+'/aniversarios/', SITE+'/personalidades/', SITE+'/areas/', SITE+'/sobre/',
+  SITE+'/youtube-news/', SITE+'/youtube-news/videos/', SITE+'/youtube-news/shorts/', SITE+'/aniversarios/', SITE+'/personalidades/', SITE+'/areas/', SITE+'/sobre/',
   SITE+'/jogos/',
   SITE+'/jogos/flappy-gappy/',
   SITE+'/privacidade/',

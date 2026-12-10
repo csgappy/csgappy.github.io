@@ -1,12 +1,9 @@
-# CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados.
-name: Testar canais YouTube
-
+# CS GAPPY — validação estática do cache público
+name: Testar cache YouTube News
 on:
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -15,4 +12,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node youtube.js --test-channels
+      - run: node -e "const x=require('./data/youtube-news.json'); if(!Array.isArray(x.channels)) process.exit(1)"

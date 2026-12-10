@@ -1,4 +1,1016 @@
 {
+ "areas": [
+  {
+   "id": "musica",
+   "nome": "Música",
+   "cor": "#1689ff",
+   "selo": "/img/selos/musica.svg",
+   "especialidades": [
+    "Cantor",
+    "Banda",
+    "Rapper",
+    "DJ",
+    "Produtor musical",
+    "Compositor",
+    "Instrumentista",
+    "Maestro",
+    "Letrista",
+    "Vocalista",
+    "Beatmaker",
+    "Engenheiro de som",
+    "Arranjador",
+    "Pianista",
+    "Guitarrista",
+    "Baterista",
+    "Baixista",
+    "Coralista",
+    "Topliner",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Instrumentos",
+    "Editora",
+    "Discografia",
+    "Função musical"
+   ],
+   "filtros": [
+    "Instrumentos"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "spotify",
+    "applemusic",
+    "soundcloud",
+    "bandcamp",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Instrumentos": "Voz, piano, guitarra ou outros instrumentos.",
+    "Editora": "Nome da editora, se existir.",
+    "Discografia": "Álbuns, EPs ou singles de destaque.",
+    "Função musical": "Ex.: cantor, produtor, compositor ou DJ."
+   },
+   "plataformasAdicionais": [
+    "Deezer",
+    "Tidal",
+    "MusicBrainz"
+   ]
+  },
+  {
+   "id": "cinema-e-audiovisual",
+   "nome": "Cinema e audiovisual",
+   "cor": "#7545ed",
+   "selo": "/img/selos/cinema-e-audiovisual.svg",
+   "especialidades": [
+    "Ator",
+    "Realizador",
+    "Argumentista",
+    "Produtor",
+    "Dobrador",
+    "Editor de vídeo",
+    "Documentarista",
+    "Diretor de fotografia",
+    "Montador",
+    "Animador",
+    "Sonoplasta",
+    "Guionista",
+    "Operador de câmara",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Filmografia",
+    "Formatos audiovisuais",
+    "Produtora",
+    "Função audiovisual"
+   ],
+   "filtros": [
+    "Formatos audiovisuais"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Filmografia": "Filmes, séries ou documentários em que participaste.",
+    "Formatos audiovisuais": "Indica formatos audiovisuais relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Produtora": "Indica produtora relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Função audiovisual": "Ex.: ator, realizador ou argumentista."
+   },
+   "plataformasAdicionais": [
+    "IMDb"
+   ]
+  },
+  {
+   "id": "comedia-e-humor",
+   "nome": "Comédia e humor",
+   "cor": "#e58b13",
+   "selo": "/img/selos/comedia-e-humor.svg",
+   "especialidades": [
+    "Comediante",
+    "Humorista",
+    "Imitador",
+    "Stand-up",
+    "Guionista de humor",
+    "Criador de sketches",
+    "Improvisador",
+    "Caricaturista",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Formato de humor",
+    "Espetáculos",
+    "Função no humor"
+   ],
+   "filtros": [
+    "Formato de humor"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Formato de humor": "Indica formato de humor relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Espetáculos": "Nomes dos espetáculos em que participaste.",
+    "Função no humor": "Ex.: comediante, imitador ou guionista."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "teatro",
+   "nome": "Teatro",
+   "cor": "#db315d",
+   "selo": "/img/selos/teatro.svg",
+   "especialidades": [
+    "Ator de teatro",
+    "Encenador",
+    "Dramaturgo",
+    "Cenógrafo",
+    "Figurinista",
+    "Técnico de luz",
+    "Produtor teatral",
+    "Marionetista",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Companhia",
+    "Repertório",
+    "Estilo teatral",
+    "Função teatral"
+   ],
+   "filtros": [
+    "Companhia",
+    "Estilo teatral"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Companhia": "Nome da companhia atual ou anterior.",
+    "Repertório": "Indica repertório relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Estilo teatral": "Indica estilo teatral relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Função teatral": "Ex.: ator, encenador ou dramaturgo."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "artes-plasticas-e-visuais",
+   "nome": "Artes plásticas e visuais",
+   "cor": "#13a45b",
+   "selo": "/img/selos/artes-plasticas-e-visuais.svg",
+   "especialidades": [
+    "Pintor",
+    "Escultor",
+    "Ilustrador",
+    "Artista digital",
+    "Muralista",
+    "Tatuador",
+    "Gravador",
+    "Ceramista",
+    "Artista conceptual",
+    "Artista de instalação",
+    "Artista de banda desenhada",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Técnicas",
+    "Exposições",
+    "Portefólio"
+   ],
+   "filtros": [
+    "Técnicas"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Técnicas": "Indica técnicas relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Exposições": "Indica exposições relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Portefólio": "Obras ou séries de destaque; coloca endereços na secção de ligações."
+   },
+   "plataformasAdicionais": [
+    "Behance"
+   ]
+  },
+  {
+   "id": "fotografia",
+   "nome": "Fotografia",
+   "cor": "#3858c9",
+   "selo": "/img/selos/fotografia.svg",
+   "especialidades": [
+    "Fotógrafo",
+    "Fotojornalista",
+    "Artista fotográfico",
+    "Fotógrafo documental",
+    "Fotógrafo de natureza",
+    "Fotógrafo de retrato",
+    "Fotógrafo de eventos",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Especialização fotográfica",
+    "Exposições",
+    "Portefólio"
+   ],
+   "filtros": [
+    "Especialização fotográfica"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Especialização fotográfica": "Indica especialização fotográfica relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Exposições": "Indica exposições relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Portefólio": "Obras ou séries de destaque; coloca endereços na secção de ligações."
+   },
+   "plataformasAdicionais": [
+    "Flickr",
+    "500px"
+   ]
+  },
+  {
+   "id": "literatura",
+   "nome": "Literatura",
+   "cor": "#a47a32",
+   "selo": "/img/selos/literatura.svg",
+   "especialidades": [
+    "Escritor",
+    "Poeta",
+    "Romancista",
+    "Cronista",
+    "Autor",
+    "Contista",
+    "Ensaísta",
+    "Tradutor literário",
+    "Dramaturgo",
+    "Editor literário",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Obras",
+    "Géneros literários",
+    "Editora"
+   ],
+   "filtros": [
+    "Géneros literários"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Obras": "Livros ou trabalhos publicados, com ano se conhecido.",
+    "Géneros literários": "Indica géneros literários relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Editora": "Nome da editora, se existir."
+   },
+   "plataformasAdicionais": [
+    "Goodreads",
+    "WOOK"
+   ]
+  },
+  {
+   "id": "danca",
+   "nome": "Dança",
+   "cor": "#c83bc5",
+   "selo": "/img/selos/danca.svg",
+   "especialidades": [
+    "Bailarino",
+    "Coreógrafo",
+    "Professor de dança",
+    "Dançarino",
+    "Intérprete",
+    "Diretor artístico",
+    "Professor de ballet",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Estilos de dança",
+    "Companhia",
+    "Espetáculos"
+   ],
+   "filtros": [
+    "Estilos de dança"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Estilos de dança": "Indica estilos de dança relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Companhia": "Nome da companhia atual ou anterior.",
+    "Espetáculos": "Nomes dos espetáculos em que participaste."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "comunicacao-e-media",
+   "nome": "Comunicação e Media",
+   "cor": "#089da9",
+   "selo": "/img/selos/comunicacao-e-media.svg",
+   "especialidades": [
+    "Apresentador",
+    "Locutor",
+    "Jornalista",
+    "Repórter",
+    "Comentador",
+    "Entrevistador",
+    "Radialista",
+    "Podcaster",
+    "Editor",
+    "Pivô",
+    "Comunicador",
+    "Correspondente",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Meio de comunicação",
+    "Programas",
+    "Temas"
+   ],
+   "filtros": [
+    "Meio de comunicação",
+    "Temas"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Meio de comunicação": "Indica meio de comunicação relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Programas": "Programas ou rubricas em que participaste.",
+    "Temas": "Assuntos que abordas publicamente."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "desporto",
+   "nome": "Desporto",
+   "cor": "#80b51c",
+   "selo": "/img/selos/desporto.svg",
+   "especialidades": [
+    "Atleta",
+    "Futebolista",
+    "Treinador",
+    "Árbitro",
+    "Nadador",
+    "Ciclista",
+    "Corredor",
+    "Basquetebolista",
+    "Voleibolista",
+    "Andebolista",
+    "Surfista",
+    "Piloto",
+    "Ginasta",
+    "Dirigente desportivo",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Modalidade",
+    "Clube",
+    "Posição",
+    "Palmarés",
+    "Seleção nacional",
+    "Função desportiva"
+   ],
+   "filtros": [
+    "Modalidade",
+    "Clube",
+    "Posição"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Modalidade": "Ex.: futebol, natação ou atletismo.",
+    "Clube": "Clubes atuais ou anteriores, se aplicável.",
+    "Posição": "Ex.: avançado, guarda-redes; deixa vazio se não se aplicar.",
+    "Palmarés": "Títulos ou resultados relevantes, com ano quando conhecido.",
+    "Seleção nacional": "Seleção que representaste, se aplicável.",
+    "Função desportiva": "Ex.: atleta, treinador ou árbitro."
+   },
+   "plataformasAdicionais": [
+    "Zerozero",
+    "Transfermarkt",
+    "Federação"
+   ]
+  },
+  {
+   "id": "criacao-de-conteudo-digital",
+   "nome": "Criação de conteúdo digital",
+   "cor": "#ff795e",
+   "selo": "/img/selos/criacao-de-conteudo-digital.svg",
+   "especialidades": [
+    "YouTuber",
+    "TikToker",
+    "Streamer",
+    "Influenciador",
+    "Blogger",
+    "Vlogger",
+    "Criador de gaming",
+    "Podcaster",
+    "Criador educativo",
+    "Criador de vídeos",
+    "Criador de animação",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Plataformas principais",
+    "Temas",
+    "Projetos"
+   ],
+   "filtros": [
+    "Plataformas principais",
+    "Temas"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Plataformas principais": "Indica plataformas principais relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Temas": "Assuntos que abordas publicamente.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": [
+    "Twitch",
+    "Patreon"
+   ]
+  },
+  {
+   "id": "moda-e-beleza",
+   "nome": "Moda e beleza",
+   "cor": "#c989aa",
+   "selo": "/img/selos/moda-e-beleza.svg",
+   "especialidades": [
+    "Modelo",
+    "Estilista",
+    "Designer de moda",
+    "Maquilhador",
+    "Cabeleireiro",
+    "Barbeiro",
+    "Consultor de imagem",
+    "Fotógrafo de moda",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Especialização",
+    "Marcas",
+    "Portefólio"
+   ],
+   "filtros": [
+    "Especialização"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Especialização": "Indica especialização relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Marcas": "Indica marcas relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Portefólio": "Obras ou séries de destaque; coloca endereços na secção de ligações."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "gastronomia",
+   "nome": "Gastronomia",
+   "cor": "#a85c32",
+   "selo": "/img/selos/gastronomia.svg",
+   "especialidades": [
+    "Chef",
+    "Pasteleiro",
+    "Cozinheiro",
+    "Divulgador gastronómico",
+    "Padeiro",
+    "Sommelier",
+    "Chocolateiro",
+    "Autor gastronómico",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Especialização culinária",
+    "Restaurante",
+    "Projetos"
+   ],
+   "filtros": [
+    "Especialização culinária"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Especialização culinária": "Indica especialização culinária relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Restaurante": "Indica restaurante relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "ciencia-e-investigacao",
+   "nome": "Ciência e investigação",
+   "cor": "#b4c9f0",
+   "selo": "/img/selos/ciencia-e-investigacao.svg",
+   "especialidades": [
+    "Cientista",
+    "Investigador",
+    "Inventor",
+    "Divulgador científico",
+    "Biólogo",
+    "Físico",
+    "Químico",
+    "Matemático",
+    "Geólogo",
+    "Astrónomo",
+    "Investigador social",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Domínio científico",
+    "Instituição",
+    "Publicações"
+   ],
+   "filtros": [
+    "Domínio científico",
+    "Instituição"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Domínio científico": "Indica domínio científico relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Instituição": "Instituições com que trabalhaste, quando publicamente conhecidas.",
+    "Publicações": "Indica publicações relevantes para esta atividade. Deixa em branco se não se aplicar."
+   },
+   "plataformasAdicionais": [
+    "ORCID",
+    "Google Scholar"
+   ]
+  },
+  {
+   "id": "empreendedorismo",
+   "nome": "Empreendedorismo",
+   "cor": "#596b3a",
+   "selo": "/img/selos/empreendedorismo.svg",
+   "especialidades": [
+    "Empresário",
+    "Empreendedor",
+    "Fundador",
+    "Gestor",
+    "Cofundador",
+    "Empreendedor social",
+    "Investidor",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Setor",
+    "Empresa",
+    "Projetos"
+   ],
+   "filtros": [
+    "Setor"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Setor": "Indica setor relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Empresa": "Indica empresa relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "tecnologia-e-inovacao",
+   "nome": "Tecnologia e inovação",
+   "cor": "#007d75",
+   "selo": "/img/selos/tecnologia-e-inovacao.svg",
+   "especialidades": [
+    "Programador",
+    "Criador de videojogos",
+    "Engenheiro",
+    "Inovador",
+    "Engenheiro de software",
+    "Designer de videojogos",
+    "Especialista em robótica",
+    "Investigador tecnológico",
+    "Desenvolvedor web",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Domínio tecnológico",
+    "Organização",
+    "Projetos"
+   ],
+   "filtros": [
+    "Domínio tecnológico"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Domínio tecnológico": "Indica domínio tecnológico relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Organização": "Organizações com que colaboraste publicamente.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": [
+    "GitHub"
+   ]
+  },
+  {
+   "id": "arquitetura-e-design",
+   "nome": "Arquitetura e design",
+   "cor": "#9d8273",
+   "selo": "/img/selos/arquitetura-e-design.svg",
+   "especialidades": [
+    "Arquiteto",
+    "Designer gráfico",
+    "Designer de interiores",
+    "Designer de produto",
+    "Urbanista",
+    "Paisagista",
+    "Designer industrial",
+    "Designer UX/UI",
+    "Designer de comunicação",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Especialização",
+    "Atelier",
+    "Projetos"
+   ],
+   "filtros": [
+    "Especialização"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Especialização": "Indica especialização relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Atelier": "Indica atelier relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "tradicao-e-patrimonio",
+   "nome": "Tradição e património",
+   "cor": "#873c25",
+   "selo": "/img/selos/tradicao-e-patrimonio.svg",
+   "especialidades": [
+    "Artesão",
+    "Folclorista",
+    "Historiador",
+    "Divulgador cultural",
+    "Etnógrafo",
+    "Mestre artesão",
+    "Conservador",
+    "Museólogo",
+    "Investigador cultural",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Tradição ou técnica",
+    "Instituição",
+    "Projetos"
+   ],
+   "filtros": [
+    "Tradição ou técnica"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Tradição ou técnica": "Indica tradição ou técnica relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Instituição": "Instituições com que trabalhaste, quando publicamente conhecidas.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "educacao",
+   "nome": "Educação",
+   "cor": "#6865a1",
+   "selo": "/img/selos/educacao.svg",
+   "especialidades": [
+    "Professor",
+    "Educador",
+    "Académico",
+    "Divulgador educativo",
+    "Formador",
+    "Investigador em educação",
+    "Pedagogo",
+    "Professor universitário",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Área de ensino",
+    "Instituição",
+    "Projetos"
+   ],
+   "filtros": [
+    "Área de ensino"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Área de ensino": "Indica área de ensino relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Instituição": "Instituições com que trabalhaste, quando publicamente conhecidas.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "sociedade-e-causas-sociais",
+   "nome": "Sociedade e causas sociais",
+   "cor": "#eaa4c1",
+   "selo": "/img/selos/sociedade-e-causas-sociais.svg",
+   "especialidades": [
+    "Ativista",
+    "Humanitário",
+    "Voluntário",
+    "Mediador comunitário",
+    "Dirigente associativo",
+    "Promotor de inclusão",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Projetos públicos",
+    "Organização pública"
+   ],
+   "filtros": [],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Projetos públicos": "Indica projetos públicos relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Organização pública": "Indica organização pública relevantes para esta atividade. Deixa em branco se não se aplicar."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "politica-e-servico-publico",
+   "nome": "Política e serviço público",
+   "cor": "#597d96",
+   "selo": "/img/selos/politica-e-servico-publico.svg",
+   "especialidades": [
+    "Político",
+    "Diplomata",
+    "Servidor público",
+    "Autarca",
+    "Deputado",
+    "Governante",
+    "Administrador público",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Cargo público",
+    "Instituição pública",
+    "Mandato"
+   ],
+   "filtros": [
+    "Cargo público",
+    "Instituição pública"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Cargo público": "Indica cargo público relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Instituição pública": "Indica instituição pública relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Mandato": "Período do cargo público (ex.: 2010–2014)."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "entretenimento-e-espetaculos",
+   "nome": "Entretenimento e espetáculos",
+   "cor": "#a04fdc",
+   "selo": "/img/selos/entretenimento-e-espetaculos.svg",
+   "especialidades": [
+    "Mágico",
+    "Ilusionista",
+    "Artista circense",
+    "Animador",
+    "Apresentador de eventos",
+    "Animador cultural",
+    "Performer",
+    "Produtor de espetáculos",
+    "Ventríloquo",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Formato de espetáculo",
+    "Projetos",
+    "Companhia"
+   ],
+   "filtros": [
+    "Formato de espetáculo"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Formato de espetáculo": "Indica formato de espetáculo relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Projetos": "Nomes de projetos públicos relevantes.",
+    "Companhia": "Nome da companhia atual ou anterior."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "natureza-e-ambiente",
+   "nome": "Natureza e ambiente",
+   "cor": "#386b30",
+   "selo": "/img/selos/natureza-e-ambiente.svg",
+   "especialidades": [
+    "Ambientalista",
+    "Naturalista",
+    "Explorador",
+    "Divulgador ambiental",
+    "Conservacionista",
+    "Guia de natureza",
+    "Ecólogo",
+    "Investigador ambiental",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Domínio ambiental",
+    "Projetos",
+    "Organização"
+   ],
+   "filtros": [
+    "Domínio ambiental"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Domínio ambiental": "Indica domínio ambiental relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Projetos": "Nomes de projetos públicos relevantes.",
+    "Organização": "Organizações com que colaboraste publicamente."
+   },
+   "plataformasAdicionais": []
+  },
+  {
+   "id": "outras-atividades",
+   "nome": "Outras atividades",
+   "cor": "#69788e",
+   "selo": "/img/selos/outras-atividades.svg",
+   "especialidades": [
+    "Outra atividade",
+    "Profissional independente",
+    "Divulgador",
+    "Personalidade cultural",
+    "Outra especialidade"
+   ],
+   "campos": [
+    "Atividade",
+    "Projetos"
+   ],
+   "filtros": [
+    "Atividade"
+   ],
+   "plataformas": [
+    "website",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "x"
+   ],
+   "ajudaCampos": {
+    "Atividade": "Indica atividade relevantes para esta atividade. Deixa em branco se não se aplicar.",
+    "Projetos": "Nomes de projetos públicos relevantes."
+   },
+   "plataformasAdicionais": []
+  }
+ ],
  "generos": [
   "Afrobeat / Afrobeats",
   "Alternativo",
@@ -48,7 +1060,14 @@
  "artistas": [
   {
    "id": "cs-gappy",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
    "nome": "CS GAPPY",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
    "tipo": "Artista a solo",
    "ilha": "Faial",
    "generos": [
@@ -61,12 +1080,20 @@
    ],
    "foto": "img/artistas/cs-gappy.jpg",
    "demo": false,
-   "verificado": false,
    "adicionado": "2026-12-06"
   },
   {
    "id": "pedrem",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {
+    "Editora": "Lyric Major Records"
+   },
    "nome": "Pedrem",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "Em atividade",
    "tipo": "Artista a solo",
    "ilha": "São Miguel",
    "generos": [
@@ -81,9 +1108,318 @@
    ],
    "foto": "img/artistas/pedrem.jpg",
    "demo": false,
-   "verificado": true,
    "adicionado": "2026-12-06",
    "aniversario": "08-08"
+  },
+  {
+   "id": "sandro-g",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Sandro G",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [
+    "Rap / Hip-Hop"
+   ],
+   "foto": "img/artistas/sandro-g.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07",
+   "aniversario": "03-27"
+  },
+  {
+   "id": "helfimed",
+   "areaPrincipal": "comedia-e-humor",
+   "areasSecundarias": [
+    "teatro",
+    "literatura",
+    "comunicacao-e-media",
+    "criacao-de-conteudo-digital"
+   ],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Helfimed",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "Em atividade",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [],
+   "foto": "img/artistas/helfimed.png",
+   "demo": false,
+   "adicionado": "2026-12-07",
+   "aniversario": "02-04"
+  },
+  {
+   "id": "ryo-mindel",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [
+    "criacao-de-conteudo-digital"
+   ],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Ryo Mindel",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [
+    "Fado",
+    "Música Popular Portuguesa",
+    "Música Tradicional",
+    "Pop"
+   ],
+   "foto": "img/artistas/ryo-mindel.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07",
+   "aniversario": "05-27"
+  },
+  {
+   "id": "pauleta",
+   "areaPrincipal": "desporto",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {
+    "Modalidade": "Futebol de 11"
+   },
+   "nome": "Pauleta",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "Retirado / Reformado",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [],
+   "foto": "img/artistas/pauleta.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07",
+   "aniversario": "04-28"
+  },
+  {
+   "id": "nuno-bettencourt",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {
+    "Instrumentos": "guitarra, baixo, teclados e bateria.",
+    "Função musical": "guitarrista, compositor e produtor."
+   },
+   "nome": "Nuno Bettencourt",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "Em atividade",
+   "tipo": "Artista a solo",
+   "ilha": "Terceira",
+   "generos": [
+    "Metal",
+    "Rock"
+   ],
+   "foto": "img/artistas/nuno-bettencourt.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07",
+   "aniversario": "09-20"
+  },
+  {
+   "id": "espama-trincana",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Espama Trincana",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [
+    "Funk Brasileiro",
+    "R&B",
+    "Rap / Hip-Hop"
+   ],
+   "foto": "img/artistas/espama-trincana.png",
+   "demo": false,
+   "adicionado": "2026-12-07"
+  },
+  {
+   "id": "flavio-lagarto-ferreira",
+   "areaPrincipal": "criacao-de-conteudo-digital",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Flávio \"Lagarto\" Ferreira",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [],
+   "foto": "img/artistas/flavio-lagarto-ferreira.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07"
+  },
+  {
+   "id": "mane-natural",
+   "areaPrincipal": "criacao-de-conteudo-digital",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Mané Natural",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "Em atividade",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [],
+   "foto": "img/artistas/mane-natural.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07"
+  },
+  {
+   "id": "marrafa-ao-lado",
+   "areaPrincipal": "criacao-de-conteudo-digital",
+   "areasSecundarias": [
+    "comedia-e-humor"
+   ],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Marrafa ao Lado",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [],
+   "foto": "img/artistas/marrafa-ao-lado.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07"
+  },
+  {
+   "id": "botaaco",
+   "areaPrincipal": "criacao-de-conteudo-digital",
+   "areasSecundarias": [
+    "desporto"
+   ],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Botaaço",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "Faial",
+   "generos": [],
+   "foto": "img/artistas/botaaco.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07"
+  },
+  {
+   "id": "sandro-g2",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Sandro G2",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [
+    "Dancehall",
+    "Rap / Hip-Hop",
+    "Trap"
+   ],
+   "foto": "img/artistas/sandro-g2.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07"
+  },
+  {
+   "id": "striikxr",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Striikxr",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "Faial",
+   "generos": [
+    "Drill",
+    "Rap / Hip-Hop",
+    "Trap"
+   ],
+   "foto": "img/artistas/striikxr.jpg",
+   "demo": false,
+   "adicionado": "2026-12-07"
+  },
+  {
+   "id": "lbc",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "LBC",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "São Miguel",
+   "generos": [
+    "Drill",
+    "Rap / Hip-Hop",
+    "Trap"
+   ],
+   "foto": "img/artistas/lbc.jpg",
+   "demo": false,
+   "adicionado": "2026-12-08"
+  },
+  {
+   "id": "shiny",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "SHINY",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "Flores",
+   "generos": [
+    "Pop",
+    "R&B",
+    "Rap / Hip-Hop"
+   ],
+   "foto": "img/artistas/shiny.jpg",
+   "demo": false,
+   "adicionado": "2026-12-08"
+  },
+  {
+   "id": "holden",
+   "areaPrincipal": "musica",
+   "areasSecundarias": [],
+   "especialidades": [],
+   "camposArea": {},
+   "nome": "Holden",
+   "nomesAlternativos": "",
+   "camposSecundarios": {},
+   "situacao": "",
+   "tipo": "Artista a solo",
+   "ilha": "Faial",
+   "generos": [
+    "Drill",
+    "Rap / Hip-Hop",
+    "Trap"
+   ],
+   "foto": "img/artistas/holden.jpg",
+   "demo": false,
+   "adicionado": "2026-12-08"
   }
  ]
 }
