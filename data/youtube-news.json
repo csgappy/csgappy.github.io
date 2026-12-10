@@ -1,1 +1,296 @@
-{"project":"CS GAPPY","channels":[]}
+{
+  "project": "CS GAPPY",
+  "channels": [
+    {
+      "id": "UCaBhYXYvBrX-75aCK-u3UTQ",
+      "name": "holden",
+      "profiles": [
+        {
+          "id": "holden",
+          "name": "Holden"
+        }
+      ],
+      "video": {
+        "video": "nFsHSPRb0bI",
+        "title": "holden -  milionario",
+        "published": "2026-10-22T12:03:04Z",
+        "thumbnail": "https://i.ytimg.com/vi/nFsHSPRb0bI/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCB8YxT5w0bzvleG8iaXmKyA",
+      "name": "Marrafa ao Lado ofissial",
+      "profiles": [
+        {
+          "id": "marrafa-ao-lado",
+          "name": "Marrafa ao Lado"
+        }
+      ],
+      "video": {
+        "video": "tOudjOilmNk",
+        "title": "Não quero trabalhar ",
+        "published": "2026-06-04T00:38:34Z",
+        "thumbnail": "https://i.ytimg.com/vi/tOudjOilmNk/hqdefault.jpg"
+      },
+      "short": {
+        "video": "b4avC0pHf3M",
+        "title": "Carrega",
+        "published": "2026-07-23T21:12:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/b4avC0pHf3M/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCgiyw3PMVwc0uZiKmPiyVJg",
+      "name": "Nuno Bettencourt",
+      "profiles": [
+        {
+          "id": "nuno-bettencourt",
+          "name": "Nuno Bettencourt"
+        }
+      ],
+      "video": {
+        "video": "2Eypn3Eozm0",
+        "title": "Nuno Bettencourt",
+        "published": "2024-10-19T10:42:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/2Eypn3Eozm0/hqdefault.jpg"
+      },
+      "short": {
+        "video": "HXMp3UJzfc8",
+        "title": "Nuno Bettencourt",
+        "published": "2024-10-24T10:22:48Z",
+        "thumbnail": "https://i.ytimg.com/vi/HXMp3UJzfc8/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCHVcdLtErXWq7N7Z09Q4DMA",
+      "name": "striikxr",
+      "profiles": [
+        {
+          "id": "striikxr",
+          "name": "Striikxr"
+        }
+      ],
+      "video": {
+        "video": "UGE9v1R1fo0",
+        "title": "striikxr ~ Passo a Passo",
+        "published": "2026-07-20T10:47:51Z",
+        "thumbnail": "https://i.ytimg.com/vi/UGE9v1R1fo0/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCIS1EqR8VeGjcyhtPWmosag",
+      "name": "Sandro G2",
+      "profiles": [
+        {
+          "id": "sandro-g2",
+          "name": "Sandro G2"
+        }
+      ],
+      "video": {
+        "video": "Ms1-yqsHLNI",
+        "title": "Sandro G2 - 1AM in Rhode Island (Official Video)",
+        "published": "2026-11-23T17:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/Ms1-yqsHLNI/hqdefault.jpg"
+      },
+      "short": {
+        "video": "_WZoPK4G-zw",
+        "title": "Visão Blindada do meu álbum Nova Escola ‼️",
+        "published": "2026-12-08T21:11:45Z",
+        "thumbnail": "https://i.ytimg.com/vi/_WZoPK4G-zw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCmBI8bSlgJXl0AQp6OZS70g",
+      "name": "Espama Trincana",
+      "profiles": [
+        {
+          "id": "espama-trincana",
+          "name": "Espama Trincana"
+        }
+      ],
+      "video": {
+        "video": "n0Qg0LarpvU",
+        "title": "Espama Trincana - Boa tarde, Boa noite (Visualizer)",
+        "published": "2024-02-23T16:00:36Z",
+        "thumbnail": "https://i.ytimg.com/vi/n0Qg0LarpvU/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCOwNz732JW0FH5Fnj5y3RXA",
+      "name": "LBC",
+      "profiles": [
+        {
+          "id": "lbc",
+          "name": "LBC"
+        }
+      ],
+      "video": {
+        "video": "uv3APDZgzrE",
+        "title": "Lbc -Lembranças ",
+        "published": "2026-11-28T21:00:35Z",
+        "thumbnail": "https://i.ytimg.com/vi/uv3APDZgzrE/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCPZF0a2f54270fG7EBthpnQ",
+      "name": "Fundação Pauleta",
+      "profiles": [
+        {
+          "id": "pauleta",
+          "name": "Pauleta"
+        }
+      ],
+      "video": {
+        "video": "94E5gINKzTo",
+        "title": "O HOMEM E O SEU SONHO",
+        "published": "2026-10-21T17:17:46Z",
+        "thumbnail": "https://i.ytimg.com/vi/94E5gINKzTo/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCqMTAkkqfiZ9EnfLmY_XK7w",
+      "name": "helfimed",
+      "profiles": [
+        {
+          "id": "helfimed",
+          "name": "Helfimed"
+        }
+      ],
+      "video": {
+        "video": "QY6XeS9Bn6Y",
+        "title": "📺 𝗘𝘀𝘁𝗿𝗲𝗶𝗮 𝗮 𝟲 𝗱𝗲 𝗱𝗲𝘇𝗲𝗺𝗯𝗿𝗼, 𝗻𝗮 RTP Açores!!",
+        "published": "2026-12-03T15:30:20Z",
+        "thumbnail": "https://i.ytimg.com/vi/QY6XeS9Bn6Y/hqdefault.jpg"
+      },
+      "short": {
+        "video": "GOzG-vTB_hg",
+        "title": "Bela estratégia 😅",
+        "published": "2026-12-09T15:15:16Z",
+        "thumbnail": "https://i.ytimg.com/vi/GOzG-vTB_hg/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCt0ydE3mgrMAyMlg3hzwEkw",
+      "name": "Pedrem",
+      "profiles": [
+        {
+          "id": "pedrem",
+          "name": "Pedrem"
+        }
+      ],
+      "video": {
+        "video": "xKriX0pMu-w",
+        "title": "KBD - Viver Em Paz (Pedrem Remix)",
+        "published": "2026-09-08T14:08:35Z",
+        "thumbnail": "https://i.ytimg.com/vi/xKriX0pMu-w/hqdefault.jpg"
+      },
+      "short": {
+        "video": "sNXlUW33jOU",
+        "title": "Tony Carreira - Depois De Ti (Pedrem Remix) #tonycarreira #remix #portugal #tugas  #youtube",
+        "published": "2023-08-23T21:10:13Z",
+        "thumbnail": "https://i.ytimg.com/vi/sNXlUW33jOU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCTXWk72QvFuxUmqogcXKLIw",
+      "name": "Ryo Mindel",
+      "profiles": [
+        {
+          "id": "ryo-mindel",
+          "name": "Ryo Mindel"
+        }
+      ],
+      "video": null,
+      "short": {
+        "video": "XH9DcjTvCTM",
+        "title": "\"Jar of Hearts\" Ryo Mindel #music #cover #portugal #açores",
+        "published": "2026-10-03T08:24:56Z",
+        "thumbnail": "https://i.ytimg.com/vi/XH9DcjTvCTM/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCu5MIMXdQ5JF1mPk8s4mVOg",
+      "name": "CANAL BOTAAÇO",
+      "profiles": [
+        {
+          "id": "botaaco",
+          "name": "Botaaço"
+        }
+      ],
+      "video": {
+        "video": "Xl_tsXOPty4",
+        "title": "SE ÉS BODYBUILDER, TENS DE TER UMA MOTA DESTAS! 🏍️🚀",
+        "published": "2026-12-05T13:37:09Z",
+        "thumbnail": "https://i.ytimg.com/vi/Xl_tsXOPty4/hqdefault.jpg"
+      },
+      "short": {
+        "video": "pYwyxlwqCzQ",
+        "title": "Arranque a patrão , Peugeot XSI 1.6 8vl ilha do Faial #3",
+        "published": "2022-07-10T00:16:57Z",
+        "thumbnail": "https://i.ytimg.com/vi/pYwyxlwqCzQ/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCVXq9WEGzMMouiyGBw8Wp5g",
+      "name": "CS GAPPY",
+      "profiles": [
+        {
+          "id": "cs-gappy",
+          "name": "CS GAPPY"
+        }
+      ],
+      "video": {
+        "video": "IWEzrXDw7gM",
+        "title": "FURIA - eu sou bonito inteligente e corajoso, e sou furioso (música)",
+        "published": "2026-10-26T16:23:02Z",
+        "thumbnail": "https://i.ytimg.com/vi/IWEzrXDw7gM/hqdefault.jpg"
+      },
+      "short": {
+        "video": "sd52C0IjYWo",
+        "title": "Sandro G2 - Uptown #açores #azores #music #portugal #csgappy",
+        "published": "2026-09-27T22:39:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/sd52C0IjYWo/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCXXBpY-C87veG23ZoZsmtYQ",
+      "name": "SHINY",
+      "profiles": [
+        {
+          "id": "shiny",
+          "name": "SHINY"
+        }
+      ],
+      "video": null,
+      "short": {
+        "video": "hlq-tsjAG0U",
+        "title": "É um camarãozinho e um doce da casa #musica #tugacore",
+        "published": "2025-12-28T17:16:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/hlq-tsjAG0U/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCZf0H_b_XFaEw9YSpb70w-Q",
+      "name": "Sandro G - Official",
+      "profiles": [
+        {
+          "id": "sandro-g",
+          "name": "Sandro G"
+        }
+      ],
+      "video": {
+        "video": "Q3XSk9Om-w4",
+        "title": "As Palavras da Minha Avó",
+        "published": "2021-05-01T19:31:25Z",
+        "thumbnail": "https://i.ytimg.com/vi/Q3XSk9Om-w4/hqdefault.jpg"
+      },
+      "short": null
+    }
+  ],
+  "updatedAt": "2026-12-10T10:51:26.357Z"
+}
