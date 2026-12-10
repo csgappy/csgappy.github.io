@@ -4,6 +4,7 @@
  body, body * {cursor:var(--csg-cursor),auto!important}
  body :is(a[href],button,summary,label[for],select,[role="button"],[role="link"],.btn,.chip,.news-media,input[type="button"],input[type="submit"],input[type="reset"],input[type="checkbox"],input[type="radio"],input[type="file"]), body :is(a[href],button,summary,label[for],select,[role="button"],[role="link"],.btn,.chip,.news-media) * {cursor:var(--csg-click),pointer!important}
  body :is(input:not([type]),input[type="text"],input[type="search"],input[type="email"],input[type="password"],input[type="url"],input[type="tel"],input[type="number"],textarea,[contenteditable="true"],[role="textbox"]) {cursor:text!important}
- body :is(iframe,video,audio,canvas,input[type="range"]) {cursor:auto!important}
+ body :is(iframe,video,audio,input[type="range"]) {cursor:auto!important}
+ body .play-page canvas {cursor:var(--csg-click),pointer!important}
  body :is(button:disabled,input:disabled,select:disabled) {cursor:not-allowed!important}
  }
