@@ -41,6 +41,23 @@
       }
     },
     {
+      "id": "UCD4vzVpVETTSF_yRocr9LYA",
+      "name": "LIL KYRA",
+      "profiles": [],
+      "video": {
+        "video": "ICuTiaNW6vs",
+        "title": "LIL KYRA  - Felina",
+        "published": "2026-08-21T12:00:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/ICuTiaNW6vs/hqdefault.jpg"
+      },
+      "short": {
+        "video": "_RCKg2UI1cw",
+        "title": "Qual é seu problema?❤️‍🩹É só conversar 🙄…@AkaRastaOficial  @osnana @Cjotaoficial @oestrela",
+        "published": "2026-09-07T13:51:44Z",
+        "thumbnail": "https://i.ytimg.com/vi/_RCKg2UI1cw/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UCgiyw3PMVwc0uZiKmPiyVJg",
       "name": "Nuno Bettencourt",
       "profiles": [
@@ -292,5 +309,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T10:51:26.357Z"
+  "updatedAt": "2026-12-10T11:10:39.006Z"
 }
