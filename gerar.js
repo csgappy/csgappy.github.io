@@ -407,7 +407,20 @@ const home=fs.readFileSync(path.join(OUT,'index.html'),'utf8');
  for(const [route,ids] of Object.entries(sections)){
   const h=home.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,m=>{const keep=ids.map(id=>m.match(new RegExp('<section\\b[^>]*id="'+id+'"[^>]*>[\\s\\S]*?<\\/section>','i'))?.[0]||'').join('');return '<main>'+keep+'<div hidden aria-hidden="true">'+m.replace(/^<main[^>]*>|<\/main>$/gi,'').replace(new RegExp('<section\\b[^>]*id="(?:'+ids.join('|')+')"[^>]*>[\\s\\S]*?<\\/section>','gi'),'')+'</div></main>'});
   // Os elementos auxiliares do app ficam ocultos; as secções visíveis são únicas.
-  const fixed=h.replace(/<title>[^<]*<\/title>/,`<title>${route==='sobre'?'Sobre':route==='areas'?'Áreas':'Personalidades'} | CS GAPPY</title>`).replace(/(<link[^>]*rel="canonical"[^>]*href=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/(<meta property="og:url" content=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/\b(href|src)="(?!https?:|\/|mailto:|#)([^" ]+)"/g,'$1="/$2"');
+  let fixed=h.replace(/<title>[^<]*<\/title>/,`<title>${route==='sobre'?'Sobre':route==='areas'?'Áreas':'Personalidades'} | CS GAPPY</title>`).replace(/(<link[^>]*rel="canonical"[^>]*href=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/(<meta property="og:url" content=")[^"]+/,`$1https://csgappy.github.io/${route}/`).replace(/\b(href|src)="(?!https?:|\/|mailto:|#)([^" ]+)"/g,'$1="/$2"');
+  // CS GAPPY — layout exclusivo do diretório, preservado em cada geração.
+  if(route==='personalidades'){
+    fixed=fixed.replace(/<p class="eyebrow">Diretório<\/p><h2>Todas as personalidades<\/h2><p class="sub">Pesquisa por nome, ilha, área ou especialidade\.<\/p>/,'<h1 class="directory-sr-only">Todas as personalidades</h1>');
+    fixed=fixed.replace('</head>',`<style>/* CS GAPPY — layout do diretório */
+#diretorio.dir{padding:28px 0 48px}
+#diretorio>.wrap{max-width:1600px}
+#diretorio .directory-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+#diretorio #lista.grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1199px){#diretorio #lista.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:950px){#diretorio #lista.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#diretorio #lista.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#diretorio.dir{padding-top:20px}}
+</style></head>`);
+  }
   fs.mkdirSync(path.join(OUT,route),{recursive:true});w(route+'/index.html',fixed);
  }
 
