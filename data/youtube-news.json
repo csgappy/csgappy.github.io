@@ -31,6 +31,18 @@
       "short": null
     },
     {
+      "id": "UC6jhFkLxU-OeezUdtsxLgoQ",
+      "name": "Cezília",
+      "profiles": [],
+      "video": {
+        "video": "37ig0eBgEsw",
+        "title": "Cezília - Terapia",
+        "published": "2019-03-10T15:03:45Z",
+        "thumbnail": "https://i.ytimg.com/vi/37ig0eBgEsw/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
       "id": "UCaBhYXYvBrX-75aCK-u3UTQ",
       "name": "holden",
       "profiles": [
@@ -459,5 +471,5 @@
       "short": null
     }
   ],
-  "updatedAt": "2026-12-10T11:18:10.477Z"
+  "updatedAt": "2026-12-10T11:18:32.339Z"
 }
