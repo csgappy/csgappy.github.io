@@ -263,6 +263,23 @@
       }
     },
     {
+      "id": "UCe5shAfvyo6Q72xOtGdA7hw",
+      "name": "Isabel Mota",
+      "profiles": [],
+      "video": {
+        "video": "Zqr-GeliGUo",
+        "title": "HALLOWEEK 🎃 festa de halloween em casa! | isabel mota",
+        "published": "2026-11-01T18:30:02Z",
+        "thumbnail": "https://i.ytimg.com/vi/Zqr-GeliGUo/hqdefault.jpg"
+      },
+      "short": {
+        "video": "F7dsu2-Mirs",
+        "title": "you gotta do what you gotta do 😭 #makeupoftheday #dayinthelife",
+        "published": "2023-01-04T20:23:57Z",
+        "thumbnail": "https://i.ytimg.com/vi/F7dsu2-Mirs/hqdefault.jpg"
+      }
+    },
+    {
       "id": "UCFHoNMeXzudoYQ9zWhL-R-Q",
       "name": "OUTSIDAH '95",
       "profiles": [],
@@ -900,5 +917,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T11:27:32.642Z"
+  "updatedAt": "2026-12-10T13:39:41.544Z"
 }
