@@ -26,3 +26,21 @@ html.news-playing{overflow:hidden}html.news-playing .mobile-dock,html.news-playi
 }
 @media(max-width:760px),(pointer:coarse){.news-player-close,.news-player-arrows button{background:#0005}}
 @media(prefers-reduced-motion:reduce){.news-player-close,.news-player-arrows button{transition:none}}
+
+/* CS GAPPY — barra compacta e grelha cronológica responsiva. */
+.news-section{padding:18px 0 32px}
+.news-toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.news-toolbar .news-tabs{margin:0;gap:8px;flex:none}
+.news-toolbar #news-search{margin:0 0 0 auto;min-width:0;width:min(100%,420px);flex:0 1 420px;min-height:44px}
+#news-status{margin:0;font-size:.82rem;overflow-wrap:anywhere}
+.news-grid{margin:10px 0 20px;gap:12px;align-items:start}
+.news-card{padding:0;box-shadow:none;transform:none}
+.news-card .news-info{padding:8px 10px;gap:5px;flex:none}
+.news-card .news-info h3{font-size:.92rem;line-height:1.25;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.news-meta{gap:4px 8px;line-height:1.25}
+.news-actions{margin-top:0;gap:5px;flex-wrap:wrap}
+.news-actions a,.news-actions button{width:34px;height:34px;flex:none}
+.news-actions svg{width:17px;height:17px}
+@media(min-width:761px) and (max-width:1000px){.news-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.news-section{padding:12px 0 24px}.news-toolbar{gap:8px}.news-toolbar #news-search{flex:1 1 180px;width:auto}.news-grid,[data-news=videos] .news-grid,[data-news=shorts] .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.news-card .news-info{padding:7px;gap:5px}.news-card .news-info h3{font-size:.84rem}.news-meta{font-size:.75rem}.news-actions a,.news-actions button{width:44px;height:44px}.news-media button span{width:38px;height:38px;font-size:22px}}
+@media(max-width:380px){.news-toolbar #news-search{flex-basis:100%}.news-toolbar .news-tabs{width:100%}.news-toolbar .news-tabs a{flex:1;text-align:center}.news-actions{gap:3px}}
