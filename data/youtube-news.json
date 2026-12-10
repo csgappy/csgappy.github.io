@@ -1,1 +1,904 @@
-{"project":"CS GAPPY","channels":[]}
+{
+  "project": "CS GAPPY",
+  "channels": [
+    {
+      "id": "UC_mh6pwVdjxtM2EezyH7EpA",
+      "name": "Laurel the Fake ",
+      "profiles": [],
+      "video": {
+        "video": "Gz5VYnRul4w",
+        "title": "Laurel the fake - Baby Gangsta",
+        "published": "2024-11-16T14:00:14Z",
+        "thumbnail": "https://i.ytimg.com/vi/Gz5VYnRul4w/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UC-_fps_qCHcYM7D5s2yftRg",
+      "name": "itzjotap ",
+      "profiles": [],
+      "video": {
+        "video": "7EOm1uaKbtQ",
+        "title": "itzjotap - VULGO",
+        "published": "2026-10-30T20:00:33Z",
+        "thumbnail": "https://i.ytimg.com/vi/7EOm1uaKbtQ/hqdefault.jpg"
+      },
+      "short": {
+        "video": "p-J9ZxhJfIU",
+        "title": "itzjotap - amor passageiro (prévia). Lanço essa esta semana? Ou, na próxima? Não seiiii 😭😭",
+        "published": "2026-07-08T22:03:12Z",
+        "thumbnail": "https://i.ytimg.com/vi/p-J9ZxhJfIU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UC10iBQkPXgK-ABJGPXzSrXg",
+      "name": "SrNoia",
+      "profiles": [],
+      "video": {
+        "video": "Lmr39HUfhVE",
+        "title": "SrNoia - BAN",
+        "published": "2025-01-31T17:00:23Z",
+        "thumbnail": "https://i.ytimg.com/vi/Lmr39HUfhVE/hqdefault.jpg"
+      },
+      "short": {
+        "video": "BQQBel9UOvE",
+        "title": "eqilibrio apanhado a cantar hBn 2 anos depois!!",
+        "published": "2024-04-17T21:15:54Z",
+        "thumbnail": "https://i.ytimg.com/vi/BQQBel9UOvE/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UC1QA47wHvbgzleDxpWR57kg",
+      "name": "Arreganha Mob",
+      "profiles": [],
+      "video": {
+        "video": "FkSmoJTJhcA",
+        "title": "Lil Krokete - Faz esse TikTok Ft. Young Nokia Pedra",
+        "published": "2026-09-21T13:13:55Z",
+        "thumbnail": "https://i.ytimg.com/vi/FkSmoJTJhcA/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UC24eU4RZOIsX5RSVVeeRfCA",
+      "name": "Young JJ",
+      "profiles": [],
+      "video": {
+        "video": "sL6yQcmnB34",
+        "title": "Young JJ - CAICOS",
+        "published": "2026-08-08T04:13:16Z",
+        "thumbnail": "https://i.ytimg.com/vi/sL6yQcmnB34/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UC3zaqq6H89MYDPetc8WMunA",
+      "name": "MADRUGZX",
+      "profiles": [],
+      "video": {
+        "video": "kpN3QGaKtXw",
+        "title": "dentro dessa prisão ",
+        "published": "2026-08-14T12:04:14Z",
+        "thumbnail": "https://i.ytimg.com/vi/kpN3QGaKtXw/hqdefault.jpg"
+      },
+      "short": {
+        "video": "Hqd4nPBOXkw",
+        "title": "Novidades em breve ❤️",
+        "published": "2023-10-08T21:04:47Z",
+        "thumbnail": "https://i.ytimg.com/vi/Hqd4nPBOXkw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UC5DMRwiH6Q7KKB_LRB5tFCg",
+      "name": "Valério",
+      "profiles": [],
+      "video": {
+        "video": "pSXRsRgLEYA",
+        "title": "VALÉRIO - Azeviche",
+        "published": "2026-01-30T19:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/pSXRsRgLEYA/hqdefault.jpg"
+      },
+      "short": {
+        "video": "4JhkW4xb4NQ",
+        "title": "Novo single \"AZ\" já está disponível.            #azores #hiphop",
+        "published": "2024-06-23T11:42:31Z",
+        "thumbnail": "https://i.ytimg.com/vi/4JhkW4xb4NQ/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UC5eHOfFKL_1Bjn6FaHlGwhQ",
+      "name": "Milli'G “AçorGang”",
+      "profiles": [],
+      "video": {
+        "video": "4JTkoqBbg4U",
+        "title": "Milli'G & Xavi - Sucesso (Prod. Meighte)",
+        "published": "2019-10-11T15:18:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/4JTkoqBbg4U/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UC5h0WaKnMMTM7j9RK6OoZ5w",
+      "name": "4G",
+      "profiles": [],
+      "video": {
+        "video": "z6PTb9dRe-k",
+        "title": "4G - Momma (Live Act)",
+        "published": "2026-05-03T17:23:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/z6PTb9dRe-k/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UC6ex37Vv6pVbyW72vod7xRQ",
+      "name": "D6 Mc",
+      "profiles": [],
+      "video": {
+        "video": "LGVvS5NXbio",
+        "title": "D6 - Cicatrizes",
+        "published": "2026-03-17T10:09:29Z",
+        "thumbnail": "https://i.ytimg.com/vi/LGVvS5NXbio/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UC6jhFkLxU-OeezUdtsxLgoQ",
+      "name": "Cezília",
+      "profiles": [],
+      "video": {
+        "video": "37ig0eBgEsw",
+        "title": "Cezília - Terapia",
+        "published": "2019-03-10T15:03:45Z",
+        "thumbnail": "https://i.ytimg.com/vi/37ig0eBgEsw/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UC8_UTJI6L-6GzyCDmRDkEug",
+      "name": "Marisa Oliveira",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "K9_hE16L78Y",
+        "title": "PROCRASTINAR 💥💥💥",
+        "published": "2026-03-20T20:12:26Z",
+        "thumbnail": "https://i.ytimg.com/vi/K9_hE16L78Y/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCaBhYXYvBrX-75aCK-u3UTQ",
+      "name": "holden",
+      "profiles": [
+        {
+          "id": "holden",
+          "name": "Holden"
+        }
+      ],
+      "video": {
+        "video": "nFsHSPRb0bI",
+        "title": "holden -  milionario",
+        "published": "2026-10-22T12:03:04Z",
+        "thumbnail": "https://i.ytimg.com/vi/nFsHSPRb0bI/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCB8YxT5w0bzvleG8iaXmKyA",
+      "name": "Marrafa ao Lado ofissial",
+      "profiles": [
+        {
+          "id": "marrafa-ao-lado",
+          "name": "Marrafa ao Lado"
+        }
+      ],
+      "video": {
+        "video": "tOudjOilmNk",
+        "title": "Não quero trabalhar ",
+        "published": "2026-06-04T00:38:34Z",
+        "thumbnail": "https://i.ytimg.com/vi/tOudjOilmNk/hqdefault.jpg"
+      },
+      "short": {
+        "video": "b4avC0pHf3M",
+        "title": "Carrega",
+        "published": "2026-07-23T21:12:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/b4avC0pHf3M/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCc_5n4wAqJYehI8h8uQypxg",
+      "name": "Driko ks",
+      "profiles": [],
+      "video": {
+        "video": "66Aq2C_-Z3o",
+        "title": "Driko Ks - fé (prod; split86)",
+        "published": "2026-09-11T18:05:25Z",
+        "thumbnail": "https://i.ytimg.com/vi/66Aq2C_-Z3o/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCd1Mp7SEqTKOtScybebDh1g",
+      "name": "FONTES ",
+      "profiles": [],
+      "video": {
+        "video": "cZxHWgvV73o",
+        "title": "F O N T E S - Não Te Queimes Ao Sol (Audio Only)",
+        "published": "2024-12-12T23:48:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/cZxHWgvV73o/hqdefault.jpg"
+      },
+      "short": {
+        "video": "r4bDmf2k_Oc",
+        "title": "FONTES ao vivo no programa cultural \"Quartas Culturais\" em Santa Clara, Ponta Delgada. (12.02.25)",
+        "published": "2025-02-16T19:00:09Z",
+        "thumbnail": "https://i.ytimg.com/vi/r4bDmf2k_Oc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCD4vzVpVETTSF_yRocr9LYA",
+      "name": "LIL KYRA",
+      "profiles": [],
+      "video": {
+        "video": "ICuTiaNW6vs",
+        "title": "LIL KYRA  - Felina",
+        "published": "2026-08-21T12:00:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/ICuTiaNW6vs/hqdefault.jpg"
+      },
+      "short": {
+        "video": "_RCKg2UI1cw",
+        "title": "Qual é seu problema?❤️‍🩹É só conversar 🙄…@AkaRastaOficial  @osnana @Cjotaoficial @oestrela",
+        "published": "2026-09-07T13:51:44Z",
+        "thumbnail": "https://i.ytimg.com/vi/_RCKg2UI1cw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCdiRJnyn2VpqoT4HaM1ASLQ",
+      "name": "JC_MC",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "EG6T0NHyPOU",
+        "title": "Funny shit 💩😂! #comedy #comedyvideo #funny #fy #comedyshorts #comédia",
+        "published": "2024-04-22T17:28:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/EG6T0NHyPOU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCFHoNMeXzudoYQ9zWhL-R-Q",
+      "name": "OUTSIDAH '95",
+      "profiles": [],
+      "video": {
+        "video": "NFM3mTUmsNI",
+        "title": "13. Dreams",
+        "published": "2026-04-25T01:05:59Z",
+        "thumbnail": "https://i.ytimg.com/vi/NFM3mTUmsNI/hqdefault.jpg"
+      },
+      "short": {
+        "video": "C1eN2nOGgdY",
+        "title": "“The Emigrant” OUT NOW on all digital platforms! #açores #rap #rap #outsidah #hiphop #sãomiguel",
+        "published": "2026-02-01T17:51:36Z",
+        "thumbnail": "https://i.ytimg.com/vi/C1eN2nOGgdY/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCfoLVNbHYwrjLUbeKct7bfA",
+      "name": "Black",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "7mQFyUtz4_A",
+        "title": "JÁ PODES ASSISTIR O NOVO SOM NO MEU CANAL 🚀🚀 #newmusic #music #rap",
+        "published": "2024-12-01T12:04:17Z",
+        "thumbnail": "https://i.ytimg.com/vi/7mQFyUtz4_A/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCg4_LeG66DY5S_XNXemd7sQ",
+      "name": "QUADRADO",
+      "profiles": [],
+      "video": {
+        "video": "ilAYR603QuI",
+        "title": "QUADRADO - Amor Proibido ( prod by Xhaves)",
+        "published": "2026-11-15T15:00:38Z",
+        "thumbnail": "https://i.ytimg.com/vi/ilAYR603QuI/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCgB_hKVpIZnApE_wvukc9SQ",
+      "name": "Rapazim",
+      "profiles": [],
+      "video": {
+        "video": "I4bhC8J3R5w",
+        "title": "Rapazim — Coisas, Cenas e Desatinos",
+        "published": "2026-10-21T18:56:53Z",
+        "thumbnail": "https://i.ytimg.com/vi/I4bhC8J3R5w/hqdefault.jpg"
+      },
+      "short": {
+        "video": "k0Q6oEJTU-Q",
+        "title": "Rapazim — Dive into the ocean",
+        "published": "2026-12-06T19:04:25Z",
+        "thumbnail": "https://i.ytimg.com/vi/k0Q6oEJTU-Q/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCgHMNIbZ5nHcH2qJSj833Tg",
+      "name": "Chloe Parker",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "oRhNNUZcNXw",
+        "title": "CHUCA FASHION | OBRIGADA",
+        "published": "2024-05-23T02:46:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/oRhNNUZcNXw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCgiyw3PMVwc0uZiKmPiyVJg",
+      "name": "Nuno Bettencourt",
+      "profiles": [
+        {
+          "id": "nuno-bettencourt",
+          "name": "Nuno Bettencourt"
+        }
+      ],
+      "video": {
+        "video": "2Eypn3Eozm0",
+        "title": "Nuno Bettencourt",
+        "published": "2024-10-19T10:42:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/2Eypn3Eozm0/hqdefault.jpg"
+      },
+      "short": {
+        "video": "HXMp3UJzfc8",
+        "title": "Nuno Bettencourt",
+        "published": "2024-10-24T10:22:48Z",
+        "thumbnail": "https://i.ytimg.com/vi/HXMp3UJzfc8/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCHgaGlvi1TOcPyACfciATIQ",
+      "name": "L Dee Oficial",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "kjo3Qi2gv08",
+        "title": "Chiks - Viciado ft L Dee",
+        "published": "2026-09-29T11:44:51Z",
+        "thumbnail": "https://i.ytimg.com/vi/kjo3Qi2gv08/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCHVcdLtErXWq7N7Z09Q4DMA",
+      "name": "striikxr",
+      "profiles": [
+        {
+          "id": "striikxr",
+          "name": "Striikxr"
+        }
+      ],
+      "video": {
+        "video": "UGE9v1R1fo0",
+        "title": "striikxr ~ Passo a Passo",
+        "published": "2026-07-20T10:47:51Z",
+        "thumbnail": "https://i.ytimg.com/vi/UGE9v1R1fo0/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCICPwMQ8PjjLbPup3h1naTQ",
+      "name": "Xavi FHV",
+      "profiles": [],
+      "video": {
+        "video": "EZZRzUg1GOI",
+        "title": "XAVI FHV - SOZINHA TE SENTES (FT. OVI)",
+        "published": "2025-09-02T21:43:02Z",
+        "thumbnail": "https://i.ytimg.com/vi/EZZRzUg1GOI/hqdefault.jpg"
+      },
+      "short": {
+        "video": "ZSYWRvDg3lU",
+        "title": "XAVI - SOZINHA TE SENTES (FT. OVI)",
+        "published": "2025-09-02T08:00:45Z",
+        "thumbnail": "https://i.ytimg.com/vi/ZSYWRvDg3lU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCIS1EqR8VeGjcyhtPWmosag",
+      "name": "Sandro G2",
+      "profiles": [
+        {
+          "id": "sandro-g2",
+          "name": "Sandro G2"
+        }
+      ],
+      "video": {
+        "video": "Ms1-yqsHLNI",
+        "title": "Sandro G2 - 1AM in Rhode Island (Official Video)",
+        "published": "2026-11-23T17:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/Ms1-yqsHLNI/hqdefault.jpg"
+      },
+      "short": {
+        "video": "_WZoPK4G-zw",
+        "title": "Visão Blindada do meu álbum Nova Escola ‼️",
+        "published": "2026-12-08T21:11:45Z",
+        "thumbnail": "https://i.ytimg.com/vi/_WZoPK4G-zw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCiY8HgciMADU5M5MMkzBBTg",
+      "name": "PART TIME CANAL",
+      "profiles": [],
+      "video": {
+        "video": "5YQo13cTzyU",
+        "title": "PT - Pedaços de mim",
+        "published": "2026-11-29T19:50:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/5YQo13cTzyU/hqdefault.jpg"
+      },
+      "short": {
+        "video": "ZZUoa7MToXc",
+        "title": "PT - Anos e Anos",
+        "published": "2025-12-29T00:40:30Z",
+        "thumbnail": "https://i.ytimg.com/vi/ZZUoa7MToXc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCj0qpLgzjmikoJbuA5SLiZQ",
+      "name": "25 d'abril studio",
+      "profiles": [],
+      "video": {
+        "video": "av-x0WnnYss",
+        "title": "CCarreiro - psycho",
+        "published": "2026-12-09T00:49:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/av-x0WnnYss/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCKH10pONY7Tlo7KeePzS7OA",
+      "name": "BENSKY",
+      "profiles": [],
+      "video": {
+        "video": "lKPB4biWOc4",
+        "title": "Bensky - Reload (NLAP pt.5)",
+        "published": "2024-09-24T23:59:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/lKPB4biWOc4/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCLrcZc36nun2OS9pQvyeHKA",
+      "name": "®️ K E B R A D A",
+      "profiles": [],
+      "video": {
+        "video": "CDa4zHPEkw0",
+        "title": "ZERO MISTURAS - CoutoKBD ( prod.Pamp)",
+        "published": "2025-11-29T13:02:24Z",
+        "thumbnail": "https://i.ytimg.com/vi/CDa4zHPEkw0/hqdefault.jpg"
+      },
+      "short": {
+        "video": "8xT6c5CkIdo",
+        "title": "🚨🚨🚨KBD - PSG 🚨🚨🚨",
+        "published": "2024-05-21T15:43:29Z",
+        "thumbnail": "https://i.ytimg.com/vi/8xT6c5CkIdo/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCLyX93cBYBmC2oKIC40KRcA",
+      "name": "Balada Brassado",
+      "profiles": [],
+      "video": {
+        "video": "zDVfYBiECj4",
+        "title": "Balada Brassado  - Pão de Milho",
+        "published": "2026-01-06T19:37:28Z",
+        "thumbnail": "https://i.ytimg.com/vi/zDVfYBiECj4/hqdefault.jpg"
+      },
+      "short": {
+        "video": "qEIymmaO-rk",
+        "title": "23 de fevereiro de 2022",
+        "published": "2022-02-23T14:19:10Z",
+        "thumbnail": "https://i.ytimg.com/vi/qEIymmaO-rk/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCmBI8bSlgJXl0AQp6OZS70g",
+      "name": "Espama Trincana",
+      "profiles": [
+        {
+          "id": "espama-trincana",
+          "name": "Espama Trincana"
+        }
+      ],
+      "video": {
+        "video": "n0Qg0LarpvU",
+        "title": "Espama Trincana - Boa tarde, Boa noite (Visualizer)",
+        "published": "2024-02-23T16:00:36Z",
+        "thumbnail": "https://i.ytimg.com/vi/n0Qg0LarpvU/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCNil0B0rClaJdeGRWB3pq5A",
+      "name": "Goldshake",
+      "profiles": [],
+      "video": {
+        "video": "mC10ObJTLoQ",
+        "title": "Goldshake - Bailarico",
+        "published": "2025-03-27T19:45:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/mC10ObJTLoQ/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCO0cPSohp-2MChAUux3r_nQ",
+      "name": "João Medeiros",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "AwpkCvGsl_M",
+        "title": "⚡ How to Copy Roblox Games 2026 | COPY BLADE BALL IN 1 MIN",
+        "published": "2026-11-24T20:26:36Z",
+        "thumbnail": "https://i.ytimg.com/vi/AwpkCvGsl_M/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCOhCRl3GfEu9MNObCoobhDg",
+      "name": "kyasutā",
+      "profiles": [],
+      "video": {
+        "video": "yKzrplAOnzE",
+        "title": "kyasutā - lost in her eyes (Official Visualizer)",
+        "published": "2024-10-25T18:00:40Z",
+        "thumbnail": "https://i.ytimg.com/vi/yKzrplAOnzE/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCOrsPLVqlXALkd9zyPFJLAw",
+      "name": "Fifteen Noya ",
+      "profiles": [],
+      "video": {
+        "video": "qTcw62bwk_o",
+        "title": "Fifteen Noya - Perdido No Fundo ",
+        "published": "2026-04-16T20:12:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/qTcw62bwk_o/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCOwNz732JW0FH5Fnj5y3RXA",
+      "name": "LBC",
+      "profiles": [
+        {
+          "id": "lbc",
+          "name": "LBC"
+        }
+      ],
+      "video": {
+        "video": "uv3APDZgzrE",
+        "title": "Lbc -Lembranças ",
+        "published": "2026-11-28T21:00:35Z",
+        "thumbnail": "https://i.ytimg.com/vi/uv3APDZgzrE/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCPZF0a2f54270fG7EBthpnQ",
+      "name": "Fundação Pauleta",
+      "profiles": [
+        {
+          "id": "pauleta",
+          "name": "Pauleta"
+        }
+      ],
+      "video": {
+        "video": "94E5gINKzTo",
+        "title": "O HOMEM E O SEU SONHO",
+        "published": "2026-10-21T17:17:46Z",
+        "thumbnail": "https://i.ytimg.com/vi/94E5gINKzTo/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCQ3H3BsI1FqaLPEUbZcmtMA",
+      "name": "McMicaela Dos Açores",
+      "profiles": [],
+      "video": {
+        "video": "4WcUaXXfcTg",
+        "title": "McMicaela Dos Açores - \"Zé dos poços\"",
+        "published": "2025-02-15T00:33:16Z",
+        "thumbnail": "https://i.ytimg.com/vi/4WcUaXXfcTg/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCQkpG9V7F8E0I4-cfLfzT5w",
+      "name": "ORANGE 3",
+      "profiles": [],
+      "video": {
+        "video": "z0vreOjPHKk",
+        "title": "Amar - EP A Metade",
+        "published": "2026-09-02T22:45:49Z",
+        "thumbnail": "https://i.ytimg.com/vi/z0vreOjPHKk/hqdefault.jpg"
+      },
+      "short": {
+        "video": "Mv7rQ1sKv3o",
+        "title": "O momento chegou! O nosso novo EP “A Metade” já está disponível em todas as plataformas digitais! 🎧✨",
+        "published": "2026-08-21T20:19:33Z",
+        "thumbnail": "https://i.ytimg.com/vi/Mv7rQ1sKv3o/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCqMTAkkqfiZ9EnfLmY_XK7w",
+      "name": "helfimed",
+      "profiles": [
+        {
+          "id": "helfimed",
+          "name": "Helfimed"
+        }
+      ],
+      "video": {
+        "video": "QY6XeS9Bn6Y",
+        "title": "📺 𝗘𝘀𝘁𝗿𝗲𝗶𝗮 𝗮 𝟲 𝗱𝗲 𝗱𝗲𝘇𝗲𝗺𝗯𝗿𝗼, 𝗻𝗮 RTP Açores!!",
+        "published": "2026-12-03T15:30:20Z",
+        "thumbnail": "https://i.ytimg.com/vi/QY6XeS9Bn6Y/hqdefault.jpg"
+      },
+      "short": {
+        "video": "GOzG-vTB_hg",
+        "title": "Bela estratégia 😅",
+        "published": "2026-12-09T15:15:16Z",
+        "thumbnail": "https://i.ytimg.com/vi/GOzG-vTB_hg/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCqNmUpKWDSRBMs9rSYw-J3Q",
+      "name": "DOCE SINFONIA",
+      "profiles": [],
+      "video": {
+        "video": "KYZKf8oNax8",
+        "title": "DOCE SINFONIA-5 DE DEZEMBRO-AUTORIA PEDRO CARREIRO",
+        "published": "2026-12-10T02:09:41Z",
+        "thumbnail": "https://i.ytimg.com/vi/KYZKf8oNax8/hqdefault.jpg"
+      },
+      "short": {
+        "video": "eh2JOAN7JM8",
+        "title": "ESTÚDIO DE GRAVAÇÃO STUDIO SONG DO PRODUTOR JOSÉ CARLOS MONTEIRO",
+        "published": "2026-11-29T11:17:54Z",
+        "thumbnail": "https://i.ytimg.com/vi/eh2JOAN7JM8/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCqo-EqB68UCSsz2IJhsDYHw",
+      "name": "𝐇𝐄𝐋𝐃𝐄𝐑 𝐂𝐔𝐍𝐇𝐀 ",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "OhJw1-VLlD4",
+        "title": "Vila Franca do Campo ❤️‍🔥",
+        "published": "2026-08-18T20:04:47Z",
+        "thumbnail": "https://i.ytimg.com/vi/OhJw1-VLlD4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCS_jWD7onnzTWAELNu_qfDg",
+      "name": "wozzy",
+      "profiles": [],
+      "video": {
+        "video": "VI0-2R1CgTA",
+        "title": "wozzy - bué longe (Official Audio Visualizer)",
+        "published": "2026-11-16T21:00:36Z",
+        "thumbnail": "https://i.ytimg.com/vi/VI0-2R1CgTA/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCscIAMYTuq0GEbXrrUL-3Rg",
+      "name": "GRAFENO",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "1bjIOURt59U",
+        "title": "GRAFENO - ANIMAL",
+        "published": "2024-06-13T14:19:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/1bjIOURt59U/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCt0ydE3mgrMAyMlg3hzwEkw",
+      "name": "Pedrem",
+      "profiles": [
+        {
+          "id": "pedrem",
+          "name": "Pedrem"
+        }
+      ],
+      "video": {
+        "video": "xKriX0pMu-w",
+        "title": "KBD - Viver Em Paz (Pedrem Remix)",
+        "published": "2026-09-08T14:08:35Z",
+        "thumbnail": "https://i.ytimg.com/vi/xKriX0pMu-w/hqdefault.jpg"
+      },
+      "short": {
+        "video": "sNXlUW33jOU",
+        "title": "Tony Carreira - Depois De Ti (Pedrem Remix) #tonycarreira #remix #portugal #tugas  #youtube",
+        "published": "2023-08-23T21:10:13Z",
+        "thumbnail": "https://i.ytimg.com/vi/sNXlUW33jOU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCt7wxHSxrwyQ5UXYAAwI73A",
+      "name": "joanapacheco",
+      "profiles": [],
+      "video": {
+        "video": "yRzOP1fQcwE",
+        "title": "Joana Pacheco - Embarca",
+        "published": "2026-03-05T17:59:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/yRzOP1fQcwE/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCtoF6iECUy4HjAFYBR_QOgg",
+      "name": "Xirita",
+      "profiles": [],
+      "video": {
+        "video": "ZxKIDM6PNFg",
+        "title": "Xirita- Veneno 🦠",
+        "published": "2021-08-21T18:19:54Z",
+        "thumbnail": "https://i.ytimg.com/vi/ZxKIDM6PNFg/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCtuCLQ8H8u8gpA78xc4os2A",
+      "name": "NTK",
+      "profiles": [],
+      "video": {
+        "video": "DqPTr9PNGwQ",
+        "title": "NTK - Triste Pela Amada (feat. Joana Pacheco)",
+        "published": "2026-01-17T19:42:26Z",
+        "thumbnail": "https://i.ytimg.com/vi/DqPTr9PNGwQ/hqdefault.jpg"
+      },
+      "short": {
+        "video": "R_XhKBVtGeY",
+        "title": "NTK - GINCANA (OUT NOW) #rap #azores #musica #music",
+        "published": "2026-03-22T16:31:35Z",
+        "thumbnail": "https://i.ytimg.com/vi/R_XhKBVtGeY/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCTXWk72QvFuxUmqogcXKLIw",
+      "name": "Ryo Mindel",
+      "profiles": [
+        {
+          "id": "ryo-mindel",
+          "name": "Ryo Mindel"
+        }
+      ],
+      "video": null,
+      "short": {
+        "video": "XH9DcjTvCTM",
+        "title": "\"Jar of Hearts\" Ryo Mindel #music #cover #portugal #açores",
+        "published": "2026-10-03T08:24:56Z",
+        "thumbnail": "https://i.ytimg.com/vi/XH9DcjTvCTM/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCu5MIMXdQ5JF1mPk8s4mVOg",
+      "name": "CANAL BOTAAÇO",
+      "profiles": [
+        {
+          "id": "botaaco",
+          "name": "Botaaço"
+        }
+      ],
+      "video": {
+        "video": "Xl_tsXOPty4",
+        "title": "SE ÉS BODYBUILDER, TENS DE TER UMA MOTA DESTAS! 🏍️🚀",
+        "published": "2026-12-05T13:37:09Z",
+        "thumbnail": "https://i.ytimg.com/vi/Xl_tsXOPty4/hqdefault.jpg"
+      },
+      "short": {
+        "video": "pYwyxlwqCzQ",
+        "title": "Arranque a patrão , Peugeot XSI 1.6 8vl ilha do Faial #3",
+        "published": "2022-07-10T00:16:57Z",
+        "thumbnail": "https://i.ytimg.com/vi/pYwyxlwqCzQ/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCVPp_9FpUyjeZXX6Tskg2bw",
+      "name": "J O Λ O M O N I Z",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "xeDY3NOoMbg",
+        "title": "▪︎ \"Cheira a Natal\" de Patrícia Bettencourt e José Medeiros!🎄🎁🎶 Feliz Natal!!💙💚",
+        "published": "2025-12-24T15:35:48Z",
+        "thumbnail": "https://i.ytimg.com/vi/xeDY3NOoMbg/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCVXq9WEGzMMouiyGBw8Wp5g",
+      "name": "CS GAPPY",
+      "profiles": [
+        {
+          "id": "cs-gappy",
+          "name": "CS GAPPY"
+        }
+      ],
+      "video": {
+        "video": "IWEzrXDw7gM",
+        "title": "FURIA - eu sou bonito inteligente e corajoso, e sou furioso (música)",
+        "published": "2026-10-26T16:23:02Z",
+        "thumbnail": "https://i.ytimg.com/vi/IWEzrXDw7gM/hqdefault.jpg"
+      },
+      "short": {
+        "video": "sd52C0IjYWo",
+        "title": "Sandro G2 - Uptown #açores #azores #music #portugal #csgappy",
+        "published": "2026-09-27T22:39:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/sd52C0IjYWo/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCww92RNTNTLnffHzzJ4qU_w",
+      "name": "GUII",
+      "profiles": [],
+      "video": {
+        "video": "vnEY4o8Tvaw",
+        "title": "GUII x DUBOX x SHINY - AirMAX$",
+        "published": "2024-07-22T00:35:52Z",
+        "thumbnail": "https://i.ytimg.com/vi/vnEY4o8Tvaw/hqdefault.jpg"
+      },
+      "short": {
+        "video": "BkVYFAQGW54",
+        "title": "“Passaporte” ft. Jessica Sousa - 9 de março 21h00",
+        "published": "2023-03-04T19:49:35Z",
+        "thumbnail": "https://i.ytimg.com/vi/BkVYFAQGW54/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCXXBpY-C87veG23ZoZsmtYQ",
+      "name": "SHINY",
+      "profiles": [
+        {
+          "id": "shiny",
+          "name": "SHINY"
+        }
+      ],
+      "video": null,
+      "short": {
+        "video": "hlq-tsjAG0U",
+        "title": "É um camarãozinho e um doce da casa #musica #tugacore",
+        "published": "2025-12-28T17:16:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/hlq-tsjAG0U/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UCZf0H_b_XFaEw9YSpb70w-Q",
+      "name": "Sandro G - Official",
+      "profiles": [
+        {
+          "id": "sandro-g",
+          "name": "Sandro G"
+        }
+      ],
+      "video": {
+        "video": "Q3XSk9Om-w4",
+        "title": "As Palavras da Minha Avó",
+        "published": "2021-05-01T19:31:25Z",
+        "thumbnail": "https://i.ytimg.com/vi/Q3XSk9Om-w4/hqdefault.jpg"
+      },
+      "short": null
+    },
+    {
+      "id": "UCzwsnvYMhNH6lz0WfijpkUA",
+      "name": "The Music Box Azores",
+      "profiles": [],
+      "video": null,
+      "short": {
+        "video": "jH94avE950M",
+        "title": "( Cover) Seria estúpido ligar-te - Carolina de Deus. 🫶🏼",
+        "published": "2025-12-06T20:59:40Z",
+        "thumbnail": "https://i.ytimg.com/vi/jH94avE950M/hqdefault.jpg"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-10T11:27:32.642Z"
+}
