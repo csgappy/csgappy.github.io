@@ -42,3 +42,6 @@ select{color-scheme:dark}select option{background:#14243c;color:#fff}
   .site-header nav ul{gap:1px}
   .site-header nav a{font-size:.76rem;padding-inline:5px}
 }
+
+/* CS GAPPY — cada destino ocupa um item independente. */
+@media(min-width:1101px){.site-header #menu>li{display:flex;align-items:center;flex:none}.site-header #menu>li>a{white-space:nowrap}}

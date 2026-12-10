@@ -5,7 +5,7 @@ module.exports=function integrarNavegacao(out){
  const absolute=s=>s.replace(/\b(href|src)="(?!https?:|\/|mailto:)([^" ]+)"/g,(_,k,v)=>`${k}="/${v}"`);
  // CS GAPPY: corrigir apenas hiperligações públicas, nunca endpoints de envio.
  const candidaturas=s=>s.replace(/(<a\b[^>]*?\bhref\s*=\s*)(["'])(?:https:\/\/script\.google\.com\/macros\/s\/AKfycbyt2IBFLNEZrBtoheZvoeROJgDZm7HHe9VSOkEcSGe9AklxMNkL_7yLuPTnHiHNp0G3jw\/exec|(?:\.\.\/)*\/?adicionar-artista\/)(\2)/gi,(_,prefix,q)=>prefix+q+'/candidatura-ao-diretorio/'+q);
- const header=candidaturas(absolute(home.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)[0])).replace(/href="\/adicionar-artista\/"/g,'href="/candidatura-ao-diretorio/"').replace('<header>','<header class="site-header">').replace(/<a[^>]*href="\/areas\/"[^>]*>Áreas<\/a>/g,'').replace(/(<a[^>]*>Candidatura ao diretório<\/a>)/,'$1<a href="/submeter-uma-letra/">Submeter uma letra</a>');
+ const header=candidaturas(absolute(home.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)[0])).replace(/href="\/adicionar-artista\/"/g,'href="/candidatura-ao-diretorio/"').replace('<header>','<header class="site-header">').replace(/<li>\s*<a[^>]*href="\/areas\/"[^>]*>Áreas<\/a>\s*<\/li>/g,'').replace(/(<li>\s*<a[^>]*>Candidatura ao diretório<\/a>\s*<\/li>)/,'$1<li><a href="/submeter-uma-letra/">Submeter uma letra</a></li>');
  const footer=candidaturas(absolute(home.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/i)[0])).replace('<footer>','<footer class="site-footer">');
  let count=0;
  function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory()){walk(f);continue;}if(!e.name.endsWith('.html'))continue;
@@ -19,7 +19,7 @@ module.exports=function integrarNavegacao(out){
  h=h.replace(old,()=>nav);if(full&&!rel.startsWith('letras/'))h=h.replace(/<main\b[^>]*>/i,m=>m+'<div class="site-full-tools">'+full[0]+'</div>');
  if(/<footer\b/i.test(h))h=h.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/i,()=>footer);else h=h.replace(/<\/main>/i,'</main>'+footer);
  if(rel.startsWith('letras/'))h=h.replace(/<button\b[^>]*data-fullscreen[^>]*>[\s\S]*?<\/button>/gi,'');
- h=h.replace(/<\/head>/i,'<link rel="stylesheet" href="/css/navegacao.css"><script defer src="/js/navegacao.js"></script></head>');
+ h=h.replace(/<\/head>/i,'<link rel="stylesheet" href="/css/navegacao.css?v=menu-3"><script defer src="/js/navegacao.js"></script></head>');
  h=h.replace(/href="(?:\.\.\/)*\/?adicionar-artista\/"/g,'href="/candidatura-ao-diretorio/"');h=h.replace(/href="(?:\.\.\/|\.\/|\/)*css\/style\.css(?:\?[^"]*)?"/g,'href="/css/style.css?v=fundo-26"');fs.writeFileSync(f,candidaturas(h));count++;
  }}walk(out);
  const legacy=path.join(out,'adicionar-artista','index.html');
