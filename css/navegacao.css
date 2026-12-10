@@ -45,3 +45,16 @@ select{color-scheme:dark}select option{background:#14243c;color:#fff}
 
 /* CS GAPPY — cada destino ocupa um item independente. */
 @media(min-width:1101px){.site-header #menu>li{display:flex;align-items:center;flex:none}.site-header #menu>li>a{white-space:nowrap}}
+
+/* CS GAPPY — o brilho acompanha o contorno real de cada cartão. */
+.card::before,.birthday-card::after,.song-card::after,.game-card::after,.novidade::after,.related-songs a::after{border-radius:inherit}
+/* Nas letras, a borda pertence ao LI, não ao link interior. */
+.letras-main #lista-letras li>.song-card{border-radius:inherit}
+
+/* CS GAPPY — brilho nas miniaturas de vídeos/Shorts e cartões Sobre. */
+.news-media,.about-feature{position:relative;isolation:isolate;overflow:hidden}
+@media(hover:hover) and (pointer:fine){
+ .news-media::after,.about-feature::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;z-index:2;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0),rgba(117,185,245,.22),transparent);transition:opacity .25s}
+ .news-media:hover::after,.about-feature:hover::after{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){.news-media::after,.about-feature::after{transition:none!important}}
