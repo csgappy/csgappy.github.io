@@ -3,5 +3,5 @@
 .csg-consent{position:fixed;bottom:16px;left:16px;right:16px;max-width:560px;margin:auto;padding:18px;border-radius:16px;line-height:1.5;font-size:15px;max-height:85vh;overflow:auto}
 .csg-consent strong{font-size:18px}.csg-consent p{margin:8px 0 14px}.csg-consent a{color:#a8d5ff;text-decoration:underline}
 .csg-consent-actions{display:flex;gap:10px}.csg-consent-actions button{flex:1;background:#1769d2;color:white;border:1px solid #75b9f5;border-radius:9px;padding:10px;font:inherit;font-weight:700;cursor:pointer}
-.csg-consent-settings{display:block;margin:16px auto;padding:8px 14px;border-radius:9px;font-size:13px;cursor:pointer}.csg-consent[hidden],.csg-consent-settings[hidden]{display:none!important}
+.csg-consent-settings{display:block;margin:8px auto 16px;padding:8px 12px;min-height:44px;background:transparent;border:0;border-radius:0;box-shadow:none;color:#a8c9ef;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.csg-consent-settings:hover{color:#fff}.csg-consent[hidden],.csg-consent-settings[hidden]{display:none!important}
 .csg-consent button:focus-visible,.csg-consent-settings:focus-visible{outline:3px solid #fff;outline-offset:3px}
