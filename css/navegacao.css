@@ -27,3 +27,17 @@ select{color-scheme:dark}select option{background:#14243c;color:#fff}
 
 /* CS GAPPY — seis destinos móveis */
 @media(max-width:760px){.mobile-dock>a,.mobile-dock>button{flex:1;min-width:0}.mobile-dock button[aria-expanded=true]{color:#75b9f5}.mobile-dock{gap:0}}
+
+/* CS GAPPY — cabeçalho de largura total em computador. */
+@media (min-width:1101px){
+  .site-header .wrap.nav{width:100%;max-width:none;padding-inline:clamp(20px,2.1vw,40px);gap:clamp(12px,2vw,38px)}
+  .site-header .nav>nav{flex:1;min-width:0}
+  .site-header nav ul{justify-content:space-evenly;gap:clamp(4px,0.65vw,14px)}
+  .site-header nav a{display:block;padding-inline:clamp(5px,0.65vw,14px)}
+}
+@media (min-width:1101px) and (max-width:1279px){
+  .site-header .nav{gap:10px}
+  .site-header .logo img{width:150px}
+  .site-header nav ul{gap:2px}
+  .site-header nav a{font-size:.82rem;padding-inline:5px}
+}
