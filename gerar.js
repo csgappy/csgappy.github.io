@@ -423,6 +423,41 @@ const home=fs.readFileSync(path.join(OUT,'index.html'),'utf8');
 @media(max-width:700px){#diretorio #lista.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#diretorio.dir{padding-top:20px}}
 </style></head>`);
   }
+  // CS GAPPY — página institucional independente, sem alterar a página inicial.
+  if(route==='sobre'){
+    const features=[
+      ['Personalidades','Perfis, biografias, especialidades e ligações oficiais de personalidades açorianas.','/personalidades/'],
+      ['Aniversários','Consulta datas de aniversário e descobre quem celebra o seu dia.','/aniversarios/'],
+      ['Letras','Explora letras de músicas açorianas e contribui para a sua divulgação e preservação.','/letras/'],
+      ['YouTube News','Acompanha os vídeos e Shorts recentes dos canais incluídos na plataforma.','/youtube-news/'],
+      ['Jogos','Experimenta jogos gratuitos e desafios de geografia, bandeiras e futebol.','/jogos/']
+    ];
+    fixed=fixed.replace(/<main>[\s\S]*?<\/main>/i,`<main id="main" class="about-page"><div class="wrap about-wrap">
+      <section class="about-intro"><h1>Sobre o CS GAPPY</h1><p>O CS GAPPY é uma plataforma digital independente e gratuita dedicada à divulgação de personalidades, música e cultura dos Açores.</p><p>O objetivo é reunir informação dispersa, facilitar a descoberta de talentos das nove ilhas e dar visibilidade a diferentes percursos, independentemente da sua notoriedade ou dimensão.</p></section>
+      <section aria-labelledby="about-explore"><h2 id="about-explore">Explora a plataforma</h2><div class="about-features">${features.map(([name,desc,url])=>`<a class="about-feature" href="${url}"><h3>${name}</h3><p>${desc}</p><span aria-hidden="true">Explorar →</span></a>`).join('')}</div></section>
+      <section aria-labelledby="about-join"><h2 id="about-join">Participa no projeto</h2><div class="about-features about-participation"><article class="about-feature"><h3>Candidatura ao diretório</h3><p>Tens ligação aos Açores e desenvolves atividade numa das áreas do diretório? Envia a tua candidatura. As submissões são avaliadas antes da publicação.</p><a class="btn p" href="/candidatura-ao-diretorio/">Enviar candidatura</a></article><article class="about-feature"><h3>Submeter uma letra</h3><p>Contribui com letras de músicas açorianas para avaliação e eventual publicação na plataforma.</p><a class="btn p" href="/submeter-uma-letra/">Enviar letra</a></article></div></section>
+      <section class="about-note"><h2>Informação e privacidade</h2><p>A inclusão no diretório é gratuita. Para informações sobre candidaturas, correção ou remoção de dados, consulta as <a href="/adicionar-artista/">informações sobre candidaturas</a> e a <a href="/privacidade/">política de privacidade</a>.</p></section>
+    </div></main>`);
+    fixed=fixed.replace(/<script\b[^>]*src="\/js\/(?:app|aniversarios|util)\.js[^" ]*"[^>]*><\/script>/g,'');
+    fixed=fixed.replace('</head>',`<style>/* CS GAPPY — Sobre, layout responsivo */
+.about-page .about-wrap{max-width:1600px;padding:32px 24px 48px}
+.about-page section{padding:0;margin:0 0 32px}
+.about-page h1{font-size:clamp(1.8rem,3vw,2.7rem);margin-bottom:16px}
+.about-page h2{font-size:clamp(1.3rem,2vw,1.65rem);margin-bottom:16px}
+.about-page p{color:#d4e3f7;line-height:1.65;overflow-wrap:anywhere}
+.about-intro p{max-width:90ch;margin:0 0 10px}
+.about-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.about-feature{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;padding:22px;border:1px solid var(--line);border-radius:16px;background:rgba(15,28,47,.65);text-decoration:none;color:inherit}
+.about-feature h3{font-size:1.12rem;color:var(--sky)}
+.about-feature span{margin-top:auto;color:var(--sky)}
+a.about-feature:hover,a.about-feature:focus-visible{border-color:var(--sky)}
+.about-participation{grid-template-columns:repeat(2,minmax(0,1fr))}
+.about-feature .btn{margin-top:auto;white-space:normal;text-align:center}
+.about-page .about-note{margin-bottom:0}
+@media(max-width:1000px){.about-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.about-page .about-wrap{padding:24px 16px 32px}.about-features{grid-template-columns:1fr}.about-feature{padding:18px}.about-page section{margin-bottom:24px}}
+</style></head>`);
+  }
   fs.mkdirSync(path.join(OUT,route),{recursive:true});w(route+'/index.html',fixed);
  }
 

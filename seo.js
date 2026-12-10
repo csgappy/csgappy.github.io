@@ -153,7 +153,7 @@ const pages={
  '/':['CS GAPPY — Personalidades dos Açores','Descobre personalidades açorianas, perfis, biografias, música, vídeos e projetos das nove ilhas dos Açores.','WebSite'],
  '/personalidades/':['Personalidades dos Açores | CS GAPPY','Explora perfis de músicos, desportistas, humoristas, criadores digitais e outras personalidades açorianas. Pesquisa por nome, ilha ou área.','CollectionPage'],
  '/areas/':['Áreas de atividade dos Açores | CS GAPPY','Descobre personalidades açorianas por área de atividade e especialidade no diretório CS GAPPY.','CollectionPage'],
- '/sobre/':['Sobre o CS GAPPY | Diretório dos Açores','Conhece o projeto CS GAPPY, dedicado à descoberta e divulgação de personalidades dos Açores.','AboutPage'],
+ '/sobre/':['Sobre o CS GAPPY | Plataforma dos Açores','Conhece o CS GAPPY, plataforma gratuita de divulgação de personalidades, música, letras, vídeos e cultura dos Açores.','AboutPage'],
  '/aniversarios/':['Aniversários das personalidades dos Açores | CS GAPPY','Consulta os aniversários das personalidades açorianas por dia, mês, ilha e área de atividade.','CollectionPage'],
  '/youtube-news/':['YouTube News — Vídeos dos Açores | CS GAPPY','Descobre as últimas publicações em vídeo dos canais açorianos acompanhados pelo CS GAPPY.','CollectionPage'],
  '/youtube-news/videos/':['YouTube News — Vídeos dos Açores | CS GAPPY','Descobre as últimas publicações em vídeo dos canais açorianos acompanhados pelo CS GAPPY.','CollectionPage'],
