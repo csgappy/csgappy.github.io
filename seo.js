@@ -148,4 +148,32 @@ function home(template,c) {
   return template.slice(0,i+start.length)+'\n'+body+'\n'+template.slice(j);
 }
 
-module.exports={SITE,IMAGE,meta,json,catalog,render,home};
+// CS GAPPY — metadados únicos para páginas institucionais e coleções.
+const pages={
+ '/':['CS GAPPY — Personalidades dos Açores','Descobre personalidades açorianas, perfis, biografias, música, vídeos e projetos das nove ilhas dos Açores.','WebSite'],
+ '/personalidades/':['Personalidades dos Açores | CS GAPPY','Explora perfis de músicos, desportistas, humoristas, criadores digitais e outras personalidades açorianas. Pesquisa por nome, ilha ou área.','CollectionPage'],
+ '/areas/':['Áreas de atividade dos Açores | CS GAPPY','Descobre personalidades açorianas por área de atividade e especialidade no diretório CS GAPPY.','CollectionPage'],
+ '/sobre/':['Sobre o CS GAPPY | Diretório dos Açores','Conhece o projeto CS GAPPY, dedicado à descoberta e divulgação de personalidades dos Açores.','AboutPage'],
+ '/aniversarios/':['Aniversários das personalidades dos Açores | CS GAPPY','Consulta os aniversários das personalidades açorianas por dia, mês, ilha e área de atividade.','CollectionPage'],
+ '/youtube-news/':['YouTube News — Vídeos dos Açores | CS GAPPY','Descobre as últimas publicações em vídeo dos canais açorianos acompanhados pelo CS GAPPY.','CollectionPage'],
+ '/youtube-news/videos/':['YouTube News — Vídeos dos Açores | CS GAPPY','Descobre as últimas publicações em vídeo dos canais açorianos acompanhados pelo CS GAPPY.','CollectionPage'],
+ '/youtube-news/shorts/':['YouTube Shorts dos Açores | CS GAPPY','Descobre os Shorts mais recentes dos canais açorianos acompanhados pelo CS GAPPY.','CollectionPage'],
+ '/jogos/':['Jogos gratuitos online | CS GAPPY','Explora os jogos gratuitos do CS GAPPY, incluindo desafios de geografia, bandeiras e futebol.','CollectionPage'],
+ '/jogos/flappy-gappy/':['Flappy Gappy — Jogo online | CS GAPPY','Joga Flappy Gappy gratuitamente no navegador e tenta superar a tua pontuação.','WebPage'],
+ '/jogos/gappy-maps/':['Gappy Maps — Jogo de geografia | CS GAPPY','Explora mapas e testa os teus conhecimentos de geografia no Gappy Maps.','WebPage'],
+ '/jogos/gappy-flags/':['Gappy Flags — Jogo de bandeiras | CS GAPPY','Testa os teus conhecimentos de bandeiras no jogo Gappy Flags.','WebPage'],
+ '/jogos/gappy-penalty/':['Gappy Penalty — Jogo de futebol | CS GAPPY','Joga Gappy Penalty, o desafio de grandes penalidades do CS GAPPY.','WebPage'],
+ '/privacidade/':['Privacidade e proteção de dados | CS GAPPY','Consulta como o CS GAPPY trata os dados das candidaturas e como pedir a correção ou remoção de um perfil.','WebPage'],
+ '/candidatura-ao-diretorio/':['Candidatura ao diretório | CS GAPPY','Submete uma candidatura para avaliação e eventual inclusão no diretório de personalidades dos Açores.','WebPage'],
+ '/submeter-uma-letra/':['Submeter uma letra | CS GAPPY','Envia uma letra de música para avaliação pelo CS GAPPY.','WebPage']
+};
+function refresh(html,route){
+ const p=pages[route];if(!p)return html;
+ const [title,description,kind]=p;
+ const canonical=route==='/youtube-news/videos/'?'/youtube-news/':route;
+ const noindex=/name="robots"[^>]*content="[^"]*noindex/i.test(html);
+ const block=meta({title,description,route:canonical,noindex});
+ const schema=json({'@type':kind,'@id':SITE+canonical,name:title,description,url:SITE+canonical,inLanguage:'pt-PT',...(kind==='WebSite'?{alternateName:'CS GAPPY — Diretório de personalidades dos Açores'}:{isPartOf:{'@id':SITE+'/'}})});
+ return html.replace(/<head\b[^>]*>[\s\S]*?<\/head>/i,h=>h.replace(/<title>[\s\S]*?<\/title>|<meta\b[^>]*(?:name="(?:description|robots|twitter:[^"]+)"|property="og:[^"]+")[^>]*>|<link\b[^>]*rel="canonical"[^>]*>|<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/gi,'').replace('</head>',block+'\n'+schema+'\n</head>'));
+}
+module.exports={SITE,IMAGE,meta,json,catalog,render,home,refresh};

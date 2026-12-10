@@ -44,7 +44,7 @@ t('SEO: catálogo com nove ilhas, ligações HTML, sitemap e metadados consisten
     const esperados=dados.artistas.filter(a=>!a.demo&&(a.generos||[]).some(v=>normalizarGenero(v)===normalizarGenero(g.label))).map(a=>a.id).sort();
     A.deepStrictEqual(g.artists.map(a=>a.id).sort(),esperados,g.label);
   }
-  const routes=['/youtube-news/','/youtube-news/videos/','/youtube-news/shorts/','/','/personalidades/','/areas/','/sobre/','/letras/',...require('./letras-build')(R,dados.artistas,()=>{},SEO.SITE,s=>s,path.join(tmp,'rotas')).urls.slice(1).map(u=>new URL(u).pathname),'/jogos/','/jogos/flappy-gappy/','/aniversarios/','/privacidade/','/adicionar-artista/','/ilhas/','/generos/',
+  const routes=['/youtube-news/','/youtube-news/videos/','/youtube-news/shorts/','/','/personalidades/','/areas/','/sobre/','/letras/',...require('./letras-build')(R,dados.artistas,()=>{},SEO.SITE,s=>s,path.join(tmp,'rotas')).urls.slice(1).map(u=>new URL(u).pathname),'/jogos/','/jogos/flappy-gappy/','/jogos/gappy-maps/','/jogos/gappy-flags/','/jogos/gappy-penalty/','/aniversarios/','/privacidade/','/adicionar-artista/','/ilhas/','/generos/',
     ...c.islands.map(g=>g.route),...c.genres.map(g=>g.route),...dados.artistas.map(a=>'/personalidades/'+a.id+'/')];
   const sm=rd(R+'/sitemap.xml');
   const locs=[...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
@@ -58,8 +58,8 @@ t('SEO: catálogo com nove ilhas, ligações HTML, sitemap e metadados consisten
     const file=route+'index.html',h=rd(R+file),url=SEO.SITE+route;
     for(const pattern of [/<title>/g,/<meta name="description"/g,/<link rel="canonical"/g])
       A.strictEqual([...h.matchAll(pattern)].length,1,route);
-    A.ok(h.includes('href="'+url+'"')&&h.includes('og:image')&&h.includes('twitter:card'),route);
-    A.strictEqual(locs.includes(url),!h.includes('content="noindex, follow"'),route);
+    A.ok(h.includes('href="'+(route==='/youtube-news/videos/'?SEO.SITE+'/youtube-news/':url)+'"')&&h.includes('og:image')&&h.includes('twitter:card'),route);
+    A.strictEqual(locs.includes(url),route!=='/youtube-news/videos/'&&!h.includes('content="noindex, follow"'),route);
     const ld=JSON.parse(/application\/ld\+json">(.*?)<\/script>/s.exec(h)[1]);
     A.strictEqual(ld['@context'],'https://schema.org');
     A.ok(!/birthDate|email|SEGREDO-INTERNO/.test(JSON.stringify(ld)),route);

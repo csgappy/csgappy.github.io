@@ -74,6 +74,7 @@ if(erros.length){
 const w=(p,c)=>{
   p=path.join(OUT,p);
   fs.mkdirSync(path.dirname(p),{recursive:true});
+  if (p.endsWith(".html")) c=SEO.refresh(c,'/'+path.relative(OUT,p).split(path.sep).join('/').replace(/index\.html$/,''));
   if (p.endsWith(".html")) c = c.replace(/<!doctype[^>]*>/i, m => m + "\n<!-- CS GAPPY | https://csgappy.github.io/ | Identifica\u00e7\u00e3o do projeto; direitos de terceiros preservados. -->").replace(/<head\b[^>]*>/i, m => m + "<meta name=\"author\" content=\"CS GAPPY\">");
   if (p.endsWith(".xml")) c = c.replace(/<\?xml[^?]*\?>/, m => m + "\n<!-- CS GAPPY | https://csgappy.github.io/ | Identifica\u00e7\u00e3o do projeto; direitos de terceiros preservados. -->");
   fs.writeFileSync(p,c);
@@ -107,7 +108,7 @@ function pagina(a){
   const grupo=/duo|banda|grupo/i.test(a.tipo||'');
   const title=a.nome+(a.ilha?' — '+a.ilha:(gen[0]?' — '+gen[0]:''))+' | CS GAPPY';
   const base=(a.apresentacao||'').trim().replace(/\s+/g,' ');
-  const fallback=a.nome+(a.ilha?' · '+a.ilha:'')+(gen.length?' · '+gen.join(', '):'')+'. Perfil no CS GAPPY.';
+  const fallback=a.nome+' — '+[...(a.especialidades||[]),areas.find(x=>x.id===a.areaPrincipal)?.nome,a.ilha&&a.ilha+' (Açores)'].filter(Boolean).join(' · ')+'. Consulta o perfil no CS GAPPY.';
   const summary=base || fallback;
   const d=summary.length>160 ? summary.slice(0,157).replace(/\s+\S*$/,'')+'…' : summary;
   const ld={
@@ -117,6 +118,7 @@ function pagina(a){
     url,
     description:d
   };
+  if(!grupo&&a.especialidades?.length)ld.jobTitle=a.especialidades.join(', ');
   if(a.foto)ld.image=fotoAbs(a.foto);
   if(gen.length&&grupo)ld.genre=gen;
   if(L.length)ld.sameAs=L.map(([k,v])=>v);
@@ -428,9 +430,9 @@ const categorias=SEO.render(catalogo,w,OUT);
 
 const urls=[
   SITE+'/',
-  SITE+'/youtube-news/', SITE+'/youtube-news/videos/', SITE+'/youtube-news/shorts/', SITE+'/aniversarios/', SITE+'/personalidades/', SITE+'/areas/', SITE+'/sobre/',
+  SITE+'/youtube-news/', SITE+'/youtube-news/shorts/', SITE+'/aniversarios/', SITE+'/personalidades/', SITE+'/areas/', SITE+'/sobre/',
   SITE+'/jogos/',
-  SITE+'/jogos/flappy-gappy/',
+  SITE+'/jogos/flappy-gappy/', SITE+'/jogos/gappy-maps/', SITE+'/jogos/gappy-flags/', SITE+'/jogos/gappy-penalty/',
   SITE+'/privacidade/',
   ...categorias,
   ...letras.urls,
