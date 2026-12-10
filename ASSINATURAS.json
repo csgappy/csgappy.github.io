@@ -5,7 +5,7 @@
   "ficheiros": [
     {
       "ficheiro": ".github/workflows/gerar.yml",
-      "sha256": "1b7d2f3c5bb074e05e632037ec44037be42a9b49a343e902568a45de1a532c89",
+      "sha256": "cbd59221467f23d997fed8e27dc9fc0dbf1a4d71cb6d084fcd6c81c15c2766c0",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -26,6 +26,11 @@
     {
       "ficheiro": "LEIA-ME-DESIGN.txt",
       "sha256": "c78b3d5b81541b978b4b8147985172c903d1f308c94e7d060f0dc4b358921575",
+      "assinatura": "inventário CS GAPPY; créditos preservados"
+    },
+    {
+      "ficheiro": "LEIA-ME-IMAGENS.txt",
+      "sha256": "3b4a30cefdd265c0eb7537b883d56055ba6cff2050f43b842c47f453f5f79e48",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -1930,17 +1935,17 @@
     },
     {
       "ficheiro": "js/aniversarios.js",
-      "sha256": "24997988466f39f77f4a2821885482d806181d2ee0d90ea36e50250ec8419f35",
+      "sha256": "8249d771a2b2d35aaba8a547d2bf6dd08701e41ca3b78dbb5cc0032fae1cec28",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
       "ficheiro": "js/app.js",
-      "sha256": "d164030ffb04723b96e8c7d494a704328bb395d26b03f58096eed7d1688180ee",
+      "sha256": "ee4f3bb24d979216362bbcac9297bdc5f108380155a9d0fc1cb0a2c6a6fc1812",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
       "ficheiro": "js/artista.js",
-      "sha256": "08fe758e384314b2f4e9dacad4010eb3d64f6c938281a7b19a7aa3ede5f0c22f",
+      "sha256": "413a032ff52748b53a2f9f482c7dcc3e4c9e2c25828f66052c9ec535441a6d9b",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -1975,7 +1980,7 @@
     },
     {
       "ficheiro": "js/submissao-artistas.js",
-      "sha256": "110c8099d903a4e054a03c7cfdd4c428e4f0d57cd715bbcd82540e04c12730b1",
+      "sha256": "3bfc95ca71fca3b690701391d3780f384ff51d4fb0c348452b2b887c462292f4",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -2016,6 +2021,11 @@
     {
       "ficheiro": "navegacao.js",
       "sha256": "2f6a213d272e46069dc1f1683b2f73cdd642b0103a95225c76a5eb1f763dad23",
+      "assinatura": "inventário CS GAPPY; créditos preservados"
+    },
+    {
+      "ficheiro": "otimizar-imagens.py",
+      "sha256": "f409e9fc379cacfff50b7e8b4f2b7fc84dc1431a0a18c51e17eb714da694c050",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {
@@ -2141,6 +2151,11 @@
     {
       "ficheiro": "submeter-uma-letra/index.html",
       "sha256": "2f7378fb7d189ccf12a77ce225c191d7fd96cebfe9f74a2125e9592c4b918da3",
+      "assinatura": "inventário CS GAPPY; créditos preservados"
+    },
+    {
+      "ficheiro": "testar-imagens.py",
+      "sha256": "5955691f9d035cfc214d162eaac7faca0011af4f54501c0337bcc5657415e116",
       "assinatura": "inventário CS GAPPY; créditos preservados"
     },
     {

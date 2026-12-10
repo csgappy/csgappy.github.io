@@ -1,0 +1,30 @@
+CS GAPPY — Otimização automática de fotografias
+https://csgappy.github.io/ | Créditos de terceiros preservados.
+
+INSTALAÇÃO
+1. Guarda uma cópia do repositório atual.
+2. Extrai o ZIP de atualização. Copia os ficheiros para a raiz do repositório,
+   mantendo as pastas js e .github/workflows. Confirma a substituição.
+3. Faz commit de todos os ficheiros juntos na branch main.
+4. Em Actions, acompanha «Gerar e publicar o site». Se necessário, executa Run workflow.
+5. Confirma a página inicial, perfis, aniversários e formulário de letras em PC e telemóvel.
+
+Não é necessário alterar Apps Script, Google Sheets, imagens originais ou dados.
+A otimização ocorre na pasta pública _site após a montagem. As variantes são
+regeneradas em cada publicação; não é necessário carregá-las manualmente.
+Os originais continuam disponíveis, inclusive para metadados e partilhas.
+Fotografias locais em img/artistas: WebP qualidade 95, sem ampliação, sem corte,
+com proporções e perfil ICC preservados quando presente. A conversão é descartada
+se for maior que o original. O navegador escolhe a resolução por srcset.
+Imagens externas, jogos, SVG, logótipos e favicons permanecem intactos.
+
+TESTES LOCAIS
+17 fotografias, 62 variantes WebP; 79 referências de catálogo validadas,
+além dos srcset estáticos. 28 testes gerais, testes de áreas e letras passaram.
+Amostra de fontes padrão dos cartões: 6 883 428 bytes originais contra
+960 361 bytes otimizados (86% de redução). O tráfego real varia por ecrã/cache.
+Não foi realizado deploy real nem teste visual em navegador. Qualidade 95
+é compressão com perdas; os originais são preservados.
+
+REVERTER
+Reverte o commit desta atualização e executa novamente o workflow.

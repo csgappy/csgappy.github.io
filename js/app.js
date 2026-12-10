@@ -4,7 +4,9 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const ILHAS=['Santa Maria','São Miguel','Terceira','Graciosa','São Jorge','Pico','Faial','Flores','Corvo','Várias ilhas'];
 let D={generos:[],artistas:[]},base=[],gen='';
 function card(a,i){
-  const img=a.foto?`<img src="${esc(a.foto.startsWith('http')?a.foto:'/'+a.foto)}" alt="Foto de ${esc(a.nome)}" loading="lazy">`:`<b>${esc([...a.nome][0])}</b>`;
+  const variantes=a.fotoVariantes||[];
+  const responsive=variantes.length?` srcset="${esc(variantes.map(v=>v.url+' '+v.width+'w').join(', '))}" sizes="(max-width: 700px) 48vw, 300px"`:'';
+  const img=a.foto?`<img src="${esc(variantes.find(v=>Math.max(v.width,v.height)>=480)?.url||variantes.at(-1)?.url||(a.foto.startsWith('http')?a.foto:'/'+a.foto))}" alt="Foto de ${esc(a.nome)}" loading="lazy" decoding="async"${responsive}>`:`<b>${esc([...a.nome][0])}</b>`;
   return `<a class="card" style="--h:${190+i*37}" href="/personalidades/${encodeURIComponent(a.id)}/"><div class="ph"><span class="num">${String(i+1).padStart(2,'0')}</span>${a.ilha?`<span class="isl">${esc(a.ilha)}</span>`:''}${img}</div><div class="info"><h3>${esc(a.nome)}${CSG.selo(a)}</h3><span class="tag">${esc(D.areas.find(x=>x.id===a.areaPrincipal)?.nome||'Música')}</span>${a.demo?'<span class="tag demo">DEMO</span>':''}<span class="go" aria-hidden="true">→</span></div></a>`;
 }
 function render(){
