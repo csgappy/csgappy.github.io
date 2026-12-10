@@ -6,5 +6,3 @@
 /* CS GAPPY — endereços antigos */
 if(location.pathname==='/'){const routes={'#inicio':'/','#diretorio':'/personalidades/','#sobre':'/sobre/','#areas':'/areas/'};if(routes[location.hash])location.replace(routes[location.hash]);}
 
-/* CS GAPPY — manter cursor nativo nos jogos. */
-if(location.pathname.startsWith('/jogos/') || location.pathname==='/jogos') document.body.classList.add('csg-native-cursor');

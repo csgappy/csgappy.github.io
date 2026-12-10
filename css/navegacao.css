@@ -58,12 +58,3 @@ select{color-scheme:dark}select option{background:#14243c;color:#fff}
  .news-media:hover::after,.about-feature:hover::after{opacity:1}
 }
 @media(prefers-reduced-motion:reduce){.news-media::after,.about-feature::after{transition:none!important}}
-
-/* CS GAPPY — cursor estático nativo, sem animações. */
-@media (hover:hover) and (pointer:fine) {
- html:not(:has(.arcade-immersive)) body:not(.csg-native-cursor) {cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2211%22%20fill%3D%22none%22%20stroke%3D%22%232589ef%22%20stroke-opacity%3D%22.25%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2375b9ff%22%20stroke-width%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%222%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E") 16 16,auto}
- body:not(.csg-native-cursor) :is(a,button,summary,[role="button"]) {cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2211%22%20fill%3D%22none%22%20stroke%3D%22%232589ef%22%20stroke-opacity%3D%22.25%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2375b9ff%22%20stroke-width%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%222%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E") 16 16,pointer}
- body:not(.csg-native-cursor) :is(input,textarea,[contenteditable],[role="textbox"]) {cursor:text}
- body:not(.csg-native-cursor) :is(select,input[type="checkbox"],input[type="radio"],input[type="range"],iframe,video,audio,canvas) {cursor:auto}
- body:not(.csg-native-cursor) :is(.arcade-immersive,.arcade-immersive *,video,iframe,canvas) {cursor:auto}
-}
