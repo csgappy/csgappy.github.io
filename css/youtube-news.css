@@ -44,3 +44,20 @@ html.news-playing{overflow:hidden}html.news-playing .mobile-dock,html.news-playi
 @media(min-width:761px) and (max-width:1000px){.news-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.news-section{padding:12px 0 24px}.news-toolbar{gap:8px}.news-toolbar #news-search{flex:1 1 180px;width:auto}.news-grid,[data-news=videos] .news-grid,[data-news=shorts] .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.news-card .news-info{padding:7px;gap:5px}.news-card .news-info h3{font-size:.84rem}.news-meta{font-size:.75rem}.news-actions a,.news-actions button{width:44px;height:44px}.news-media button span{width:38px;height:38px;font-size:22px}}
 @media(max-width:380px){.news-toolbar #news-search{flex-basis:100%}.news-toolbar .news-tabs{width:100%}.news-toolbar .news-tabs a{flex:1;text-align:center}.news-actions{gap:3px}}
+
+/* CS GAPPY — grelha aberta, uniforme e responsiva, exclusiva do YouTube News. */
+body[data-news] main.wrap{width:100%;max-width:1800px;box-sizing:border-box;padding-inline:clamp(12px,2.4vw,40px)}
+body[data-news] .news-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px;align-items:stretch}
+body[data-news=shorts] .news-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+body[data-news] .news-card{background:none;border:0;border-radius:0;box-shadow:none;padding:0;overflow:visible;min-width:0;transform:none}
+body[data-news] .news-media{border-radius:12px;overflow:hidden}
+body[data-news] .news-media button{border-radius:inherit}
+body[data-news] .news-media button:focus-visible{outline-offset:-3px}
+body[data-news] .news-card .news-info{padding:7px 0 0;gap:2px;min-width:0;min-height:calc(2 * 1.25em + 2 * 1.25em + 2px);font-size:.92rem;line-height:1.25}
+body[data-news] .news-card .news-info h3{margin:0;font-size:inherit;line-height:1.25;overflow-wrap:anywhere}
+body[data-news] .news-meta{display:flex;flex-wrap:wrap;gap:0 6px;align-items:baseline;font-size:.82rem;line-height:1.25;min-width:0}
+body[data-news] .news-meta a{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body[data-news] .news-meta time{white-space:nowrap;margin:0}
+@media(max-width:1000px){body[data-news] .news-grid,body[data-news=shorts] .news-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){body[data-news] .news-grid,body[data-news=shorts] .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}body[data-news] .news-card .news-info{font-size:.86rem}body[data-news] .news-meta{font-size:.75rem}}
+@media(max-width:374px){body[data-news=videos] .news-grid{grid-template-columns:1fr}}
