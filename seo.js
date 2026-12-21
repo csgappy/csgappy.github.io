@@ -129,7 +129,7 @@ function render(c, write, out) {
       const other=island?anchor('/generos/','Explorar por género','chip'):anchor('/ilhas/','Explorar por ilha','chip');
       write(route.slice(1)+'index.html','<!doctype html>\n<!-- CS GAPPY: página de catálogo gerada -->\n<html lang="pt-PT"><head>\n<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'+
         meta({title:h1+' | CS GAPPY',description:desc,route,noindex:!index})+'\n'+json(schema)+
-        '\n<meta name="theme-color" content="#071B3B"><link rel="icon" href="/img/marca/favicon.png"><link rel="stylesheet" href="/css/style.css?v=catalogo"></head><body>'+
+        '\n<meta name="theme-color" content="#071B3B"><link rel="stylesheet" href="/css/style.css?v=catalogo"><link rel="icon" href="/img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/marca/favicon.png"></head><body>'+
         '<a class="skip" href="#main">Saltar para o conteúdo</a>'+sharedMarkup('header')+
         '<main id="main"><section class="dir"><div class="wrap"><p class="eyebrow">'+eyebrow+'</p><h1 class="catalog-heading">'+esc(heading)+'</h1><p class="sub">'+esc(desc)+'</p>'+
         '<nav class="chips" aria-label="Explorar o diretório">'+nav+(!back?other:'')+'</nav><br>'+html+'</div></section></main>'+

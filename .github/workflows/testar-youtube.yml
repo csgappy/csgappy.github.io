@@ -12,4 +12,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node -e "const x=require('./data/youtube-news.json'); if(!Array.isArray(x.channels)) process.exit(1)"
+      - run: node testes-youtube-news.js

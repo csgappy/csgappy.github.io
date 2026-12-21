@@ -1,5 +1,32 @@
-/* CS GAPPY — testes locais do motor Apps Script; executar com caminho do módulo. */
+/* CS GAPPY — testes do cache público e, com o caminho do módulo, do motor Apps Script. */
 const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
+if (!process.argv[2]) {
+  const { channels } = require('./data/youtube-news.json');
+  assert.ok(Array.isArray(channels), 'O cache deve conter uma lista de canais');
+  const ids = new Set();
+  for (const channel of channels) {
+    assert.match(channel.id, /^UC[\w-]{22}$/);
+    assert.ok(!ids.has(channel.id), `Canal repetido: ${channel.id}`);
+    ids.add(channel.id);
+    assert.equal(typeof channel.name, 'string', channel.id);
+    assert.ok(Array.isArray(channel.profiles), channel.id);
+    for (const profile of channel.profiles) {
+      assert.match(profile.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+      assert.equal(typeof profile.name, 'string', profile.id);
+    }
+    for (const kind of ['video', 'short']) {
+      const item = channel[kind];
+      if (item === null) continue;
+      const label = `${channel.id} (${kind})`;
+      assert.ok(item && typeof item === 'object', label);
+      assert.match(item.video, /^[\w-]{11}$/, label);
+      assert.equal(typeof item.title, 'string', label);
+      assert.ok(Number.isFinite(Date.parse(item.published)), label);
+    }
+  }
+  console.log(`OK: cache do YouTube News, ${channels.length} canais`);
+  return;
+}
 const ctx=vm.createContext({Date,Math,Map,Set,console});vm.runInContext(fs.readFileSync(process.argv[2],'utf8'),ctx);
 let n=0;function test(name,fn){fn();n++;console.log('OK',name);}
 const cid='UC'+'a'.repeat(22),vid='a'.repeat(11),sh='b'.repeat(11);

@@ -180,10 +180,10 @@ function pagina(a){
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${SEO.meta({title,description:d,route:`/personalidades/${a.id}/`,image:a.foto?fotoAbs(a.foto):SEO.IMAGE,imageAlt:a.foto?`Fotografia de ${a.nome}`:undefined,noindex:a.demo,type:grupo?"website":"profile"})}
 <meta name="theme-color" content="#071B3B">
-<link rel="icon" href="../../img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="../../img/marca/favicon.png">
+
 <link rel="stylesheet" href="../../css/style.css">
 ${SEO.json(schema)}
-</head>
+<link rel="icon" href="/img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/marca/favicon.png"></head>
 <body>
 
 <header>
