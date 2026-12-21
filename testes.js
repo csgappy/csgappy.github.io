@@ -12,6 +12,15 @@ const L=[...Array(10)].map((_,i)=>({id:'a'+i,nome:'Ação '+i,ilha:i%2?'Pico':'F
 t('pesquisa, géneros, ilha e ordenação em conjunto',()=>{A.strictEqual(U.filtrar(L,{q:'acao 3'}).length,1);A.strictEqual(U.filtrar(L,{gen:'Pop',ilha:'Pico'}).length,2);A.strictEqual(U.ordenar(L,'recentes')[0].id,'a9');A.strictEqual(U.ordenar(L,'todos')[0].id,'a0');A.strictEqual(U.filtrar(U.ordenar(L,'recentes'),{gen:'Pop'}).map(x=>x.id).join(),'a4,a3,a2,a1,a0')});
 t('aleatório: sem repetidos, muda, e botão não repete o último',()=>{A.strictEqual(new Set(U.baralhar(L).slice(0,5).map(x=>x.id)).size,5);let d=0;for(let k=0;k<20;k++)if(U.baralhar(L).map(x=>x.id).join()!==L.map(x=>x.id).join())d++;A.ok(d>15);for(let k=0;k<500;k++)A.notStrictEqual(U.outro(L,'a3').id,'a3');A.strictEqual(U.outro([L[0]],'a0').id,'a0')});
 const out=path.join(tmp,'real');gerar(R+'/dados/artistas.json',out);
+t('a página gerada do diretório mantém a grelha e os filtros',()=>{
+  const html=rd(out+'/personalidades/index.html');
+  const diretorio=html.match(/<section\b[^>]*id="diretorio"[^>]*>[\s\S]*?<\/section>/)?.[0];
+  A.ok(diretorio,'A página deve ter uma secção própria de diretório');
+  for(const id of ['lista','q','ilha','area','esp','gen','filtros-area','ordem','baralhar','cont','vazio']){
+    A.ok(diretorio.includes(`id="${id}"`),id);
+  }
+  A.match(html,/<script src="\/js\/app\.js(?:\?[^"]*)?"><\/script>/);
+});
 const ids=dados.artistas.map(a=>a.id),reais=dados.artistas.filter(a=>!a.demo).map(a=>a.id),demos=dados.artistas.filter(a=>a.demo).map(a=>a.id);
 t('ficheiros commitados batem certo com o gerador (nada desatualizado)',()=>{A.strictEqual(rd(out+'/data/artistas.json'),rd(R+'/data/artistas.json'));A.strictEqual(rd(out+'/sitemap.xml'),rd(R+'/sitemap.xml'));A.deepStrictEqual(fs.readdirSync(R+'/personalidades',{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>x.name).sort(),ids.slice().sort());for(const i of ids)A.strictEqual(rd(`${out}/personalidades/${i}/index.html`),rd(`${R}/personalidades/${i}/index.html`),i)});
 t('data/artistas.json só tem ids que existem em dados/ e têm página',()=>{for(const a of JSON.parse(rd(R+'/data/artistas.json')).artistas){A.ok(ids.includes(a.id),a.id);A.ok(fs.existsSync(`${R}/personalidades/${a.id}/index.html`))}});
