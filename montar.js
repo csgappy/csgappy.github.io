@@ -1,5 +1,6 @@
 /* CS GAPPY | https://csgappy.github.io/ | Identificação do projeto; direitos de terceiros preservados. */
 const fs = require('fs'), path = require('path');
+const { createHash } = require('node:crypto');
 const R = __dirname, OUT = path.resolve(process.argv[2] || path.join(R, '_site'));
 
 const OBRIGATORIOS = ['index.html', 'sitemap.xml', 'robots.txt', 'css', 'js', 'data', 'artistas', 'personalidades', 'ilhas', 'generos'];
@@ -47,19 +48,39 @@ function integrarAnalytics(dir) {
 console.log("Navegação uniforme: " + require("./navegacao")(OUT) + " páginas");
 integrarAnalytics(OUT);
 // CS GAPPY — favicon oficial em todas as páginas, incluindo as geradas futuramente.
-function integrarFavicon(dir) {
+const assetVersions = new Map();
+function finalizarHtml(dir) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
         const file = path.join(dir, entry.name);
-        if (entry.isDirectory()) integrarFavicon(file);
+        if (entry.isDirectory()) finalizarHtml(file);
         else if (entry.name.endsWith('.html')) {
             const html = fs.readFileSync(file, 'utf8');
             if (!/<\/head\s*>/i.test(html)) continue; // preservar ficheiros de validação Google
             const clean = html.replace(/<link\b[^>]*\brel\s*=\s*["'](?:shortcut icon|icon|apple-touch-icon(?:-precomposed)?)["'][^>]*>/gi, '');
-            fs.writeFileSync(file, clean.replace(/<\/head\s*>/i, '<link rel="icon" href="/img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/marca/favicon.png"></head>'));
+            const page = path.relative(OUT, file).split(path.sep).join('/');
+            const uniqueMetadata = clean
+                .replace(/(<!-- CS GAPPY \| https:\/\/csgappy\.github\.io\/ \| Identificação do projeto; direitos de terceiros preservados\. -->)(?:\s*\1)+/g, '$1')
+                .replace(/(<meta name="author" content="CS GAPPY">)(?:\s*\1)+/g, '$1');
+            const versioned = uniqueMetadata.replace(/(<script\b[^>]*\bsrc="|<link\b[^>]*rel="stylesheet"[^>]*\bhref=")([^"]+)(")/gi,
+                (tag, start, href, end) => {
+                    const origin = 'https://csgappy.github.io';
+                    const url = new URL(href, origin + '/' + page);
+                    if (url.origin !== origin || !/\.(?:css|js)$/.test(url.pathname)) return tag;
+                    const asset = path.join(OUT, url.pathname);
+                    if (!assetVersions.has(asset)) {
+                        const hash = fs.existsSync(asset) && createHash('sha256').update(fs.readFileSync(asset)).digest('hex').slice(0, 12);
+                        assetVersions.set(asset, hash);
+                    }
+                    const version = assetVersions.get(asset);
+                    if (!version) return tag;
+                    url.searchParams.set('v', version);
+                    return start + href.split(/[?#]/)[0] + url.search + url.hash + end;
+                });
+            fs.writeFileSync(file, versioned.replace(/<\/head\s*>/i, '<link rel="icon" href="/img/marca/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/marca/favicon.png"></head>'));
         }
     }
 }
-integrarFavicon(OUT);
+finalizarHtml(OUT);
 
 
 console.log('OK: site público montado em ' + OUT);

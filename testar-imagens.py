@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image, ImageOps
 root = Path(sys.argv[1])
 count = 0
-for a in json.loads((root/'data/artistas.json').read_text())['artistas']:
+for a in json.loads((root/'data/artistas.json').read_text(encoding='utf-8'))['artistas']:
     widths = []
     for v in a.get('fotoVariantes', []):
         p = root / v['url'].lstrip('/')

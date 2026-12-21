@@ -17,10 +17,10 @@ window.GappyRecords=(()=>{
 
 // Shared adaptive ranking refresh; one outstanding poll per page.
 window.GappyRanking={start(refresh){
- let timer=null,busy=false,failures=0;
+ let timer=null,busy=false,failures=0,lastAttempt=-Infinity;
  function schedule(){clearTimeout(timer);if(!document.hidden){const base=Math.min(300000,30000*2**failures);timer=setTimeout(poll,base+Math.random()*15000)}}
- async function poll(){if(busy||document.hidden)return;busy=true;try{const ok=await refresh();failures=ok===false?Math.min(4,failures+1):0}catch{failures=Math.min(4,failures+1)}finally{busy=false;schedule()}}
- document.addEventListener('visibilitychange',()=>{clearTimeout(timer);if(!document.hidden&&!busy)timer=setTimeout(poll,1000+Math.random()*4000)});
+ async function poll(){if(busy||document.hidden)return;busy=true;lastAttempt=performance.now();try{const ok=await refresh();failures=ok===false?Math.min(4,failures+1):0}catch{failures=Math.min(4,failures+1)}finally{busy=false;schedule()}}
+ document.addEventListener('visibilitychange',()=>{clearTimeout(timer);if(!document.hidden&&!busy){if(performance.now()-lastAttempt<30000)schedule();else timer=setTimeout(poll,1000+Math.random()*4000)}});
  window.addEventListener('online',()=>{if(!document.hidden&&!busy){clearTimeout(timer);timer=setTimeout(poll,1000+Math.random()*4000)}});
  poll();
 }};

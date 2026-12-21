@@ -1,6 +1,9 @@
 /* CS GAPPY | https://csgappy.github.io/ */
 .reaction{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;min-height:clamp(240px,48vh,480px);border:0;border-radius:12px;background:#1259ad;color:white;text-align:center;padding:20px;touch-action:none;user-select:none}.reaction strong{font-size:clamp(1.7rem,5vw,3rem)}.reaction span{font-size:1rem}.reaction.reaction-state-wait{background:#b91c2c}.reaction.reaction-state-go{background:#087b3e}.reaction:focus-visible{outline:3px solid white;outline-offset:3px}#result,#round{font-variant-numeric:tabular-nums}#entry{margin-top:12px}
 
+/* Reservar o espaço do ranking antes da criação das linhas. */
+.ranking #scores:empty{min-block-size:24rem}
+
 /* CS GAPPY — mascote e estados instantâneos */
 #target.reaction{position:relative;display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);align-items:center;overflow:hidden;isolation:isolate;min-height:clamp(280px,48vh,480px);padding:0 18px 0 0;border:2px solid #60b7ff;background:linear-gradient(135deg,#102b60,#124e9c);transition:none!important;box-shadow:inset 0 0 40px #0004}
 #target.reaction-state-wait{background:linear-gradient(135deg,#670a18,#d01c30);border-color:#ff5969}#target.reaction-state-go{background:linear-gradient(135deg,#07552b,#139b43);border-color:#75ff91}#target.reaction-state-retry{background:linear-gradient(135deg,#713407,#ba5810);border-color:#ffbd66}#target.reaction-state-ended{background:linear-gradient(135deg,#153b68,#12609a);border-color:#ffd36a}

@@ -41,7 +41,7 @@ async function page(){
     d.onchange=render;
     render();
     home(publicos);
-  }catch(e){status.textContent='Não foi possível carregar os aniversários.';}
+  }catch(e){status.textContent='Não foi possível carregar os aniversários.';}finally{list.removeAttribute('aria-busy');}
 }
 const api={today,matches,home,page};if(typeof module!=='undefined')module.exports=api;else root.CSGBirthday=api;
 })(typeof window==='undefined'?globalThis:window);
