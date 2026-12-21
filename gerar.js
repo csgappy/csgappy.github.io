@@ -314,9 +314,9 @@ for(const dir of ['artistas','personalidades']){
 const ad=path.join(OUT,dir);
 
 if(fs.existsSync(ad)){
-  for(const d of fs.readdirSync(ad)){
-    if(!ids.has(d)){
-      fs.rmSync(path.join(ad,d),{
+  for(const entry of fs.readdirSync(ad,{withFileTypes:true})){
+    if(entry.isDirectory()&&!ids.has(entry.name)){
+      fs.rmSync(path.join(ad,entry.name),{
         recursive:true,
         force:true
       });
