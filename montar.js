@@ -8,6 +8,8 @@ const OBRIGATORIOS = ['index.html', 'sitemap.xml', 'robots.txt', 'css', 'js', 'd
 const OPCIONAIS = ['artista.html', '404.html', 'favicon.svg', 'img', 'adicionar-artista', 'reclamar-perfil', 'gestao', 'privacidade', 'aniversarios', 'areas', 'sobre', 'jogos', 'letras', 'submeter-uma-letra', 'candidatura-ao-diretorio', 'youtube-news', 'google881f308692600ead.html'];
 
 const INDEXNOW = '34ed40b0f4724123ad803ff56ada9143';
+const ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6968472705062990" crossorigin="anonymous"></script>';
+OBRIGATORIOS.push('ads.txt');
 
 for (const f of OBRIGATORIOS) {
     if (!fs.existsSync(path.join(R, f))) {
@@ -54,8 +56,15 @@ function finalizarHtml(dir) {
         const file = path.join(dir, entry.name);
         if (entry.isDirectory()) finalizarHtml(file);
         else if (entry.name.endsWith('.html')) {
-            const html = fs.readFileSync(file, 'utf8');
-            if (!/<\/head\s*>/i.test(html)) continue; // preservar ficheiros de validação Google
+            let html = fs.readFileSync(file, 'utf8');
+            if (/^google-site-verification:/i.test(html.trimStart())) continue;
+            // Documentos com head implícito, incluindo as páginas de serviços encerrados.
+            if (!/<\/head\s*>/i.test(html)) {
+                html = html.replace(/^(\s*<!doctype html>\s*(?:<!--[\s\S]*?-->\s*)?(?:<html\b[^>]*>)?)((?:\s*<meta\b[^>]*>|\s*<title>[\s\S]*?<\/title>|\s*<style>[\s\S]*?<\/style>)*)/i, '$1<head>$2</head>');
+            }
+            if (!/<\/head\s*>/i.test(html)) throw new Error('Cabeçalho HTML em falta: ' + file);
+            html = html.replace(/<script\b[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script>/gi, '');
+            html = html.replace(/<\/head\s*>/i, ADSENSE + '</head>');
             const clean = html.replace(/<link\b[^>]*\brel\s*=\s*["'](?:shortcut icon|icon|apple-touch-icon(?:-precomposed)?)["'][^>]*>/gi, '');
             const page = path.relative(OUT, file).split(path.sep).join('/');
             const uniqueMetadata = clean
