@@ -65,6 +65,11 @@ function finalizarHtml(dir) {
             if (!/<\/head\s*>/i.test(html)) throw new Error('Cabeçalho HTML em falta: ' + file);
             html = html.replace(/<script\b[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script>/gi, '');
             html = html.replace(/<\/head\s*>/i, ADSENSE + '</head>');
+            if (!/<a\b[^>]*\bhref=["']\/privacidade\/["']/i.test(html)) {
+                const link = '<p><a href="/privacidade/">Privacidade</a></p>';
+                const closing = /<\/(?:body|html)>/i;
+                html = closing.test(html) ? html.replace(closing, link + '$&') : html + link;
+            }
             const clean = html.replace(/<link\b[^>]*\brel\s*=\s*["'](?:shortcut icon|icon|apple-touch-icon(?:-precomposed)?)["'][^>]*>/gi, '');
             const page = path.relative(OUT, file).split(path.sep).join('/');
             const uniqueMetadata = clean

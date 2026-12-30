@@ -10,9 +10,9 @@
     if (loaded || choice !== 'yes') return;
     loaded = true;
     window['ga-disable-' + id] = false;
+    // A escolha local controla apenas o carregamento do GA4. A CMP gere a publicidade.
     window.dataLayer = window.dataLayer || [];
-    window.gtag = function(){ window.dataLayer.push(arguments); };
-    gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    function gtag(){ window.dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', id, {allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:document.referrer.split(/[?#]/)[0],cookie_expires:15552000,cookie_update:false});
     const script = document.createElement('script');
@@ -29,7 +29,7 @@
   const panel = document.createElement('aside');
   panel.className = 'csg-consent'; panel.setAttribute('aria-label','Preferências de cookies');
   panel.innerHTML = '<strong>Cookies e privacidade</strong><p>Com a tua autorização, usamos o Google Analytics para perceber como o site é utilizado. Podes recusar sem perder acesso a qualquer funcionalidade. <a href="/privacidade/">Saber mais</a>.</p><div class="csg-consent-actions"><button type="button" data-choice="yes">Aceitar</button><button type="button" data-choice="no">Recusar</button></div>';
-  const settings = document.createElement('button'); settings.type='button'; settings.className='csg-consent-settings'; settings.textContent='Preferências de cookies';
+  const settings = document.createElement('button'); settings.type='button'; settings.className='csg-consent-settings'; settings.textContent='Preferências de cookies do Analytics';
   function show() { panel.hidden=false; settings.hidden=true; panel.querySelector('button').focus(); }
   function hide() { panel.hidden=true; settings.hidden=false; }
   function select(value) {
@@ -37,7 +37,6 @@
     try { localStorage.setItem(key,JSON.stringify({value,until:Date.now()+15552000000})); } catch {}
     if (value==='no') {
       window['ga-disable-'+id]=true;
-      if (wasLoaded && window.gtag) gtag('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
       clearCookies();
       if (wasLoaded) { location.reload(); return; }
     } else start();
